@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-30",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚌",
+      "category": "TRANSPORTES & REGIÃO",
+      "stories": [
+        {
+          "headline": "Autocarros de Coimbra podem atrasar-se na quarta-feira",
+          "text": "Os SMTUC avisam que os transportes urbanos de Coimbra podem sofrer perturbações na próxima quarta-feira, 2 de dezembro, devido a uma greve convocada pela FESINAP. A empresa alerta para possíveis alterações no funcionamento de toda a rede."
+        },
+        {
+          "headline": "Comboio histórico do Vouga regressa com luzes de Natal",
+          "text": "A única linha de via estreita em operação no país volta a receber o comboio histórico, com locomotiva a diesel, para oito viagens entre Aveiro e Águeda aos fins de semana a partir de 12 de dezembro. Há paragem em Macinhata do Vouga e a viagem termina junto ao Pai Natal gigante."
+        },
+        {
+          "headline": "FlixBus reforça operação em Sete Rios com 16 novos horários",
+          "text": "A transportadora passa de 24 para 40 partidas diárias no terminal lisboeta e cria ligações diretas a Leiria, Torres Vedras e Évora. É a segunda fase de crescimento da operação em Lisboa."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "GNR alerta para novo esquema de burla com pellets de aquecimento",
+          "text": "A Guarda Nacional Republicana avisou hoje para burlas online na compra de pellets para aquecimento, aproveitando a necessidade das famílias de preparar o inverno a preços competitivos. Os suspeitos criam sites e páginas nas redes sociais fraudulentas e aconselham-se verificações antes de qualquer pagamento."
+        },
+        {
+          "headline": "Black Friday ou Black Fraude? Deco denuncia falsos descontos",
+          "text": "A Deco denunciou à ASAE várias campanhas com descontos que nunca existiram, incluindo preços riscados que nunca foram praticados. A associação de defesa do consumidor pede fiscalização e penalização destas práticas."
+        },
+        {
+          "headline": "Professoras e alunos feridos em episódios de violência escolar",
+          "text": "Uma professora foi agredida por um aluno de 8 anos e um adolescente ficou também ferido noutra ocorrência em contexto escolar. As duas vítimas precisaram de assistência hospitalar."
+        },
+        {
+          "headline": "Pai morre ao tentar salvar filho numa caminhada em família",
+          "text": "Uma caminhada familiar terminou em tragédia depois de a criança escorregar e o pai se ter lançado para a salvar. O homem não resistiu."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Idoso passa mais de 24 horas à espera nas urgências",
+          "text": "Um homem de 80 anos esteve mais de um dia nas urgências do Hospital Garcia de Orta, em Almada, depois de ser encaminhado pelo SNS24. A família denuncia falta de comida, higiene e informação durante a espera na sala de urgência."
+        },
+        {
+          "headline": "Greve nacional de 24 horas nos trabalhadores da Saúde",
+          "text": "Os trabalhadores da Saúde e os profissionais não docentes cumprem hoje uma greve de 24 horas. Os sindicatos falam de turnos de 14 e 16 horas, avaliações em atraso há anos e carreiras estagnadas, sem resposta do Governo."
+        },
+        {
+          "headline": "Novo Balcão SNS 24 em Cadafaz e Colmeal",
+          "text": "Foi inaugurado um novo Balcão SNS 24 na sede da União das Freguesias de Cadafaz e Colmeal. O serviço de atendimento assistido aproxima os cuidados de saúde das populações mais afastadas dos centros urbanos, evitando deslocações desnecessárias."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA",
+      "stories": [
+        {
+          "headline": "Governo vai verificar todas as normas do Orçamento aprovadas por Chega e PS",
+          "text": "O primeiro-ministro anunciou que o Executivo vai rever todas as normas orçamentais aprovadas no Parlamento por Chega e PS. O objetivo é distinguir o que é juridicamente legítimo do que viola a separação de poderes."
+        },
+        {
+          "headline": "Bolseiros de investigação preparam manifestação nacional",
+          "text": "Em plenário na Universidade de Aveiro, os bolseiros de investigação científica decidiram avançar para uma manifestação nacional em janeiro. O protesto é contra os cortes na ciência e a recusa do Governo em transformar bolsas em contratos de trabalho, possibilidade já prevista na lei."
+        },
+        {
+          "headline": "Espanha: PP declara vitória e garante Feijóo como primeiro-ministro",
+          "text": "O Partido Popular declarou-se vencedor das eleições legislativas espanholas e afirma que Alberto Núñez Feijóo será presidente do Governo. As projeções apontam para uma participação recorde e para um possível papel decisivo do Vox."
+        }
+      ]
+    },
+    {
+      "emoji": "🌳",
+      "category": "COIMBRA & AMBIENTE",
+      "stories": [
+        {
+          "headline": "Coimbra ganha milhares de árvores para combater o calor",
+          "text": "O Município promoveu seis ações de plantação para assinalar o Dia da Floresta Autóctone, com escolas, empresas, associações desportivas e moradores. Foram plantadas cerca de 1.500 árvores e a Climacer ofereceu mais 3.200 ao concelho, terminando no Jardim da Quinta da Maia."
+        },
+        {
+          "headline": "Ingote recebe 2,6 milhões de euros em reabilitação de habitações",
+          "text": "A Câmara de Coimbra vai investir cerca de 2,6 milhões de euros na reabilitação de habitações municipais no Planalto do Ingote. O conjunto inclui cinco empreitadas, uma delas consignada na sexta-feira passada."
+        },
+        {
+          "headline": "Arrendamento em Coimbra: procura cai 29% mas rendas sobem",
+          "text": "Cada anúncio de arrendamento recebeu em média 18 contactos no terceiro trimestre de 2026, menos 17% do que no ano anterior, segundo o idealista. Mesmo assim, as rendas subiram 6,1% e o mercado continua sob forte pressão, com a procura bem acima da oferta."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "CULTURA & NATAL",
+      "stories": [
+        {
+          "headline": "Coimbra recebe estrelas da música portuguesa num dezembro cheio",
+          "text": "António Zambujo, Aurea, Black Heritage Choir e Orquestra XXI passam pelo Convento São Francisco ao longo de dezembro. A programação inclui concertos de Natal, música barroca, espetáculos para bebés e uma exposição de artes visuais."
+        },
+        {
+          "headline": "Final do Melhor Bolo-Rei de Portugal decide-se em Coimbra",
+          "text": "Depois de mais de 300 bolos provados, a 13.ª edição do concurso chega à final na Escola de Hotelaria e Turismo de Coimbra. Além do bolo-rei, há bolo-rainha, escangalhado, trança e, pela primeira vez, tronco de Natal."
+        },
+        {
+          "headline": "Universidade de Coimbra promove oficina de Natal para crianças",
+          "text": "Nos dias 16, 17 e 18 de dezembro, crianças dos 7 aos 10 anos vão construir presentes, postais e decorações com materiais naturais e reciclados. A iniciativa estimula a criatividade e apela à proteção do ambiente."
+        },
+        {
+          "headline": "Novo abrigo de Os Patudos dá segunda oportunidade aos animais",
+          "text": "A associação Os Patudos inaugurou no sábado o seu novo abrigo, em resultado de anos de trabalho e apoio da comunidade. O espaço permite resgatar e proteger mais animais abandonados."
+        }
+      ]
+    },
+    {
+      "emoji": "🤝",
+      "category": "COMUNIDADE",
+      "stories": [
+        {
+          "headline": "Banco Alimentar angaria mais de 2.086 toneladas de alimentos",
+          "text": "Com a ajuda de mais de 40 mil voluntários, a campanha recolheu os bens em 2.100 superfícies comerciais de 21 regiões do país. O resultado vai ajudar milhares de famílias."
+        },
+        {
+          "headline": "Menino nasce numa ambulância dos bombeiros de Anadia",
+          "text": "Ao amanhecer de domingo, um bebé nasceu dentro de uma ambulância de socorro enquanto a mãe era transportada para o hospital. A família descreveu o momento como rodeado de apoio e carinho."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "FC Porto derruba Sporting com 2-0 no clássico",
+          "text": "Na 12.ª jornada da Liga, Gabri Veiga e Samu marcaram, ambos na primeira parte, e garantiram os três pontos aos azuis e brancos. O Sporting desceu de leões a carneirinho."
+        },
+        {
+          "headline": "Portuguesa vence ultramaratona na Antártida",
+          "text": "Ester Alves venceu a classificação feminina da prova The Last Desert, depois de 200,9 quilómetros em cinco etapas, em 34 horas e 42 minutos. Entre 51 participantes, foi sétima na geral."
+        }
+      ]
+    }
+  ]
+}
