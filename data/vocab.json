@@ -34146,5 +34146,175 @@
       "de": "sprachlos",
       "en": "open-mouthed"
     }
+  ],
+  "2026-12-01": [
+    {
+      "pt": "as rendas",
+      "de": "die Mieten",
+      "en": "the rent",
+      "example": "As rendas continuam a subir em Coimbra.",
+      "example_de": "Die Mieten in Coimbra steigen weiter.",
+      "example_en": "Rents keep rising in Coimbra."
+    },
+    {
+      "pt": "saíram à rua",
+      "de": "gingen auf die Straße",
+      "en": "took to the streets",
+      "example": "Mais de 30 cidades saíram à rua.",
+      "example_de": "Über 30 Städte gingen auf die Straße.",
+      "example_en": "Over 30 cities took to the streets."
+    },
+    {
+      "pt": "as obras",
+      "de": "die Bauarbeiten",
+      "en": "the roadworks",
+      "example": "As obras de requalificação começam em janeiro.",
+      "example_de": "Die Sanierungsarbeiten beginnen im Januar.",
+      "example_en": "The refurbishment works start in January."
+    },
+    {
+      "pt": "a segurança rodoviária",
+      "de": "die Verkehrssicherheit",
+      "en": "road safety",
+      "example": "A intervenção reforça a segurança rodoviária.",
+      "example_de": "Die Maßnahme stärkt die Verkehrssicherheit.",
+      "example_en": "The measure strengthens road safety."
+    },
+    {
+      "pt": "ao volante",
+      "de": "am Steuer",
+      "en": "at the wheel",
+      "example": "Usar o telemóvel ao volante dá multa.",
+      "example_de": "Handynutzung am Steuer kostet Bußgeld.",
+      "example_en": "Using a phone at the wheel gets you fined."
+    },
+    {
+      "pt": "a erradicação",
+      "de": "die Ausrottung",
+      "en": "the eradication",
+      "example": "A taxa de erradicação da infeção foi de 100%.",
+      "example_de": "Die Ausrottungsrate der Infektion lag bei 100 %.",
+      "example_en": "The infection eradication rate was 100%."
+    },
+    {
+      "pt": "as taxas e emolumentos",
+      "de": "Gebühren und Abgaben",
+      "en": "fees and charges",
+      "example": "O Orçamento retira taxas e emolumentos sem compensação.",
+      "example_de": "Der Haushalt streicht Gebühren ohne Ausgleich.",
+      "example_en": "The budget removes fees without compensation."
+    },
+    {
+      "pt": "a residência universitária",
+      "de": "das Studentenwohnheim",
+      "en": "the student residence",
+      "example": "A nova residência universitária tem 41 camas.",
+      "example_de": "Das neue Studentenwohnheim hat 41 Betten.",
+      "example_en": "The new student residence has 41 beds."
+    },
+    {
+      "pt": "a reconversão",
+      "de": "der Umbau",
+      "en": "the conversion",
+      "example": "Resultou da reconversão de dois edifícios.",
+      "example_de": "Es entstand aus dem Umbau zweier Gebäude.",
+      "example_en": "It resulted from the conversion of two buildings."
+    },
+    {
+      "pt": "as raízes",
+      "de": "die Wurzeln",
+      "en": "the roots",
+      "example": "A receita inspira-se nas suas raízes.",
+      "example_de": "Das Rezept ist von seinen Wurzeln inspiriert.",
+      "example_en": "The recipe is inspired by his roots."
+    },
+    {
+      "pt": "o pleno",
+      "de": "der Volleinschlag/alles gewonnen",
+      "en": "the clean sweep",
+      "example": "A equipa fez o pleno de prémios.",
+      "example_de": "Das Team holte alle Preise.",
+      "example_en": "The team made a clean sweep of prizes."
+    },
+    {
+      "pt": "as carruagens",
+      "de": "die Waggons",
+      "en": "the carriages",
+      "example": "O comboio histórico tem cinco carruagens.",
+      "example_de": "Der Museumszug hat fünf Waggons.",
+      "example_en": "The heritage train has five carriages."
+    },
+    {
+      "pt": "a ameixa",
+      "de": "die Pflaume",
+      "en": "the plum",
+      "example": "A Mealhada transformou-se num postal de Natal.",
+      "example_de": "Die Mealhada wurde zur Weihnachtskarte.",
+      "example_en": "Mealhada turned into a Christmas postcard."
+    },
+    {
+      "pt": "a consulta pública",
+      "de": "die öffentliche Konsultation",
+      "en": "the public consultation",
+      "example": "O plano recebeu 100 participações na consulta pública.",
+      "example_de": "Der Plan erhielt 100 Eingaben in der öffentlichen Konsultation.",
+      "example_en": "The plan received 100 submissions in public consultation."
+    },
+    {
+      "pt": "o sucessor",
+      "de": "der Nachfolger",
+      "en": "the successor",
+      "example": "A votação para escolher o sucessor acabou sem consenso.",
+      "example_de": "Die Abstimmung über den Nachfolger endete ohne Einvernehmen.",
+      "example_en": "The vote for the successor ended without consensus."
+    },
+    {
+      "pt": "as pensões",
+      "de": "die Renten",
+      "en": "the pensions",
+      "example": "O partido acusa o governo de não subir as pensões.",
+      "example_de": "Die Partei wirft der Regierung vor, die Renten nicht zu erhöhen.",
+      "example_en": "The party accuses the government of not raising pensions."
+    },
+    {
+      "pt": "à espera de",
+      "de": "wartend auf",
+      "en": "waiting for",
+      "example": "O idoso passou mais de 24 horas à espera.",
+      "example_de": "Der alte Mann wartete über 24 Stunden.",
+      "example_en": "The elderly man waited more than 24 hours."
+    },
+    {
+      "pt": "desobedecer",
+      "de": "nicht befolgen",
+      "en": "to disobey",
+      "example": "O jovem desobedeceu à ordem de paragem.",
+      "example_de": "Der Jugendliche ignorierte den Anhaltebefehl.",
+      "example_en": "The youth disobeyed the stop order."
+    },
+    {
+      "pt": "insultos racistas",
+      "de": "rassistische Beleidigungen",
+      "en": "racist insults",
+      "example": "O clube denunciou insultos racistas durante o jogo.",
+      "example_de": "Der Verein meldete rassistische Beleidigungen beim Spiel.",
+      "example_en": "The club reported racist insults during the match."
+    },
+    {
+      "pt": "sair caro",
+      "de": "teuer zu stehen kommen",
+      "en": "to cost dearly",
+      "example": "A brincadeira pode sair caro ao influencer.",
+      "example_de": "Der Scherz kann den Influencer teuer zu stehen kommen.",
+      "example_en": "The prank may cost the influencer dearly."
+    },
+    {
+      "pt": "o abraço",
+      "de": "die Umarmung",
+      "en": "the hug",
+      "example": "O abraço que nunca mais poderá dar emocionou os fãs.",
+      "example_de": "Die Umarmung, die er nie mehr geben kann, bewegte die Fans.",
+      "example_en": "The hug he can never give again moved the fans."
+    }
   ]
 }
