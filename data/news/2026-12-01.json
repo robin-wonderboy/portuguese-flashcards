@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-01",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO",
+      "stories": [
+        {
+          "headline": "Procura por casas para arrendar em Coimbra cai 29%, mas as rendas continuam a subir",
+          "text": "Cada anúncio de arrendamento recebeu em média 18 contactos durante o terceiro trimestre de 2026, uma diminuição de 17% face ao mesmo período do ano anterior, segundo uma análise do idealista. A descida da procura aconteceu num contexto em que as rendas subiram 6,1%. O porta-voz do portal, Ruben Marques, avisa que o mercado continua sob forte pressão: a procura está muito acima da oferta e cada nova casa anunciada concentra dezenas de interessados."
+        },
+        {
+          "headline": "«Não nos vão roubar o direito a morar»: Casa para Viver marca nova «manifHabitação»",
+          "text": "A plataforma Casa para Viver mobilizou dezenas de milhares de pessoas em mais de 30 cidades, incluindo Coimbra, numa manifestação nacional pelo «direito a morar». Os manifestantes exigem a reversão da nova lei do arrendamento, entre outras medidas. Já está marcado um novo protesto para 12 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "COIMBRA & SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Ladrões atacam vários carros em Coimbra. PSP investiga furtos com o mesmo modus operandi",
+          "text": "Vários veículos foram alvo de furtos na região de Coimbra, em ocorrências registadas em zonas diferentes mas com um padrão comum na forma como os crimes foram cometidos. A Polícia de Segurança Pública está a investigar e os autores ainda não foram identificados."
+        },
+        {
+          "headline": "Telemóvel ao volante continua a dar multas: mais de 21 mil infrações",
+          "text": "A GNR registou até 31 de outubro 16.067 infrações pelo uso de telemóvel durante a condução, segundo dados provisórios de 2026. É o número mais baixo dos últimos quatro anos, mas fica perto das 18.675 contraordenações de 2025. Somando a PSP, foram mais de 21 mil infrações este ano."
+        },
+        {
+          "headline": "Noite de susto: chamas começam no fogão e atingem vários móveis de cozinha na Pampilhosa",
+          "text": "Uma habitação na Rua do Lagar, na Pampilhosa, foi atingida por um incêndio na noite de 30 de novembro. O alerta foi dado aos Bombeiros Voluntários locais pelas 21h00 e o fogo terá tido origem no fogão, atingindo vários móveis da cozinha. Houve danos materiais, mas não há feridos a registar."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "REGIÃO & INFRAESTRUTURAS",
+      "stories": [
+        {
+          "headline": "Anadia investe mais de 1,4 milhões de euros na requalificação das estradas",
+          "text": "O Município de Anadia vai avançar com obras de requalificação da rede viária em várias freguesias, num investimento superior a 1,4 milhões de euros. A intervenção pretende melhorar o estado do piso, reforçar a segurança rodoviária e melhorar a circulação. O auto de consignação da empreitada foi assinado na sexta-feira passada."
+        },
+        {
+          "headline": "Oleiros inaugura dois novos espaços para atrair empresas e investimento",
+          "text": "O concelho de Oleiros tem agora o Espaço Coworking e o Centro de Incubação e Desenvolvimento de Empresas (CIDEO), inaugurados no domingo. O investimento global supera os três milhões de euros, financiados pelo Portugal 2030, e pretende apoiar empreendedores e captar investimento para o interior."
+        },
+        {
+          "headline": "Leiria aprova plano de mobilidade estimado em 477 milhões de euros até 2051",
+          "text": "O Plano de Mobilidade Urbana Sustentável de Leiria foi aprovado em reunião de Câmara, com uma estimativa orçamental de cerca de 477 milhões de euros até 2051. O plano recebeu 100 participações na fase de consulta pública, das quais 93 foram acolhidas total ou parcialmente."
+        },
+        {
+          "headline": "FlixBus reforça serviço com mais 16 horários diários em Sete Rios",
+          "text": "A FlixBus aumentou a operação no terminal de Sete Rios, em Lisboa, passando de 24 para 40 partidas diárias. A transportadora passa a ligar também Leiria, Torres Vedras e Évora a partir daquele terminal."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE DE COIMBRA",
+      "stories": [
+        {
+          "headline": "Reitor da UC critica retirada de taxas e emolumentos sem compensação",
+          "text": "Amílcar Falcão, reitor da Universidade de Coimbra, considerou «absolutamente incompreensível» a retirada dos valores de taxas e emolumentos no Orçamento de Estado para 2027. «O Orçamento de Estado não favorece o ensino superior, nem a ciência», afirmou aos jornalistas. A medida abre um buraco nas contas da universidade sem qualquer compensação prevista."
+        },
+        {
+          "headline": "Coimbra inaugura nova residência universitária: «Teremos estudantes aqui no final de janeiro»",
+          "text": "A UC inaugurou a residência Monumentais, com 41 camas, na Rua Oliveira Matos, em frente às Escadas Monumentais. O espaço resulta da reconversão de dois edifícios da instituição, num investimento de 2,8 milhões de euros. O reitor garante que os estudantes chegam no final de janeiro."
+        },
+        {
+          "headline": "Universidade de Coimbra promove oficina de Natal para crianças durante três dias",
+          "text": "Nos dias 16, 17 e 18 de dezembro, crianças entre os 7 e os 10 anos vão poder construir presentes, postais e decorações natalícias com materiais naturais e reciclados. A iniciativa pretende estimular a criatividade e sensibilizar os mais novos para a proteção do ambiente."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Bactéria ligada ao cancro do estômago foi eliminada em 100% dos casos tratados",
+          "text": "O programa de rastreio à bactéria Helicobacter pylori na ilha Terceira, nos Açores, concluiu com uma taxa de 100% de erradicação da infeção após terapêutica. Entre 90% e 98% dos participantes com informação disponível completaram o tratamento. O programa visa a prevenção do cancro gástrico."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica OAF Feminino conquista sete prémios na Gala Nacional de Futebol Feminino",
+          "text": "A equipa de Coimbra venceu os sete prémios para os quais estava nomeada, incluindo Melhor Equipa, na 3.ª Gala Nacional de Futebol Feminino. A cerimónia decorreu em Tábua e distinguiu os melhores da temporada 2025/26 da IV Divisão Nacional Feminina. A noite ficou marcada pelo pleno da formação academista."
+        },
+        {
+          "headline": "Clube de Coimbra denuncia insultos racistas contra atleta durante jogo de futsal",
+          "text": "O Centro Social de São João manifestou publicamente o seu repúdio perante um episódio de alegado racismo dirigido a um dos seus atletas. O incidente ocorreu num jogo da 10.ª jornada do Campeonato Nacional da II Divisão de Futsal, este sábado."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & CULTURA",
+      "stories": [
+        {
+          "headline": "A Mealhada transformou-se num postal de Natal e estas imagens mostram toda a magia",
+          "text": "Sob o mote «O Natal anda na rua», as luzes começaram a iluminar as ruas do concelho da Mealhada. Há vários cenários para quem gosta de passear, entrar no espírito da época e guardar o momento numa fotografia. A programação natalícia já arrancou e leva o ambiente festivo às várias localidades."
+        },
+        {
+          "headline": "Prepare-se para oito fins de semana de magia sobre carris",
+          "text": "O Comboio Histórico do Vouga volta em versão de Natal, com cinco carruagens históricas iluminadas e animação a bordo. Entre 12 de dezembro e 3 de janeiro há oito viagens ao fim de semana na única linha de via estreita em operação em Portugal. A partida é de Aveiro às 13h45, com paragem no Museu Ferroviário de Macinhata e passagem por Águeda."
+        },
+        {
+          "headline": "Coimbra recebe estrelas da música portuguesa para um dezembro cheio de espetáculos",
+          "text": "António Zambujo, Aurea, Black Heritage Choir e Orquestra XXI passam pelo Convento São Francisco durante dezembro. A programação inclui concertos de Natal, música barroca, espetáculos para bebés e uma nova exposição de artes visuais. A agenda começa já hoje, às 17h00, com «As Quatro Estações de Vivaldi»."
+        },
+        {
+          "headline": "Há 300 presépios para descobrir e uma aldeia de Natal em Porto de Mós",
+          "text": "O Natal Encantado de Porto de Mós assinala este ano uma década de existência, entre 5 de dezembro e 6 de janeiro. Durante três fins de semana, a Praça Arménio Marques transforma-se numa aldeia de Natal com luzes, música e espetáculos para toda a família, além de 300 presépios espalhados pelo concelho."
+        },
+        {
+          "headline": "Aluno de Coimbra leva sabores da Praia de Mira ao European Young Chef Award",
+          "text": "Gabriel Quitério, aluno da Escola de Hotelaria e Turismo de Coimbra, está a representar a região no European Young Chef Award 2026, na ilha de Gozo, em Malta. O jovem chef apresenta «Xávega», uma versão contemporânea do tradicional pitau de raia, inspirada nas suas raízes e na gastronomia da Praia de Mira."
+        }
+      ]
+    },
+    {
+      "emoji": "🇵🇹",
+      "category": "PAÍS & MUNDO",
+      "stories": [
+        {
+          "headline": "Décima votação para selecionar sucessor de Guterres termina sem consenso",
+          "text": "A décima ronda de votação no Conselho de Segurança para escolher o próximo secretário-geral da ONU terminou sem que nenhum candidato reunisse consenso. O processo continua bloqueado entre as potências com direito de veto."
+        },
+        {
+          "headline": "OE2027: PCP acusa PS de tentar esconder que inviabilizou aumento das pensões",
+          "text": "O PCP acusou o PS de tentar esconder o seu papel na viabilização do Orçamento de Estado para 2027, que não prevê o aumento extraordinário das pensões. O debate sobre o orçamento continua aceso a poucas semanas do fim do ano."
+        }
+      ]
+    },
+    {
+      "emoji": "🎬",
+      "category": "SOCIEDADE & CURIOSIDADES",
+      "stories": [
+        {
+          "headline": "Acidente em direto pode sair caro a influencer: arrisca três anos de prisão",
+          "text": "Um influencer que transmitiu em direto um acidente de viação pode ser condenado a até três anos de prisão. O caso está a gerar debate sobre os limites do conteúdo ao vivo e do sensacionalismo nas redes sociais."
+        },
+        {
+          "headline": "Ruth Marlene quebra o silêncio sobre a depressão com mensagem emocionante às filhas",
+          "text": "«Juntas vamos vencer»: a cantora falou publicamente sobre a sua luta contra a depressão e deixou uma mensagem emotiva às filhas. A publicação gerou uma onda de apoio nas redes sociais."
+        }
+      ]
+    }
+  ]
+}
