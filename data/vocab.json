@@ -34316,5 +34316,127 @@
       "example_de": "Die Umarmung, die er nie mehr geben kann, bewegte die Fans.",
       "example_en": "The hug he can never give again moved the fans."
     }
+  ],
+  "2026-12-02": [
+    {
+      "pt": "intercetado",
+      "de": "abgefangen / festgenommen",
+      "en": "intercepted / detained",
+      "example": "O companheiro foi intercetado com sangue na roupa.",
+      "example_de": "Der Partner wurde mit Blut auf der Kleidung festgenommen.",
+      "example_en": "The partner was detained with blood on his clothes."
+    },
+    {
+      "pt": "desagravar",
+      "de": "entlasten / senken",
+      "en": "to relieve / ease a burden",
+      "example": "A Lousã continua a política de desagravamento fiscal.",
+      "example_de": "Lousã setzt die Politik der Steuerentlastung fort.",
+      "example_en": "Lousã continues its policy of tax relief."
+    },
+    {
+      "pt": "a pobreza",
+      "de": "die Armut",
+      "en": "poverty",
+      "example": "A pobreza ainda é uma chaga social.",
+      "example_de": "Armut ist noch immer eine soziale Wunde.",
+      "example_en": "Poverty is still a social wound."
+    },
+    {
+      "pt": "envergonhar",
+      "de": "beschämen",
+      "en": "to shame / embarrass",
+      "example": "Esta situação ainda nos envergonha.",
+      "example_de": "Diese Situation beschämt uns noch immer.",
+      "example_en": "This situation still shames us."
+    },
+    {
+      "pt": "inviabilizar",
+      "de": "unmöglich machen / verhindern",
+      "en": "to make unviable / block",
+      "example": "O PCP acusa o PS de inviabilizar o aumento.",
+      "example_de": "Die PCP beschuldigt die PS, die Erhöhung verhindert zu haben.",
+      "example_en": "The PCP accuses the PS of blocking the increase."
+    },
+    {
+      "pt": "o louvor",
+      "de": "die Belobigung / das Lob",
+      "en": "the commendation / praise",
+      "example": "Fernando Pimenta recebeu um voto de louvor.",
+      "example_de": "Fernando Pimenta erhielt eine Belobigung.",
+      "example_en": "Fernando Pimenta received a vote of commendation."
+    },
+    {
+      "pt": "a fronteira",
+      "de": "die Grenze",
+      "en": "the border",
+      "example": "Espanhóis atravessam a fronteira para ver o parque de Natal.",
+      "example_de": "Spanier überqueren die Grenze, um den Weihnachtspark zu sehen.",
+      "example_en": "Spaniards cross the border to see the Christmas park."
+    },
+    {
+      "pt": "frontal",
+      "de": "frontal / von vorne",
+      "en": "head-on / frontal",
+      "example": "Foi uma violenta colisão frontal entre dois veículos.",
+      "example_de": "Es war ein heftiger Frontalzusammenstoß zwischen zwei Fahrzeugen.",
+      "example_en": "It was a violent head-on collision between two vehicles."
+    },
+    {
+      "pt": "ininterrupto",
+      "de": "ununterbrochen",
+      "en": "uninterrupted",
+      "example": "A loja manteve-se aberta de forma ininterrupta desde 1936.",
+      "example_de": "Der Laden blieb seit 1936 ununterbrochen geöffnet.",
+      "example_en": "The shop remained uninterrupted open since 1936."
+    },
+    {
+      "pt": "nove décadas",
+      "de": "neun Jahrzehnte",
+      "en": "nine decades",
+      "example": "Após nove décadas, a ourivesaria fecha as portas.",
+      "example_de": "Nach neun Jahrzehnten schließt das Juweliergeschäft.",
+      "example_en": "After nine decades, the jeweller's closes its doors."
+    },
+    {
+      "pt": "montar",
+      "de": "aufbauen / zusammenbauen",
+      "en": "to assemble / set up",
+      "example": "Esta é a data para montar a árvore de Natal.",
+      "example_de": "Das ist das Datum, um den Weihnachtsbaum aufzustellen.",
+      "example_en": "This is the date to set up the Christmas tree."
+    },
+    {
+      "pt": "o cargo",
+      "de": "das Amt / die Stelle",
+      "en": "the post / office",
+      "example": "Será agora submetida à votação da Assembleia.",
+      "example_de": "Es wird nun der Abstimmung der Versammlung vorgelegt.",
+      "example_en": "It will now be submitted to the vote of the Assembly."
+    },
+    {
+      "pt": "o protocolo",
+      "de": "das Protokoll / der Vertrag",
+      "en": "the protocol / agreement",
+      "example": "O município assinou um protocolo de colaboração.",
+      "example_de": "Die Gemeinde unterzeichnete ein Kooperationsprotokoll.",
+      "example_en": "The municipality signed a collaboration protocol."
+    },
+    {
+      "pt": "o aumento salarial",
+      "de": "die Lohnerhöhung",
+      "en": "the pay rise",
+      "example": "Os sindicatos reivindicam aumentos salariais.",
+      "example_de": "Die Gewerkschaften fordern Lohnerhöhungen.",
+      "example_en": "The unions demand pay rises."
+    },
+    {
+      "pt": "o vencimento",
+      "de": "das Gehalt",
+      "en": "the salary",
+      "example": "O atraso põe em causa o pagamento de vencimentos.",
+      "example_de": "Die Verzögerung gefährdet die Zahlung der Gehälter.",
+      "example_en": "The delay jeopardises the payment of salaries."
+    }
   ]
 }
