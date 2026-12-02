@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-02",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "TRAGÉDIA NA NAZARÉ",
+      "stories": [
+        {
+          "headline": "Quatro mortos em colisão frontal no IC9",
+          "text": "Uma violenta colisão frontal entre um automóvel e uma carrinha de mercadorias, na madrugada de terça-feira, matou quatro pessoas em Valado dos Frades, na Nazaré. Entre as vítimas estão Joaquim e Maria Pombinha, um casal de vendedores de peixe de 63 anos, muito conhecido na comunidade. Seguiam para mais um dia de trabalho quando a carrinha em que viajavam foi atingida."
+        },
+        {
+          "headline": "A comunidade nazarena está em choque",
+          "text": "A tragédia abalou a Nazaré, onde o casal era presença habitual. Vitória e Samuel são os outros dois nomes confirmados entre as vítimas mortais. A Câmara manifestou pesar e a comunidade prepara homenagens."
+        }
+      ]
+    },
+    {
+      "emoji": "🔪",
+      "category": "SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Agente da PSP esfaqueado ao travar roubo",
+          "text": "Um agente da PSP ficou ferido na noite de segunda-feira depois de ter sido atacado com uma arma branca. O suspeito tinha ameaçado um segurança durante um roubo num estabelecimento comercial e foi localizado na Amadora."
+        },
+        {
+          "headline": "Jovem de 20 anos esfaqueada pelo companheiro",
+          "text": "Uma jovem de 20 anos ficou gravemente ferida depois de ter sido atacada à facada pelo companheiro, de 21 anos, em Setúbal. A PSP descreveu o caso como uma eventual tentativa de homicídio no seguimento de violência doméstica. O suspeito foi intercetado com sangue na roupa e a faca foi apreendida."
+        },
+        {
+          "headline": "Jovem de 18 anos baleado à porta de um prédio",
+          "text": "Um rapaz de 18 anos foi baleado na noite de segunda-feira à entrada de um edifício em São Domingos de Rana, Cascais. Foi surpreendido por um homem mais velho que disparou contra ele com uma caçadeira."
+        },
+        {
+          "headline": "Jerricãs apreendidos no Portinho da Arrábida",
+          "text": "A Polícia Marítima recolheu 17 jerricãs usados para transportar combustível junto ao restaurante Farol. As autoridades estão a investigar a proveniência do material."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "CIDADE DE COIMBRA",
+      "stories": [
+        {
+          "headline": "A ourivesaria mais antiga de Coimbra fecha",
+          "text": "A Ourivesaria Costa, considerada a mais antiga da cidade, encerra definitivamente a 24 de dezembro de 2026. Instalada no número 153 da rua Ferreira Borges e fundada em 1936, manteve-se em funcionamento ininterrupto durante nove décadas. A Baixa de Coimbra perde assim mais um espaço histórico do comércio tradicional."
+        },
+        {
+          "headline": "Coimbra vai ter Provedor Municipal da Pessoa com Deficiência",
+          "text": "A Câmara Municipal aprovou a criação deste novo cargo, que pretende reforçar a defesa dos direitos destes cidadãos e promover a inclusão e a acessibilidade no concelho. A proposta segue agora para votação na Assembleia Municipal."
+        },
+        {
+          "headline": "Góis leva idosos e alunos à Mata do Buçaco",
+          "text": "O Município de Góis e a Fundação Mata do Buçaco assinaram um protocolo de colaboração para facilitar o acesso da população à Mata Nacional do Buçaco, com visitas culturais e ambientais em condições preferenciais. O acordo abrange sobretudo a população sénior, a comunidade educativa e os utentes de instituições."
+        },
+        {
+          "headline": "Natal toma conta do Mercado Municipal",
+          "text": "O Mercado Municipal D. Pedro V recebe o Pai Natal, contos infantis, pinturas faciais e música ao vivo durante dezembro. O «Mercado Encantado» continua nos sábados de 5, 12 e 19, com atividades gratuitas para famílias."
+        }
+      ]
+    },
+    {
+      "emoji": "🇵🇹",
+      "category": "POLÍTICA & PAÍS",
+      "stories": [
+        {
+          "headline": "Greve de 24 horas na função pública",
+          "text": "Escolas, unidades de saúde e tribunais podem ser hoje afetados por uma greve de 24 horas dos trabalhadores da administração pública. Exigem aumentos salariais e a reposição de pontos do sistema de avaliação de desempenho."
+        },
+        {
+          "headline": "Bombeiros denunciam dívidas do Estado",
+          "text": "A Liga dos Bombeiros Portugueses alerta para atrasos nos pagamentos da ANEPC às associações humanitárias, que incluem vencimentos e subsídios. As corporações temem dificuldades no pagamento de salários."
+        },
+        {
+          "headline": "Seguro inicia Presidência Aberta com alerta para a pobreza",
+          "text": "O Presidente da República começou a segunda Presidência Aberta no Seixal com um alerta para as desigualdades. «A pobreza ainda é uma chaga social que nos envergonha», afirmou. Hoje reúne-se com o primeiro-ministro Montenegro no Montijo, num momento de tensão entre Governo e Parlamento."
+        },
+        {
+          "headline": "PCP acusa PS de inviabilizar aumento das pensões",
+          "text": "Os comunistas acusam os socialistas de tentarem esconder que bloquearam o aumento das pensões no âmbito do OE2027. O debate orçamental continua."
+        },
+        {
+          "headline": "Portugal quer ser exemplo de simplificação na UE",
+          "text": "O ministro da Reforma do Estado sublinhou em Bruxelas que Portugal está entre os três países mais avançados do bloco nesta matéria."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO",
+      "stories": [
+        {
+          "headline": "Morreu Warren Buffett aos 96 anos",
+          "text": "O empresário norte-americano, antigo presidente executivo da Berkshire Hathaway e sétimo homem mais rico do mundo segundo a Forbes, morreu tranquilamente, segundo comunicado da empresa."
+        },
+        {
+          "headline": "Morreu Michael Caine aos 93 anos",
+          "text": "O ator britânico, vencedor de dois Óscares, morreu em Londres. Foi nomeado seis vezes e ganhou como Melhor Ator Secundário por «Ana e as Suas Irmãs» e «Regras da Vida»."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "FC Porto vai denunciar Luis Suárez por vandalismo",
+          "text": "Os dragões vão apresentar queixa contra o avançado do Sporting pelos alegados estragos provocados após a derrota leonina no clássico. O Sporting contesta e exige castigos pelo gesto obsceno e cuspidelas na bancada do Dragão."
+        },
+        {
+          "headline": "Fernando Pimenta recebe voto de louvor",
+          "text": "O Município de Montemor-o-Velho distinguiu o canoísta pelo seu percurso desportivo."
+        },
+        {
+          "headline": "Académica OAF conquista sete prémios",
+          "text": "A equipa feminina foi distinguida na Gala Nacional de Futebol Feminino."
+        }
+      ]
+    },
+    {
+      "emoji": "🏘️",
+      "category": "REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Lousã baixa o IMI pelo segundo ano consecutivo",
+          "text": "A taxa passa de 0,38% para 0,37% em 2027, continuando a política de desagravamento fiscal. Em dois anos, o IMI caiu de 0,39% para 0,37% no concelho."
+        },
+        {
+          "headline": "Condeixa-a-Nova aprova orçamento de 36,85 milhões",
+          "text": "O documento desce mais de 1,4 milhões face a 2026. Foi aprovado com as abstenções de PS e PSD e o voto a favor dos eleitos do movimento do presidente."
+        },
+        {
+          "headline": "Nova ponte pedonal na Serra da Lousã",
+          "text": "A estrutura do PR2 – Rota das Aldeias do Xisto já está instalada e permite retomar em segurança a travessia, depois de a antiga ter sido destruída pela intempérie. Os amantes de caminhadas podem voltar a desfrutar do percurso."
+        },
+        {
+          "headline": "Aldeia Natal na Serra da Estrela",
+          "text": "A Cabeça, em Seia, prepara a 13.ª edição da sua Aldeia Natal entre 5 de dezembro e 6 de janeiro. As ruas de xisto transformam-se num cenário de conto de fadas construído pelos próprios habitantes, com materiais naturais."
+        },
+        {
+          "headline": "Festival da Tibórnia destaca o azeite novo",
+          "text": "O Fundão recebe entre 5 e 20 de dezembro a 23.ª edição do festival, com dez restaurantes e sete pastelarias. O azeite novo e os doces tradicionais da época são os protagonistas."
+        },
+        {
+          "headline": "Caminhada de Natal em Proença-a-Nova",
+          "text": "O Natal Rota Gourmet junta caminhada, gastronomia natalícia e animação itinerante no 234.º Passeio Pedestre, a 19 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "ENSINO & SAÚDE",
+      "stories": [
+        {
+          "headline": "Escola da Quinta das Flores vence Olimpíadas da UE",
+          "text": "O agrupamento de Coimbra venceu a VI edição das Olimpíadas da União Europeia e vai a Bruxelas. A iniciativa envolveu mais de 300 jovens das regiões de Coimbra e Leiria."
+        },
+        {
+          "headline": "SNS vai comparticipar medicamento para doença rara",
+          "text": "Doentes com uma patologia que provoca feridas na pele passam a ter apoio para um medicamento. «Um simples toque pode provocar feridas», lembra a notícia."
+        },
+        {
+          "headline": "Mais serviços gratuitos no Mercado de Natal",
+          "text": "A programação de dezembro inclui «Montras Vivas», que dá visibilidade aos comerciantes e apresenta sugestões de presentes."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "MOBILIDADE & ECONOMIA",
+      "stories": [
+        {
+          "headline": "Postos de combustível mais baratos do distrito",
+          "text": "Abastecer em Coimbra pesa de forma diferente conforme o posto. A gasolina simples 95 mais barata está nos Intermarché de Santa Clara e de Condeixa-a-Nova."
+        },
+        {
+          "headline": "FlixBus reforça serviço em Sete Rios",
+          "text": "A transportadora acrescenta 16 horários diários e passa de 24 para 40 serviços, com novas ligações a Leiria, Torres Vedras e Évora."
+        },
+        {
+          "headline": "Associação do comércio automóvel quer mudar o IUC",
+          "text": "A associação pede alterações às novas regras do imposto único de circulação, alegando impacto no mercado."
+        }
+      ]
+    },
+    {
+      "emoji": "✈️",
+      "category": "SÓ VISTO",
+      "stories": [
+        {
+          "headline": "Macaco foge do zoo e é apanhado a comer abacates",
+          "text": "O animal foi encontrado numa plantação depois de uma fuga que divertiu a região."
+        },
+        {
+          "headline": "Estudante escapa por segundos a atropelamento de comboio",
+          "text": "As imagens mostram o jovem a atravessar a linha instantes antes da passagem da composição. «Foi milagre», dizem testemunhas."
+        }
+      ]
+    }
+  ]
+}
