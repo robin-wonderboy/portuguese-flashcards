@@ -34438,5 +34438,127 @@
       "example_de": "Die Verzögerung gefährdet die Zahlung der Gehälter.",
       "example_en": "The delay jeopardises the payment of salaries."
     }
+  ],
+  "2026-12-03": [
+    {
+      "pt": "encurralado",
+      "de": "eingeschlossen / in die Enge getrieben",
+      "en": "trapped / cornered",
+      "example": "Ficaram encurralados e foram resgatados de helicóptero.",
+      "example_de": "Sie wurden eingeschlossen und per Helikopter gerettet.",
+      "example_en": "They were trapped and rescued by helicopter."
+    },
+    {
+      "pt": "a pensão",
+      "de": "die Rente",
+      "en": "pension",
+      "example": "Um erro de cálculo obrigou os pensionistas a devolver dinheiro.",
+      "example_de": "Ein Rechenfehler zwang die Rentner, Geld zurückzuzahlen.",
+      "example_en": "A calculation error forced pensioners to pay money back."
+    },
+    {
+      "pt": "genuíno",
+      "de": "echt / authentisch",
+      "en": "genuine / authentic",
+      "example": "O Natal Serrano mantém a sua genuinidade.",
+      "example_de": "Das Natal Serrano behält seine Echtheit.",
+      "example_en": "The mountain Christmas market keeps its authenticity."
+    },
+    {
+      "pt": "a bancada",
+      "de": "die Bank / Sitztribüne",
+      "en": "bench / stand",
+      "example": "A banca do casal encheu-se de flores.",
+      "example_de": "Der Stand des Paares füllte sich mit Blumen.",
+      "example_en": "The couple's market stand filled with flowers."
+    },
+    {
+      "pt": "reconhecido",
+      "de": "anerkannt",
+      "en": "recognized / renowned",
+      "example": "É uma das vozes mais reconhecidas do hip-hop nacional.",
+      "example_de": "Er ist eine der anerkanntesten Stimmen des nationalen Hip-Hop.",
+      "example_en": "He is one of the most recognized voices in national hip-hop."
+    },
+    {
+      "pt": "distinguido com",
+      "de": "ausgezeichnet mit",
+      "en": "awarded / honoured with",
+      "example": "O professor foi distinguido com um prémio nacional.",
+      "example_de": "Der Professor wurde mit einem nationalen Preis ausgezeichnet.",
+      "example_en": "The professor was honoured with a national award."
+    },
+    {
+      "pt": "render-se a",
+      "de": "sich hingeben / sich geschlagen geben",
+      "en": "to yield to / give in to",
+      "example": "O Presidente rendeu-se ao talento dos jovens.",
+      "example_de": "Der Präsident gab sich dem Talent der Jugendlichen hin.",
+      "example_en": "The President gave in to the young people's talent."
+    },
+    {
+      "pt": "o voto de louvor",
+      "de": "die lobende Erwähnung",
+      "en": "vote of praise",
+      "example": "Fernando Pimenta recebeu um voto de louvor do Município.",
+      "example_de": "Fernando Pimenta erhielt eine lobende Erwähnung der Gemeinde.",
+      "example_en": "Fernando Pimenta received a vote of praise from the municipality."
+    },
+    {
+      "pt": "desequilibrar-se",
+      "de": "das Gleichgewicht verlieren",
+      "en": "to lose one's balance",
+      "example": "A vítima desequilibrou-se e caiu.",
+      "example_de": "Das Opfer verlor das Gleichgewicht und stürzte.",
+      "example_en": "The victim lost his balance and fell."
+    },
+    {
+      "pt": "pesar na carteira",
+      "de": "ins Portemonnaie schlagen",
+      "en": "to hit the wallet",
+      "example": "Abastecer no distrito pode pesar na carteira.",
+      "example_de": "Tanken im Bezirk kann ins Portemonnaie schlagen.",
+      "example_en": "Refuelling in the district can hit your wallet."
+    },
+    {
+      "pt": "ambicionar",
+      "de": "anstreben / erhoffen",
+      "en": "to aim for",
+      "example": "A seleção ambiciona continuar a crescer na modalidade.",
+      "example_de": "Die Nationalmannschaft will in dieser Sportart weiter wachsen.",
+      "example_en": "The national team aims to keep growing in the sport."
+    },
+    {
+      "pt": "aliviar o desconforto",
+      "de": "das Unbehagen lindern",
+      "en": "to ease the discomfort",
+      "example": "Há cinco cuidados que podem ajudar a aliviar o desconforto.",
+      "example_de": "Es gibt fünf Tipps, die das Unbehagen lindern können.",
+      "example_en": "There are five tips that can help ease the discomfort."
+    },
+    {
+      "pt": "desde então",
+      "de": "seitdem",
+      "en": "since then",
+      "example": "Desde então, a situação não parou de melhorar.",
+      "example_de": "Seitdem hat sich die Lage stetig verbessert.",
+      "example_en": "Since then, the situation has kept improving."
+    },
+    {
+      "pt": "pôr mãos à obra",
+      "de": "Hand anlegen / loslegen",
+      "en": "to get to work",
+      "example": "A autarquia decidiu pôr mãos à obra ainda este ano.",
+      "example_de": "Die Gemeinde beschloss, noch dieses Jahr loszulegen.",
+      "example_en": "The municipality decided to get to work this year."
+    },
+    {
+      "pt": "desfilar",
+      "de": "defilieren / vorbeiziehen",
+      "en": "to parade",
+      "example": "O desfile de Natal vai passar pela Baixa.",
+      "example_de": "Der Weihnachtsumzug zieht durch die Innenstadt.",
+      "example_en": "The Christmas parade will go through the downtown."
+    }
   ]
 }
