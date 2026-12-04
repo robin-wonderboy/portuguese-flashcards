@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-04",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & EUROPA",
+      "stories": [
+        {
+          "headline": "Segurança e defesa europeia em debate em Coimbra",
+          "text": "A segurança e a defesa europeia vão estar em debate esta sexta-feira, 4 de dezembro, em Coimbra. A sessão «Bica pela Europa» junta especialistas para refletir sobre os desafios geopolíticos atuais e o papel da União Europeia no contexto internacional. É promovida pela Região Metropolitana de Coimbra e pelo EUROPE DIRECT, com início às 15h30."
+        },
+        {
+          "headline": "Seguro termina Presidência Aberta em Beja",
+          "text": "António José Seguro terminou em Beja a Presidência Aberta dedicada à coesão social, encerrando um ciclo de contactos pelo país."
+        }
+      ]
+    },
+    {
+      "emoji": "🚧",
+      "category": "ACIDENTES & SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Violenta colisão entre 3 carros faz 5 feridos",
+          "text": "Uma colisão rodoviária envolvendo três viaturas provocou cinco feridos na tarde de quinta-feira, na Estrada Nacional 345, que liga o Fundão à Covilhã. Um dos feridos ficou em estado grave, enquanto os outros quatro sofreram ferimentos ligeiros. Todas as vítimas foram transportadas para o Hospital da Covilhã."
+        },
+        {
+          "headline": "Agente da PSP agride namorada na fila do Dragão",
+          "text": "Um agente da PSP é suspeito de ter mordido a namorada na cara enquanto esperavam para entrar no Estádio do Dragão. O caso está sob investigação."
+        }
+      ]
+    },
+    {
+      "emoji": "🌫️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "IPMA estende aviso amarelo de nevoeiro até sábado",
+          "text": "O IPMA estendeu o aviso amarelo para os distritos de Bragança e Guarda devido à previsão de nevoeiro persistente até sábado ao meio-dia. O aviso é o menos grave de uma escala de três, mas é emitido sempre que existe risco para atividades dependentes do estado do tempo. Prevê-se céu pouco nublado, com neblina e nevoeiro no nordeste transmontano e na Beira Alta."
+        }
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO",
+      "stories": [
+        {
+          "headline": "Procura por arrendamento em Coimbra cai 29%, mas rendas sobem",
+          "text": "Cada anúncio de arrendamento recebeu em média 18 contactos no terceiro trimestre de 2026, menos 17% do que no ano anterior, segundo o idealista. Ainda assim, as rendas subiram 6,1% e o mercado continua sob forte pressão: a procura segue muito acima da oferta. Coimbra teve a segunda maior quebra do país, a seguir a Lisboa."
+        },
+        {
+          "headline": "«Não nos vão roubar o direito a morar» juntou 32 cidades",
+          "text": "A plataforma Casa para Viver mobilizou dezenas de milhares de pessoas em mais de 30 cidades, incluindo Coimbra e a Covilhã, em defesa do direito à habitação. Exigem a reversão da nova lei do arrendamento e mais regulação das rendas, dos despejos, das casas devolutas e da especulação imobiliária. Já está marcada nova manifestação para 12 de dezembro."
+        },
+        {
+          "headline": "Casal doente com filha de 10 anos teme ficar sem teto antes do Natal",
+          "text": "Uma família de três pessoas está prestes a ficar desalojada em Tavira, depois de receber ordem para abandonar a casa até 15 de dezembro. O casal, ambos doentes, recebe apoio para pagar a renda mas não tem alternativa habitacional a poucos dias do Natal."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Fecharam cerca de 250 camas de cuidados continuados este ano",
+          "text": "Cerca de 250 camas de cuidados continuados encerraram este ano, segundo a Associação Nacional de Cuidados Continuados, com mais de 40 lugares fechados só nos últimos três meses. Em seis anos foram 682 camas encerradas, nas áreas de convalescença, média e longa duração e cuidados paliativos."
+        },
+        {
+          "headline": "Alzheimer: 210 dias de espera pela primeira consulta de memória",
+          "text": "Um estudo nacional revelou que apenas 17 centros do SNS têm consulta organizada de neurologia da memória. A espera média até à primeira consulta é de 210 dias, e uma boa parte do país tem tempos de espera muito longos."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & COMUNIDADE",
+      "stories": [
+        {
+          "headline": "Fogueiras, Lego e Pais Natais em motas em Santana",
+          "text": "A freguesia de Santana, na Figueira da Foz, prepara um Natal em grande com a iniciativa «A Nossa Terra Natal 2026», de 8 de dezembro até ao final do mês. Há karaoke, ligação das luzes, exposição de Lego, teatro e até bolo-rei com Porto de Honra. A 13 de dezembro há o projeto M80, para maiores de 80 anos da freguesia."
+        },
+        {
+          "headline": "Corrida de Pais Natais promete pintar Gouveia de vermelho e branco",
+          "text": "Gouveia recebe mais uma corrida de Pais Natais, que enche as ruas da cidade de vermelho e branco nesta época festiva."
+        },
+        {
+          "headline": "Cinco truques para poupar na conta da luz no Natal",
+          "text": "A Selectra partilha dicas para manter a casa iluminada sem gastar mais: trocar as luzes antigas por LED, que duram cerca de 15 mil horas, usar um temporizador ou tomada programável, e criar o hábito de desligar a decoração quando ninguém está em casa. Pequenos pormenores fazem diferença na fatura."
+        },
+        {
+          "headline": "Receitas de Natal das famílias portuguesas num livro",
+          "text": "As receitas de Natal das famílias portuguesas estão reunidas num livro que está ao alcance de todos nesta época."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "MOTORES & MOBILIDADE",
+      "stories": [
+        {
+          "headline": "Opel lança Corsa elétrico com 281 cavalos",
+          "text": "O novo Corsa GSE já está disponível para encomenda em Portugal: 281 cavalos, dos zero aos 100 km/h em 5,5 segundos e um preço de campanha de 39.990 euros. É o Corsa de produção mais potente de sempre, combinando características de pequeno desportivo."
+        },
+        {
+          "headline": "Seis sinais de que está na hora de mudar os pneus",
+          "text": "Os especialistas apontam seis sinais de alerta para trocar os pneus antes do inverno, entre eles o desgaste do piso e as condições de segurança em estrada molhada."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO & REGIÃO",
+      "stories": [
+        {
+          "headline": "Viseu inaugura nova residência de estudantes no Seminário Maior",
+          "text": "O Seminário Maior de Viseu vai acolher uma nova residência para estudantes, com inauguração marcada para quarta-feira, 9 de dezembro, às 16h00. O espaço resulta da adaptação do terceiro e quarto pisos do edifício, no Largo de Santa Cristina, com obras já concluídas."
+        }
+      ]
+    },
+    {
+      "emoji": "🥋",
+      "category": "DESPORTO & CULTURA",
+      "stories": [
+        {
+          "headline": "Judoca olímpico João Fernando termina carreira aos 27 anos",
+          "text": "O judoca olímpico João Fernando anunciou o fim da carreira, admitindo que «a vontade já não é a mesma». Despede-se «de cabeça limpa e de coração cheio» e segue agora a carreira de piloto de aviação comercial."
+        },
+        {
+          "headline": "YouTube paga 415 milhões para transmitir os Óscares",
+          "text": "O YouTube vai pagar 415 milhões de dólares para transmitir os prémios Óscares entre 2029 e 2033."
+        }
+      ]
+    }
+  ]
+}
