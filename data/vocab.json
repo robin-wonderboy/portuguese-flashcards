@@ -34560,5 +34560,135 @@
       "example_de": "Der Weihnachtsumzug zieht durch die Innenstadt.",
       "example_en": "The Christmas parade will go through the downtown."
     }
+  ],
+  "2026-12-04": [
+    {
+      "pt": "os feridos",
+      "de": "die Verletzten",
+      "en": "the injured",
+      "example": "Um dos feridos ficou em estado grave.",
+      "example_de": "Einer der Verletzten wurde schwer verletzt.",
+      "example_en": "One of the injured was in a serious condition."
+    },
+    {
+      "pt": "o pormenor",
+      "de": "das Detail",
+      "en": "the detail",
+      "example": "Pode parecer um pormenor, mas conta.",
+      "example_de": "Es mag wie ein Detail wirken, zählt aber.",
+      "example_en": "It may seem like a detail, but it counts."
+    },
+    {
+      "pt": "a lâmpada",
+      "de": "die Glühbirne",
+      "en": "the lightbulb",
+      "example": "As lâmpadas LED gastam menos energia.",
+      "example_de": "LED-Lampen verbrauchen weniger Energie.",
+      "example_en": "LED bulbs use less energy."
+    },
+    {
+      "pt": "o ferido ligeiro",
+      "de": "der Leichtverletzte",
+      "en": "the slightly injured",
+      "example": "Quatro sofreram ferimentos ligeiros.",
+      "example_de": "Vier wurden leicht verletzt.",
+      "example_en": "Four suffered minor injuries."
+    },
+    {
+      "pt": "de coração cheio",
+      "de": "mit vollem Herzen",
+      "en": "with a full heart",
+      "example": "Despeço-me de cabeça limpa e de coração cheio.",
+      "example_de": "Ich verabschiede mich mit klarem Kopf und vollem Herzen.",
+      "example_en": "I say goodbye with a clear head and a full heart."
+    },
+    {
+      "pt": "o posicionamento",
+      "de": "die Positionierung",
+      "en": "the positioning",
+      "example": "O posicionamento da UE mudou este ano.",
+      "example_de": "Die Positionierung der EU hat sich dieses Jahr verändert.",
+      "example_en": "The EU's positioning changed this year."
+    },
+    {
+      "pt": "prestes a",
+      "de": "kurz davor",
+      "en": "about to",
+      "example": "A família está prestes a ficar sem casa.",
+      "example_de": "Die Familie steht kurz davor, kein Zuhause mehr zu haben.",
+      "example_en": "The family is about to be left without a home."
+    },
+    {
+      "pt": "a espera",
+      "de": "die Wartezeit",
+      "en": "the wait",
+      "example": "A espera média é de 210 dias.",
+      "example_de": "Die durchschnittliche Wartezeit beträgt 210 Tage.",
+      "example_en": "The average wait is 210 days."
+    },
+    {
+      "pt": "a convalescença",
+      "de": "die Genesung",
+      "en": "the convalescence",
+      "example": "Há camas de convalescença no hospital.",
+      "example_de": "Es gibt Genesungsbetten im Krankenhaus.",
+      "example_en": "There are convalescence beds in the hospital."
+    },
+    {
+      "pt": "gastar",
+      "de": "ausgeben",
+      "en": "to spend",
+      "example": "Ninguém quer gastar mais do que o necessário.",
+      "example_de": "Niemand will mehr ausgeben als nötig.",
+      "example_en": "Nobody wants to spend more than necessary."
+    },
+    {
+      "pt": "aceso",
+      "de": "eingeschaltet",
+      "en": "switched on",
+      "example": "Não deixe as luzes acesas toda a noite.",
+      "example_de": "Lassen Sie die Lichter nicht die ganze Nacht an.",
+      "example_en": "Don't leave the lights on all night."
+    },
+    {
+      "pt": "bruto",
+      "de": "roh/unbearbeitet",
+      "en": "rough/raw",
+      "example": "Os dados em bruto mostram a subida das rendas.",
+      "example_de": "Die Rohdaten zeigen den Anstieg der Mieten.",
+      "example_en": "The raw data show the rise in rents."
+    },
+    {
+      "pt": "o embrulho",
+      "de": "die Verpackung",
+      "en": "the wrapping",
+      "example": "A peça de teatro chama-se Embrulhados.",
+      "example_de": "Das Theaterstück heißt Embrulhados.",
+      "example_en": "The play is called Embrulhados."
+    },
+    {
+      "pt": "o desaire",
+      "de": "der Rückschlag",
+      "en": "the setback",
+      "example": "Foi um desaire inesperado.",
+      "example_de": "Es war ein unerwarteter Rückschlag.",
+      "example_en": "It was an unexpected setback."
+    },
+    {
+      "pt": "o desalojamento",
+      "de": "die Obdachlosigkeit",
+      "en": "the eviction/displacement",
+      "example": "O desalojamento acontece a 15 de dezembro.",
+      "example_de": "Die Räumung erfolgt am 15. Dezember.",
+      "example_en": "The eviction happens on December 15."
+    },
+    {
+      "pt": "decorar",
+      "de": "schmücken",
+      "en": "to decorate",
+      "example": "As janelas decoradas gastam mais luz.",
+      "example_de": "Geschmückte Fenster verbrauchen mehr Strom.",
+      "example_en": "Decorated windows use more electricity."
+    }
   ]
 }
