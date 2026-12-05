@@ -34690,5 +34690,127 @@
       "example_de": "Geschmückte Fenster verbrauchen mehr Strom.",
       "example_en": "Decorated windows use more electricity."
     }
+  ],
+  "2026-12-05": [
+    {
+      "pt": "a hasta pública",
+      "de": "die Versteigerung",
+      "en": "public auction",
+      "example": "Os espaços vão ser colocados em hasta pública.",
+      "example_de": "Die Flächen werden versteigert.",
+      "example_en": "The spaces go to public auction."
+    },
+    {
+      "pt": "ilegalmente",
+      "de": "illegal",
+      "en": "illegally",
+      "example": "O marisco foi apanhado ilegalmente.",
+      "example_de": "Die Meeresfrüchte wurden illegal gesammelt.",
+      "example_en": "The shellfish was caught illegally."
+    },
+    {
+      "pt": "o berbigão",
+      "de": "die Herzmuschel",
+      "en": "cockle",
+      "example": "Apreenderam 122 quilos de berbigão.",
+      "example_de": "Sie beschlagnahmten 122 Kilo Herzmuscheln.",
+      "example_en": "They seized 122 kilos of cockles."
+    },
+    {
+      "pt": "sem inscrição",
+      "de": "ohne Anmeldung",
+      "en": "without registration",
+      "example": "A entrada é gratuita, sem inscrição.",
+      "example_de": "Der Eintritt ist frei, ohne Anmeldung.",
+      "example_en": "Entry is free, without registration."
+    },
+    {
+      "pt": "despedido",
+      "de": "gekündigt, entlassen",
+      "en": "dismissed, fired",
+      "example": "Os trabalhadores foram despedidos por SMS.",
+      "example_de": "Die Arbeiter wurden per SMS entlassen.",
+      "example_en": "The workers were fired by text message."
+    },
+    {
+      "pt": "a lixeira",
+      "de": "der Mülleimer, die Mülldeponie",
+      "en": "rubbish bin, dump",
+      "example": "O espaço público não é uma lixeira.",
+      "example_de": "Der öffentliche Raum ist keine Mülldeponie.",
+      "example_en": "Public space is not a dump."
+    },
+    {
+      "pt": "indignado",
+      "de": "empört",
+      "en": "outraged",
+      "example": "A Junta de Freguesia ficou indignada.",
+      "example_de": "Die Gemeindeverwaltung war empört.",
+      "example_en": "The parish council was outraged."
+    },
+    {
+      "pt": "a quadra festiva",
+      "de": "die Festtage",
+      "en": "festive season",
+      "example": "Durante a quadra festiva.",
+      "example_de": "Während der Festtage.",
+      "example_en": "During the festive season."
+    },
+    {
+      "pt": "o berbigoeiro",
+      "de": "der Muschelkescher",
+      "en": "cockle rake",
+      "example": "Encontraram um berbigoeiro na viatura.",
+      "example_de": "Sie fanden einen Muschelkescher im Auto.",
+      "example_en": "They found a cockle rake in the vehicle."
+    },
+    {
+      "pt": "a indiferença",
+      "de": "die Gleichgültigkeit",
+      "en": "indifference",
+      "example": "O PS acusa o Governo de indiferença.",
+      "example_de": "Die PS wirft der Regierung Gleichgültigkeit vor.",
+      "example_en": "The PS accuses the government of indifference."
+    },
+    {
+      "pt": "a bica",
+      "de": "der Kaffee (Espresso)",
+      "en": "espresso (colloquial)",
+      "example": "Uma bica pela Europa.",
+      "example_de": "Ein Espresso für Europa.",
+      "example_en": "An espresso for Europe."
+    },
+    {
+      "pt": "a apanha",
+      "de": "das Sammeln, die Ernte",
+      "en": "picking, harvesting",
+      "example": "A apanha desta espécie é regulada.",
+      "example_de": "Das Sammeln dieser Art ist geregelt.",
+      "example_en": "Harvesting this species is regulated."
+    },
+    {
+      "pt": "o salão nobre",
+      "de": "der Festsaal",
+      "en": "main hall",
+      "example": "A sessão é no Salão Nobre.",
+      "example_de": "Die Sitzung findet im Festsaal statt.",
+      "example_en": "The session is in the main hall."
+    },
+    {
+      "pt": "a licitação",
+      "de": "das Gebot",
+      "en": "bidding",
+      "example": "Os valores base de licitação começam nos 50 euros.",
+      "example_de": "Die Mindestgebote beginnen bei 50 Euro.",
+      "example_en": "Starting bids begin at 50 euros."
+    },
+    {
+      "pt": "atrevido",
+      "de": "kühn, frech",
+      "en": "bold, cheeky",
+      "example": "Foi uma proposta atrevida aos ladrões.",
+      "example_de": "Es war ein kühner Vorschlag an die Diebe.",
+      "example_en": "It was a bold proposal to the thieves."
+    }
   ]
 }
