@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-05",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "👶",
+      "category": "CIDADE & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Mercado D. Pedro V vai a hasta pública com 30 espaços",
+          "text": "A Câmara de Coimbra põe a concurso nove lojas e 21 bancas no Mercado Municipal D. Pedro V. A sessão é a 10 de dezembro, às 10:00, no Salão Nobre dos Paços do Concelho, com valores base de licitação a partir dos 50 euros. Os espaços destinam-se a produtos alimentares e não alimentares."
+        },
+        {
+          "headline": "Bebés do Hospital de São Sebastião com entrada vitalícia no Perlim",
+          "text": "Dois bebés nascidos naquela unidade de Santa Maria da Feira receberam kits que lhes garantem entrada gratuita vitalícia no Perlim. Francisco e Camila são os mais recentes beneficiários do projeto «Criar Raízes», que liga as crianças nascidas no hospital ao concelho."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "TRANSPORTES & REGIÃO",
+      "stories": [
+        {
+          "headline": "Montemor-o-Velho recebe 25 milhões para ligação ferroviária",
+          "text": "O investimento vai para a duplicação e eletrificação de 3,4 quilómetros de via entre Verride e Marujal, no Ramal de Alfarelos. A empreitada arrancou com a assinatura do auto de consignação e está enquadrada no Programa Nacional de Investimentos 2030. Vai permitir o cruzamento de comboios de mercadorias com 750 metros e reforçar a ligação ao Porto da Figueira da Foz."
+        },
+        {
+          "headline": "Gasóleo e gasolina voltam a subir na próxima semana",
+          "text": "Segundo a estimativa do ACP, o gasóleo sobe 1,5 cêntimos por litro e a gasolina quatro cêntimos. É o fim de várias semanas de descidas consecutivas."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Estação Nova de Coimbra transformada em Estação de Natal",
+          "text": "A antiga estação ferroviária abriu esta sexta-feira com pista de gelo, carrossel, comboio infantil e casa do Pai Natal. Todas as atividades são gratuitas até 3 de janeiro, e há ainda oficinas, food trucks e espetáculos de vídeo mapping. A programação natalícia da cidade representa um investimento de cerca de 300 mil euros."
+        },
+        {
+          "headline": "Seis igrejas de Ílhavo recebem concertos gratuitos",
+          "text": "O ciclo «Concertos no Natal» leva música a seis igrejas das quatro freguesias do concelho, entre 9 e 17 de dezembro. O programa vai da ópera à música coral e ao repertório natalício."
+        },
+        {
+          "headline": "Presépios em croché feitos à mão em Coimbra",
+          "text": "Há presépios de croché feitos à mão na cidade, e até saquinhos-surpresa por 2 euros."
+        },
+        {
+          "headline": "Portugueses atravessam a fronteira para comprar bacalhau mais barato",
+          "text": "Com o Natal à porta, há quem faça quilómetros até à Galiza, onde o quilo do bacalhau pode custar menos dez euros do que em Portugal."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA",
+      "stories": [
+        {
+          "headline": "GNR apreende 122 quilos de berbigão apanhado ilegalmente",
+          "text": "A apreensão aconteceu numa ação de fiscalização rodoviária na Lagoa de Óbidos. Os militares encontraram sacos com bivalves e um berbigoeiro na viatura abordada."
+        },
+        {
+          "headline": "Falsos funcionários da EDP ameaçam mulher com faca",
+          "text": "Dois homens fizeram-se passar por funcionários da EDP e convenceram a vítima de que iam fazer uma revisão, em Macedo de Cavaleiros. Ameaçaram-na com uma faca e levaram ouro e dinheiro."
+        },
+        {
+          "headline": "Homem morre em despiste na Estrada Regional 314",
+          "text": "A vítima, de 37 anos, estava em paragem cardiorrespiratória quando os bombeiros chegaram, em Carrazedo de Montenegro, Valpaços. Não foi possível reanimá-la."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Internamentos por gripe mais do que triplicaram",
+          "text": "Mais de 60 mil pessoas foram internadas em Portugal em 2025 com diagnóstico respiratório principal, e 17,2% desses episódios terminaram em morte. Os dados são do Observatório Nacional das Doenças Respiratórias, divulgado pela Fundação Portuguesa do Pulmão."
+        },
+        {
+          "headline": "Presidente da República quer acordo entre partidos na saúde",
+          "text": "No fim da Presidência Aberta sobre coesão social, em Beja, António José Seguro disse que quer os partidos a entender-se em políticas plurianuais. Começaria por um orçamento e um plano de recursos humanos."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE & EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "ISMT abre sala de estudo noturna na Baixa de Coimbra",
+          "text": "A sala fica na Rua Ferreira Borges e é gratuita para estudantes de todas as instituições da cidade, sem inscrição. Numa primeira fase funciona de segunda a quinta, das 20:00 às 08:00, com intenção de alargar o horário aos fins de semana."
+        },
+        {
+          "headline": "Professor da UC distinguido por trabalho com pessoas com deficiência",
+          "text": "Fernando Henriques, da Escola Superior de Enfermagem da UC, recebeu o Prémio Maria de Lurdes Sales Luís 2026. A distinção reconhece a carreira dedicada à inclusão da pessoa com deficiência motora e à recuperação da autonomia."
+        }
+      ]
+    },
+    {
+      "emoji": "🏭",
+      "category": "EMPRESAS & ECONOMIA",
+      "stories": [
+        {
+          "headline": "Trabalhadoras despedidas por SMS numa têxtil de Famalicão",
+          "text": "Mais de 40 trabalhadoras de uma empresa têxtil em Esmeriz vão ficar desempregadas na sequência da insolvência da fábrica. A decisão foi comunicada por mensagem durante a noite; a empresa justifica-se com a falta de encomendas."
+        }
+      ]
+    },
+    {
+      "emoji": "🗑️",
+      "category": "COMUNIDADE",
+      "stories": [
+        {
+          "headline": "Junta de Penacova indignada com lixo abandonado em espaço público",
+          "text": "A Junta de Freguesia de Friúmes e Paradela partilhou imagens de lixo e monos deixados num espaço destinado a excedentes agrícolas. O apelo à população é claro: «o espaço público não é uma lixeira»."
+        }
+      ]
+    },
+    {
+      "emoji": "🛡️",
+      "category": "EUROPA & POLÍTICA",
+      "stories": [
+        {
+          "headline": "Coimbra debate se a Europa está preparada para uma guerra",
+          "text": "O debate juntou a eurodeputada Lídia Pereira e o especialista Tiago André Lopes no ISMT, na iniciativa «Bica pela Europa». Falou-se de segurança energética, da história dos conflitos no continente e da necessidade de uma política de defesa comum entre os 27."
+        },
+        {
+          "headline": "Seguro acusa Governo de indiferença, PS saúda Presidência Aberta",
+          "text": "O secretário-geral do PS criticou a postura do Governo enquanto saudava a Presidência Aberta dedicada à coesão social, que terminou em Beja."
+        }
+      ]
+    }
+  ]
+}
