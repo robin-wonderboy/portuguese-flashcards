@@ -34812,5 +34812,103 @@
       "example_de": "Es war ein kühner Vorschlag an die Diebe.",
       "example_en": "It was a bold proposal to the thieves."
     }
+  ],
+  "2026-12-06": [
+    {
+      "pt": "desalojados",
+      "de": "obdachlos gewordene Personen",
+      "en": "people left homeless",
+      "example": "Há 23 desalojados em São Miguel.",
+      "example_de": "Auf São Miguel gibt es 23 obdachlos gewordene Personen.",
+      "example_en": "There are 23 people left homeless in São Miguel."
+    },
+    {
+      "pt": "frisado",
+      "de": "betont",
+      "en": "emphasised",
+      "example": "O responsável frisou que o conceito mudou.",
+      "example_de": "Der Verantwortliche betonte, dass sich das Konzept geändert habe.",
+      "example_en": "The manager stressed that the concept has changed."
+    },
+    {
+      "pt": "o desgaste",
+      "de": "die Abnutzung",
+      "en": "the wear",
+      "example": "O desgaste do piso não é o único indicador.",
+      "example_de": "Die Abnutzung des Profils ist nicht der einzige Hinweis.",
+      "example_en": "Tread wear is not the only indicator."
+    },
+    {
+      "pt": "o sinistrado",
+      "de": "der Geschädigte",
+      "en": "the victim/affected person",
+      "example": "O Governo prometeu apoio aos sinistrados.",
+      "example_de": "Die Regierung versprach den Geschädigten Unterstützung.",
+      "example_en": "The government promised support to those affected."
+    },
+    {
+      "pt": "o pica-pau",
+      "de": "das Schweinefleischgericht (Pica-pau)",
+      "en": "pork tips dish",
+      "example": "A antiga taberna vendia orelha e pica-pau.",
+      "example_de": "Die alte Taverne verkaufte Schweineohr und Pica-pau.",
+      "example_en": "The old tavern sold pig's ear and pica-pau."
+    },
+    {
+      "pt": "o recital",
+      "de": "das Konzert/der Vortragsabend",
+      "en": "the recital",
+      "example": "A primeira iniciativa é um recital de canto gregoriano.",
+      "example_de": "Die erste Veranstaltung ist ein Konzert mit gregorianischem Gesang.",
+      "example_en": "The first event is a Gregorian chant recital."
+    },
+    {
+      "pt": "debilidado",
+      "de": "geschwächt",
+      "en": "weakened",
+      "example": "A águia foi encontrada em estado debilitado.",
+      "example_de": "Der Adler wurde in geschwächtem Zustand gefunden.",
+      "example_en": "The eagle was found in a weakened state."
+    },
+    {
+      "pt": "o gorro",
+      "de": "die Mütze",
+      "en": "the beanie/hat",
+      "example": "A inscrição inclui um gorro de Pai Natal.",
+      "example_de": "Die Anmeldung beinhaltet eine Weihnachtsmütze.",
+      "example_en": "Registration includes a Santa hat."
+    },
+    {
+      "pt": "sob reserva",
+      "de": "unter Vorbehalt",
+      "en": "with reservations",
+      "example": "É sempre um risco dizer este valor sob reserva.",
+      "example_de": "Es ist immer ein Risiko, diesen Wert unter Vorbehalt zu nennen.",
+      "example_en": "It is always a risk to state this figure with reservations."
+    },
+    {
+      "pt": "o fuzilamento",
+      "de": "die Erschießung",
+      "en": "the firing squad execution",
+      "example": "Foi morto por um pelotão de fuzilamento.",
+      "example_de": "Er wurde von einem Erschießungskommando getötet.",
+      "example_en": "He was killed by a firing squad."
+    },
+    {
+      "pt": "o pelotão",
+      "de": "der Trupp",
+      "en": "the squad/platoon",
+      "example": "Um pelotão de fuzilamento executou o ataque.",
+      "example_de": "Ein Erschießungskommando vollstreckte die Hinrichtung.",
+      "example_en": "A firing squad carried out the execution."
+    },
+    {
+      "pt": "a ave de rapina",
+      "de": "der Greifvogel",
+      "en": "the bird of prey",
+      "example": "Esta ave de rapina diurna está quase ameaçada.",
+      "example_de": "Dieser tagaktive Greifvogel ist fast bedroht.",
+      "example_en": "This diurnal bird of prey is near threatened."
+    }
   ]
 }
