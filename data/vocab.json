@@ -34910,5 +34910,103 @@
       "example_de": "Dieser tagaktive Greifvogel ist fast bedroht.",
       "example_en": "This diurnal bird of prey is near threatened."
     }
+  ],
+  "2026-12-07": [
+    {
+      "pt": "a pradaria marinha",
+      "de": "die Seegraswiese",
+      "en": "the seagrass meadow",
+      "example": "O Mondego vai receber fundos para salvar pradarias marinhas.",
+      "example_de": "Der Mondego erhält Mittel zum Schutz der Seegraswiesen.",
+      "example_en": "The Mondego will receive funds to save seagrass meadows."
+    },
+    {
+      "pt": "o restauro",
+      "de": "die Wiederherstellung",
+      "en": "the restoration",
+      "example": "São 11 projetos de conservação e restauro.",
+      "example_de": "Es sind 11 Projekte für Erhalt und Wiederherstellung.",
+      "example_en": "There are 11 conservation and restoration projects."
+    },
+    {
+      "pt": "a botija de gás",
+      "de": "die Gasflasche",
+      "en": "the gas cylinder",
+      "example": "Pelo menos uma botija de gás rebentou.",
+      "example_de": "Mindestens eine Gasflasche explodierte.",
+      "example_en": "At least one gas cylinder exploded."
+    },
+    {
+      "pt": "o croché",
+      "de": "die Häkelarbeit",
+      "en": "the crochet",
+      "example": "Quase 230 voluntários fizeram a árvore em croché.",
+      "example_de": "Fast 230 Freiwillige häkelten den Baum.",
+      "example_en": "Nearly 230 volunteers crocheted the tree."
+    },
+    {
+      "pt": "a ceia",
+      "de": "das Festessen",
+      "en": "the festive supper",
+      "example": "Haverá uma ceia de Passagem de Ano.",
+      "example_de": "Es gibt ein Festessen zum Jahreswechsel.",
+      "example_en": "There will be a New Year's Eve supper."
+    },
+    {
+      "pt": "a postura",
+      "de": "die Haltung",
+      "en": "the stance",
+      "example": "Prometeu uma postura forte junto do Governo.",
+      "example_de": "Er versprach eine starke Haltung gegenüber der Regierung.",
+      "example_en": "He promised a strong stance with the government."
+    },
+    {
+      "pt": "penalizar",
+      "de": "bestrafen",
+      "en": "to penalize",
+      "example": "A medida pretende penalizar os consumos excessivos.",
+      "example_de": "Die Maßnahme soll übermäßigen Verbrauch bestrafen.",
+      "example_en": "The measure aims to penalize excessive consumption."
+    },
+    {
+      "pt": "a igreja",
+      "de": "die Kirche",
+      "en": "the church",
+      "example": "O recital é na Igreja da Rainha Santa Isabel.",
+      "example_de": "Das Konzert ist in der Kirche Rainha Santa Isabel.",
+      "example_en": "The recital is at the Rainha Santa Isabel Church."
+    },
+    {
+      "pt": "ternurento",
+      "de": "zärtlich/rührend",
+      "en": "tender/endearing",
+      "example": "Protagonizaram um dos momentos mais ternurentos.",
+      "example_de": "Sie erlebten einen der zärtlichsten Momente.",
+      "example_en": "They featured one of the most tender moments."
+    },
+    {
+      "pt": "brilhante",
+      "de": "glänzend/brillant",
+      "en": "brilliant",
+      "example": "Terminou 2026 com um brilhante conjunto de resultados.",
+      "example_de": "Sie beendete 2026 mit glänzenden Ergebnissen.",
+      "example_en": "She ended 2026 with a brilliant set of results."
+    },
+    {
+      "pt": "a malha",
+      "de": "das Gestrick",
+      "en": "the knit",
+      "example": "Fizeram a árvore em malha e croché.",
+      "example_de": "Sie machten den Baum aus Strick und Häkel.",
+      "example_en": "They made the tree from knit and crochet."
+    },
+    {
+      "pt": "sincero",
+      "de": "aufrichtig",
+      "en": "sincere",
+      "example": "Renovou o seu apelo sincero para pôr fim à guerra.",
+      "example_de": "Er erneuerte seinen aufrichtigen Appell für Frieden.",
+      "example_en": "He renewed his sincere appeal to end the war."
+    }
   ]
 }
