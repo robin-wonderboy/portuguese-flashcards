@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-08",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Estação Nova de Coimbra virou Estação de Natal",
+          "text": "O espaço abriu a 4 de dezembro com pista de gelo, carrossel, comboio infantil e casa do Pai Natal. Todas as atividades são gratuitas e podem ser aproveitadas até 3 de janeiro."
+        },
+        {
+          "headline": "Presépio de cortiça em Cantanhede chega à 13.ª edição",
+          "text": "O Monumental Presépio de Cortiça, de Samuel Machado, é feito com milhares de rolhas reaproveitadas e já tem habitações, lojas, moinhos e até um castelo. Pode ser visitado na Escola Conde Ferreira."
+        },
+        {
+          "headline": "Pista de gelo gratuita em Mira",
+          "text": "Instalada no Jardim do Visconde, foi inaugurada no domingo com centenas de pessoas. A noite teve atuação do Coro Intergeracional acompanhado pela Banda J."
+        },
+        {
+          "headline": "Desfile de Natal em Oliveira do Hospital",
+          "text": "Renas, duendes, fanfarra e até o Stitch prometem encher as ruas da vila."
+        },
+        {
+          "headline": "Pai Natal chegou de jipe em Albergaria-a-Velha",
+          "text": "Trocou o trenó por um jipe dos Bombeiros Voluntários e entrou na Bola Gigante do Lugar das Cores, perante centenas de crianças. Houve distribuição de doces e muitas fotografias."
+        }
+      ]
+    },
+    {
+      "emoji": "🚔",
+      "category": "SEGURANÇA & JUSTIÇA",
+      "stories": [
+        {
+          "headline": "Ministério da Justiça sofre ataque de cibersegurança",
+          "text": "O MJ identificou um incidente que se traduziu na alteração indevida dos conteúdos de um dos seus sítios de internet. Trata-se de um ataque do tipo defacement, em que o invasor obtém acesso ao servidor e troca as páginas."
+        },
+        {
+          "headline": "A1: colisão entre carro e reboque faz um morto e dois feridos",
+          "text": "O acidente ocorreu na madrugada desta terça-feira, junto a Alverca. Uma vítima foi transportada para o Hospital de Vila Franca de Xira e uma terceira pessoa recebeu assistência no local."
+        },
+        {
+          "headline": "Vendedor de automóveis desaparecido no Algarve",
+          "text": "A Polícia Judiciária admite a hipótese de rapto por ajuste de contas. Um dos pormenores investigados é a presença de cinco cães de guarda na propriedade, que não terão ladrado."
+        },
+        {
+          "headline": "Menina de 12 anos em estado grave em Abrantes",
+          "text": "Caiu de uma varanda do terceiro andar, na Urbanização da Samarra. Foram mobilizados os Bombeiros, uma equipa da VMER e um helicóptero do INEM."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Gripe das aves detetada em Coimbra, Guarda e Castelo Branco",
+          "text": "Portugal soma oito focos confirmados, com mais de 22.000 animais infetados. Na Guarda há um foco numa exploração comercial com 22.083 perus de engorda; em Coimbra e no Fundão os focos foram detetados em gaivotas."
+        },
+        {
+          "headline": "Guarda aprova por unanimidade centro oncológico regional",
+          "text": "A Assembleia Municipal aprovou com 78 votos uma moção a reivindicar a criação de um centro de diagnóstico e tratamento oncológico integrado na ULS da Guarda."
+        },
+        {
+          "headline": "Conversa sobre saúde mental no Bairro da Relvinha",
+          "text": "A sessão do projeto \"Saúde à Conversa\" decorre a 16 de dezembro, das 15h00 às 17h00, na Associação Semearrelvinhas. Entrada livre."
+        }
+      ]
+    },
+    {
+      "emoji": "💰",
+      "category": "ECONOMIA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Via Verde volta a aumentar preços em 2027",
+          "text": "Os novos tarifários entram em vigor a 18 de janeiro de 2027, com subidas superiores a 30% em alguns casos. A subscrição Via Verde Mobilidade passa a custar 2,49 euros por mês."
+        },
+        {
+          "headline": "Pensionistas recebem suplemento até 200 euros",
+          "text": "O apoio extraordinário foi pago com a pensão de dezembro e é atribuído automaticamente, sem necessidade de requerimento. Destina-se a quem recebe reformas mais baixas."
+        },
+        {
+          "headline": "TAP: Montenegro quer avançar já para venda de 100% à Lufthansa",
+          "text": "O primeiro-ministro diz que o Estado não pode perder tempo e classifica a operação como \"uma oportunidade de ouro\"."
+        },
+        {
+          "headline": "Portugueses atravessam a fronteira para comprar bacalhau mais barato",
+          "text": "Com o Natal à porta, muitos optam por ir à Galiza, onde o quilo em Vigo pode custar menos dez euros do que em Portugal. O bacalhau não pode faltar na mesa da consoada."
+        },
+        {
+          "headline": "Anadia mantém desconto no IRS em 2027",
+          "text": "O município aprovou as taxas municipais para 2027: IMI, participação no IRS e Derrama mantêm-se inalterados."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "MOBILIDADE",
+      "stories": [
+        {
+          "headline": "Peugeot já tem cinco híbridos plug-in",
+          "text": "O novo 408 Plug-In Hybrid chega a Portugal com 240 cv, o mais potente dos híbridos plug-in da marca. Junta-se às berlinas 308 e 308 SW e aos SUV 3008 e 5008."
+        },
+        {
+          "headline": "Seis sinais de que está na hora de mudar os pneus",
+          "text": "Com a chuva e o frio, a verificação da profundidade do piso e do estado dos pneus volta a ser essencial."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA LOCAL & REGIÃO",
+      "stories": [
+        {
+          "headline": "Vagos homenageia autarcas dos últimos 50 anos",
+          "text": "O município presta tributo a quem liderou o concelho nas últimas cinco décadas."
+        },
+        {
+          "headline": "Miranda do Corvo cria espaço verde em homenagem ao médico Jaime Ilharco",
+          "text": "O novo espaço vai nascer no centro da vila."
+        },
+        {
+          "headline": "Peniche inaugura incubadora de 7 milhões para a economia do mar",
+          "text": "O investimento quer apoiar empresas ligadas ao mar."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO & ENSINO",
+      "stories": [
+        {
+          "headline": "Politécnico de Coimbra entra pela 1.ª vez no QS Sustainability Ranking",
+          "text": "A UPCoimbra surge na banda 1501+ da edição 2027. A QS avaliou 2003 instituições de 107 territórios em impacto social, ambiental e governação."
+        },
+        {
+          "headline": "Escolas podem copiar a carta de condução e tirar pontos",
+          "text": "A proposta da Missão Escola Pública cria uma \"Caderneta de Cidadania por Pontos\" para penalizar comportamentos violentos e indisciplina entre alunos."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & COMUNIDADE",
+      "stories": [
+        {
+          "headline": "Coimbra despede-se do projeto \"À Altura da Canção\"",
+          "text": "Depois de semanas a levar concertos às varandas do centro histórico, o projeto tem o último concerto com Constança Ochoa e Isabel Martinez, com o Coro Sem Maneira."
+        },
+        {
+          "headline": "Biblioteca Municipal Miguel Torga inaugura exposição de Ricardo Ladeira",
+          "text": "Mais uma proposta cultural para os próximos dias em Coimbra."
+        }
+      ]
+    },
+    {
+      "emoji": "📱",
+      "category": "TECNOLOGIA",
+      "stories": [
+        {
+          "headline": "WhatsApp passa a integrar grupos com outras apps na Europa",
+          "text": "A Meta começou a permitir grupos entre o WhatsApp e plataformas externas, resultado das exigências da Lei dos Mercados Digitais. A primeira app a beneficiar é a Balsio."
+        }
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "category": "ACIDENTES & MAU TEMPO",
+      "stories": [
+        {
+          "headline": "Incêndio na Navigator na Figueira da Foz",
+          "text": "Um pequeno foco de incêndio num equipamento deflagrou segunda-feira à noite em Lavos e já está extinto. O alerta foi dado às 22:21."
+        },
+        {
+          "headline": "Motards encontram idoso desaparecido numa mata em Amares",
+          "text": "Adelino Costa, de 83 anos, foi encontrado sem vida no domingo. O funeral realiza-se quarta-feira, dia 9, na Igreja Paroquial de Amares."
+        },
+        {
+          "headline": "SINAPOL ativa fundo para apoiar polícias dos Açores",
+          "text": "O fundo de solidariedade apoia associados cujas habitações e viaturas ficaram danificadas pelo mau tempo da madrugada de sábado."
+        }
+      ]
+    }
+  ]
+}
