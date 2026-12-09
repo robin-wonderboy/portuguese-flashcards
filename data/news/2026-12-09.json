@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-09",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "COIMBRA & CRIME",
+      "stories": [
+        {
+          "headline": "Sinal do telemóvel levou PJ ao corpo de jovem executado a tiro em Coimbra",
+          "text": "Rogério Carvalheiro, de 19 anos, foi raptado na sexta-feira em Coimbra e encontrado morto numa zona de mato, a cerca de 12 quilómetros do local do sequestro. O corpo apresentava marcas de agressão e seis ferimentos de disparos de caçadeira. Uma alegada dívida de 20 mil euros poderá estar na origem do crime, ligado a um esquema de burlas informáticas."
+        },
+        {
+          "headline": "Não se sentia seguro e preparava-se para deixar Portugal",
+          "text": "Rogério tinha comprado um bilhete de avião e estava a preparar a saída do país por não se sentir seguro. Durante o cativeiro, os suspeitos terão feito uma videochamada a amigos da vítima. A PJ apreendeu material informático na residência dos suspeitos."
+        },
+        {
+          "headline": "Fundação ADFP vai repensar projeto para o Planalto do Ingote",
+          "text": "O projeto pensado em 2009 para o Planalto do Ingote deve ser abandonado. Jaime Ramos, presidente da Fundação ADFP, admite repensar toda a intervenção prevista para aquela zona da cidade."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Natal Serrano da Pampilhosa da Serra começa já na quinta-feira",
+          "text": "A edição de 2026 decorre entre 10 e 22 de dezembro, com mais espaço, dois dias adicionais de programação e um investimento a rondar os 350 mil euros. No ano passado o evento recebeu mais de 15 mil visitantes. O autarca Jorge Custódio garante: «Este já não é o Natal Serrano só da Pampilhosa, é da região.»"
+        },
+        {
+          "headline": "Bolo Rei Gourmet do Café Santa Cruz recupera tradição com mais de 70 anos",
+          "text": "O histórico café de Coimbra voltou a lançar a sua edição especial de Natal, com raízes documentadas no Natal de 1952. A receita leva frutos secos, frutas cristalizadas, vinho do Porto e rum, pesa cerca de um quilo e custa 29,50 euros. Está disponível apenas até à véspera de Natal."
+        },
+        {
+          "headline": "Pai Natal passeia pela Figueira da Foz num carro dos bombeiros",
+          "text": "A iniciativa «O Natal Mora Aqui», promovida pela associação comercial e pelo município, levou o Pai Natal às principais ruas da cidade acompanhado pelos Bombeiros Voluntários. O objetivo é levar o espírito natalício ao comércio local."
+        },
+        {
+          "headline": "Há uma caminhada de Pais Natais a encher Coimbra",
+          "text": "A «Caminhada dos Pais Natais», organizada pelos Trilhos.CDP, está a registar forte adesão e promete encher a cidade de espírito natalício."
+        },
+        {
+          "headline": "Casa em Viseu transformada num mundo mágico com milhares de luzes",
+          "text": "Dois irmãos em Silgueiros transformaram a casa da família num cenário de conto de Natal com milhares de luzes e um túnel iluminado. Em Famalicão, outra casa tem 63 mil luzes LED, presépio e música, e atrai visitantes de outras localidades."
+        },
+        {
+          "headline": "A Casa do Pai Natal que atraía multidões em Soure não vai abrir",
+          "text": "A tradicional Casa do Pai Natal da Granja do Ulmeiro, no concelho de Soure, não vai receber visitantes este Natal."
+        },
+        {
+          "headline": "Ofereciam vinho a quem não tinha na véspera de Natal",
+          "text": "Nas aldeias da Beira Alta existia o «Dom do Vinho»: oferecer vinho às famílias que não tinham produção própria, numa partilha entre vizinhos. Uma tradição hoje praticamente desaparecida, recordada pelo historiador Alberto Correia."
+        }
+      ]
+    },
+    {
+      "emoji": "🚑",
+      "category": "ACIDENTES & SOCORRO",
+      "stories": [
+        {
+          "headline": "Sérgio Jesus perde a vida em violenta colisão na A1",
+          "text": "A colisão entre um automóvel ligeiro e um reboque ocorreu na madrugada desta terça-feira, junto a Alverca, ao quilómetro 12 no sentido sul-norte. O acidente provocou ainda dois feridos e condicionou fortemente a circulação. Foram mobilizados bombeiros, a VMER do Hospital Beatriz Ângelo, o INEM, a Brisa e a GNR."
+        },
+        {
+          "headline": "Choque frontal faz um morto na EN 16",
+          "text": "Uma mulher morreu e três pessoas ficaram feridas numa colisão frontal entre dois carros, junto a Póvoa de Sobrinhos, concelho de Viseu. Uma das vítimas entrou em paragem cardiorrespiratória e o óbito foi declarado no local. Registaram-se ainda um ferido grave e dois ligeiros."
+        },
+        {
+          "headline": "Colisão em Góis faz dois feridos",
+          "text": "Uma colisão entre dois veículos ligeiros provocou dois feridos ligeiros em Góis, ocorrida em frente a um estabelecimento da vila."
+        },
+        {
+          "headline": "Bombeiros descem por cordas para salvar cão que caiu num poço",
+          "text": "Os Bombeiros Voluntários de Mesão Frio resgataram um cão que terá caído num poço, recorrendo a técnicas de resgate em grande ângulo e progressão por cordas. O animal foi retirado em segurança."
+        },
+        {
+          "headline": "Mulher de 76 anos tenta salvar a cozinha das chamas e acaba no hospital",
+          "text": "O incêndio deflagrou na cozinha do apartamento, em Valbom, Gondomar, junto ao fogão e ao exaustor. A idosa inalou fumo e sofreu queimaduras nas vias respiratórias, sendo transportada para o Hospital de Santo António, no Porto. A habitação ficou sem condições de habitabilidade."
+        },
+        {
+          "headline": "Criança de quatro anos resgatada após queda na Berlenga",
+          "text": "O alerta foi recebido pelas 15h10 através do CODU de Coimbra. A criança sofreu várias escoriações na face e foi transportada, acompanhada pelos pais, para o cais da Ribeira Velha, em Peniche, em estado estável."
+        },
+        {
+          "headline": "Um homem e um cão resgatados de helicóptero após ficarem encurralados",
+          "text": "A operação de socorro exigiu meios aéreos para retirar o homem e o animal de uma zona de difícil acesso."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & PAÍS",
+      "stories": [
+        {
+          "headline": "Ciberataque ao Ministério da Justiça não afetou Citius nem registos",
+          "text": "O ministério liderado por Rita Alarcão Júdice garantiu que o ataque não afetou a plataforma Citius nem os portais do IRN e do INPI. Já foram iniciados os trabalhos de reposição da Plataforma Digital da Justiça."
+        },
+        {
+          "headline": "Guardas prisionais preocupados com possível acesso a dados por criminosos",
+          "text": "O Sindicato Nacional do Corpo da Guarda Prisional alerta para um «risco latente» de que dados dos serviços prisionais tenham sido acedidos por organizações criminosas, o que representa uma ameaça direta à integridade física dos agentes."
+        },
+        {
+          "headline": "Ventura acusa Montenegro de querer criar uma «crise artificial» com a TAP",
+          "text": "O presidente do Chega diz suspeitar que o primeiro-ministro está «desesperado para encaixar» capital ou que existe uma «negociata» na venda total da companhia aérea. Ainda assim, não rejeita apoiar a privatização desde que haja regras claras para nomeações, rotas essenciais e salvaguarda dos trabalhadores."
+        },
+        {
+          "headline": "Chega instala estrutura polémica: «Volta para a tua terra»",
+          "text": "O Chega de Beja apresentou uma campanha contra a imigração irregular com uma estrutura publicitária móvel. O primeiro protótipo foi colocado junto ao Aeroporto de Beja e a iniciativa deverá chegar a outras localidades do país."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "Só 10% dos alunos estrangeiros têm aulas de Português Língua Não Materna",
+          "text": "Os alunos migrantes representavam mais de 15% do total de matriculados em 2024/2025, com quase 200 mil inscritos, mas só 10% frequentavam essas aulas. Em apenas dois anos, o número de alunos estrangeiros aumentou 38,8%, sobretudo no ensino básico, com o Brasil como principal país de origem."
+        },
+        {
+          "headline": "Maioria das pessoas que trabalham nas escolas tem mais de 50 anos",
+          "text": "Em 2024/2025 trabalhavam nas escolas perto de 170 mil professores e mais de 86 mil assistentes, mais de metade com 50 ou mais anos. O Conselho Nacional de Educação aponta o envelhecimento como um dos principais constrangimentos do sistema."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "TRANSPORTES & ECONOMIA",
+      "stories": [
+        {
+          "headline": "Novo projeto dá apoios até 50% às pequenas e médias empresas",
+          "text": "O projeto Crescer PME, lançado pela Inova-Ria e cofinanciado pelo COMPETE 2030, financia qualificação, inovação e transformação digital. A apresentação decorre a 14 de dezembro no AI Nest, em Coimbra, com participação gratuita mediante inscrição."
+        },
+        {
+          "headline": "Portugueses são os que mais pedem respostas ao custo de vida na UE",
+          "text": "Segundo o Eurobarómetro, 69% dos inquiridos em Portugal defendem que a prioridade dos eurodeputados deve ser responder à inflação e ao custo de vida, a taxa mais elevada da União Europeia. Um terço considera que o seu nível de vida vai diminuir nos próximos cinco anos."
+        },
+        {
+          "headline": "Rouba um autocarro e anda horas a circular com as portas abertas",
+          "text": "A PSP deteve um homem suspeito de furtar um autocarro na Praça das Flores, no Porto, e de o conduzir «de forma estranha» durante várias horas pela área metropolitana. O veículo ficou imobilizado numa zona de obras, na Pasteleira."
+        },
+        {
+          "headline": "Via Verde volta a aumentar preços em 2027",
+          "text": "Prepare a carteira: a Via Verde anunciou novo aumento de preços para 2027."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Portugal administrou 3,3 milhões de vacinas contra a gripe e a covid-19",
+          "text": "O número foi alcançado desde o início da campanha de vacinação sazonal."
+        },
+        {
+          "headline": "Gripe das aves detetada em Coimbra; Hong Kong proíbe carne de ave de Trancoso",
+          "text": "Hong Kong proibiu a importação de carne de ave, derivados e ovos do município de Trancoso, na sequência da deteção de casos de gripe aviária. O território diz que não importou carne de ave de Portugal nos primeiros nove meses de 2026 e que vai acompanhar a situação de perto."
+        },
+        {
+          "headline": "Reutilizar um lenço de papel para assoar o nariz: faz assim tão mal?",
+          "text": "Os lenços usados podem conservar vírus expelidos nas secreções nasais, mas a capacidade de provocarem infeção diminui rapidamente. Ainda assim, não é um hábito aconselhável, sobretudo para quem está constipado ou tem alergias."
+        }
+      ]
+    },
+    {
+      "emoji": "🍽️",
+      "category": "GASTRONOMIA & TRADIÇÃO",
+      "stories": [
+        {
+          "headline": "Chef de Viseu conquista prémio internacional na Suíça",
+          "text": "Miguel Marques, de 29 anos, venceu a categoria de cozinha do Marmite Youngster com uma recriação da tradicional carne de porco à alentejana. «Trouxe Portugal comigo, contei a minha história e pus tudo num prato cheio de sabor», afirmou. É a segunda grande distinção internacional do chef."
+        },
+        {
+          "headline": "Começou com um leitão ao fim de semana e hoje assa dezenas em Miranda do Corvo",
+          "text": "O Rufino dos Leitões, em Carapinhal, começou em 1987 como um pequeno negócio familiar dos pais do atual responsável. Hoje é um restaurante conhecido pela especialidade de leitão assado, numa história que atravessa gerações."
+        },
+        {
+          "headline": "Não gosta de bacalhau? Há cinco pratos alternativos para a Consoada",
+          "text": "O bacalhau cozido com batatas e couves é o prato mais tradicional da Consoada portuguesa, mas não agrada a todos. Há alternativas para quem quer fugir da tradição à mesa de Natal."
+        },
+        {
+          "headline": "Gouveia avalia projeto para valorizar vinhas e vinhos da Serra da Estrela",
+          "text": "O município promove a 15 de dezembro uma sessão de avaliação do projeto «Valorização das Vinhas e dos Vinhos Tradicionais da Sub-Região Serra da Estrela», no Centro Cultural de Vila Nova de Tazem. A sessão é dirigida à comunidade e aos agentes do setor vitivinícola."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Sporting volta a tropeçar na Champions e empata sem golos com a Roma",
+          "text": "Os leões somaram a segunda igualdade consecutiva na fase de liga, depois do 2-2 com o Manchester United. Com 11 pontos, a equipa de Paulo Fonseca segue no oitavo lugar, o último de apuramento direto. A Roma é 25.ª, com seis pontos."
+        },
+        {
+          "headline": "Antigo capitão do Sporting anuncia fim da carreira",
+          "text": "Sebastián Coates anunciou que vai terminar a carreira como futebolista profissional."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & AGENDA",
+      "stories": [
+        {
+          "headline": "Há muito para fazer em Coimbra esta semana e alguns planos não custam um cêntimo",
+          "text": "Dois concertos de António Zambujo, cinco «Concertos no Património» de entrada livre, uma conversa com a escritora Inês Pedrosa e a inauguração de uma exposição estão entre os destaques da agenda municipal de 8 a 13 de dezembro. Há também o espetáculo «Black Heritage Choir – The Soul of Gospel» e a última Feira de Artesanato Urbano do ano."
+        },
+        {
+          "headline": "Morreu Frank Miller, mestre da banda desenhada",
+          "text": "O autor norte-americano, um dos nomes mais influentes da banda desenhada moderna, trabalhou nas editoras Marvel, Dark Horse e DC Comics. Morreu no domingo, em Nova Iorque."
+        },
+        {
+          "headline": "Figueira da Foz chora a morte de Júlia Ramalho",
+          "text": "A ceramista, neta da célebre Rosa Ramalho, dedicou o percurso à preservação do figurado português. O município destacou o seu contributo artístico e o legado de uma tradição que atravessa gerações."
+        },
+        {
+          "headline": "Francelina, uma das primeiras mulheres a liderar uma Câmara em Portugal",
+          "text": "Natural de Miranda do Corvo, Francelina Chambel foi eleita em 1976 e presidiu à Câmara do Sardoal durante 16 anos. «Era uma mulher do terreno, que calçava galochas se estivesse a chover», recorda uma amiga."
+        },
+        {
+          "headline": "Há duas arcas que ninguém se atreve a abrir em Montemor-o-Velho",
+          "text": "Segundo a lenda do Castelo, há duas arcas enterradas nas muralhas: uma cheia de ouro e outra que esconde peste. O problema é que ninguém sabe qual é qual."
+        },
+        {
+          "headline": "7 destinos a uma hora de Coimbra para uma escapadinha",
+          "text": "Lagoas naturais, praias, cascatas, aldeias pitorescas e espaços históricos: o distrito de Aveiro esconde recantos que surpreendem pela beleza, sem passar demasiado tempo na estrada."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO",
+      "stories": [
+        {
+          "headline": "3 portugueses continuam desaparecidos após queda de avioneta na Galiza",
+          "text": "A Guarda Civil espanhola recuperou mais destroços da aeronave que caiu ao largo da costa da Galiza. Entre os desaparecidos está João Soares, jovem mágico de Espinho, que queria surpreender a namorada Helena com um pedido de namoro durante a viagem."
+        },
+        {
+          "headline": "Blusão de Michael Jackson do videoclipe «Thriller» vendido por 12,1 milhões de euros",
+          "text": "O icónico blusão de cabedal vermelho usado no famoso videoclipe foi vendido em leilão por uma quantia recorde."
+        }
+      ]
+    },
+    {
+      "emoji": "🔎",
+      "category": "SOLIDARIEDADE & COMUNIDADE",
+      "stories": [
+        {
+          "headline": "Família de Rayane já tem dinheiro para a levar de volta ao Brasil",
+          "text": "A onda de solidariedade em torno da morte da brasileira de 33 anos, assassinada em Viseu, permitiu reunir mais de 5.500 euros para trasladar o corpo para o Rio de Janeiro. «Senti-me abraçado, assim como toda a família da Rayane», disse o tio."
+        },
+        {
+          "headline": "Concerto solidário em Cantanhede angaria donativos para a Pilar",
+          "text": "A menina de cinco anos nasceu com epidermólise bolhosa, uma doença rara. A música junta-se à solidariedade num concerto que vai ajudar no tratamento."
+        },
+        {
+          "headline": "Desapareceu sem deixar rasto: família desespera por notícias de Sérgio Mota",
+          "text": "Sérgio Mota, de 46 anos, está desaparecido desde 3 de dezembro, visto pela última vez em Oiã, Oliveira do Bairro. O desaparecimento foi comunicado à GNR e a família apela à ajuda da população."
+        }
+      ]
+    }
+  ]
+}
