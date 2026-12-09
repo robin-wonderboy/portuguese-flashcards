@@ -35114,5 +35114,127 @@
       "example_de": "Der Zug kam zwanzig Minuten verspätet an.",
       "example_en": "The train arrived twenty minutes late."
     }
+  ],
+  "2026-12-09": [
+    {
+      "pt": "assoar o nariz",
+      "de": "sich die Nase putzen",
+      "en": "to blow one's nose",
+      "example": "Está constipado e precisa de assoar o nariz.",
+      "example_de": "Er ist erkältet und muss sich die Nase putzen.",
+      "example_en": "He has a cold and needs to blow his nose."
+    },
+    {
+      "pt": "trasladar",
+      "de": "überführen",
+      "en": "to transfer (a body)",
+      "example": "A família reuniu dinheiro para trasladar o corpo.",
+      "example_de": "Die Familie sammelte Geld, um den Leichnam zu überführen.",
+      "example_en": "The family raised money to transfer the body."
+    },
+    {
+      "pt": "as queimaduras",
+      "de": "die Verbrennungen",
+      "en": "the burns",
+      "example": "Ficou no hospital com queimaduras graves.",
+      "example_de": "Sie blieb mit schweren Verbrennungen im Krankenhaus.",
+      "example_en": "She stayed in hospital with severe burns."
+    },
+    {
+      "pt": "o leitão assado",
+      "de": "das Spanferkel",
+      "en": "the roast suckling pig",
+      "example": "O restaurante assa dezenas de leitões por dia.",
+      "example_de": "Das Restaurant brät täglich Dutzende Spanferkel.",
+      "example_en": "The restaurant roasts dozens of suckling pigs a day."
+    },
+    {
+      "pt": "apostar em",
+      "de": "setzen auf",
+      "en": "to bet on / focus on",
+      "example": "O município aposta nas tradições e na gastronomia.",
+      "example_de": "Die Gemeinde setzt auf Traditionen und Gastronomie.",
+      "example_en": "The town focuses on traditions and gastronomy."
+    },
+    {
+      "pt": "ao acaso",
+      "de": "zufällig",
+      "en": "at random",
+      "example": "As vítimas foram escolhidas ao acaso.",
+      "example_de": "Die Opfer wurden zufällig ausgewählt.",
+      "example_en": "The victims were chosen at random."
+    },
+    {
+      "pt": "despenhar",
+      "de": "abstürzen",
+      "en": "to crash",
+      "example": "A aeronave despenhou-se no mar.",
+      "example_de": "Das Flugzeug stürzte ins Meer.",
+      "example_en": "The aircraft crashed into the sea."
+    },
+    {
+      "pt": "tropeçar",
+      "de": "stolpern",
+      "en": "to stumble/slip up",
+      "example": "O Sporting voltou a tropeçar na Champions.",
+      "example_de": "Sporting stolperte erneut in der Champions League.",
+      "example_en": "Sporting stumbled again in the Champions League."
+    },
+    {
+      "pt": "dar nas vistas",
+      "de": "auffallen",
+      "en": "to stand out",
+      "example": "A casa está a dar nas vistas.",
+      "example_de": "Das Haus fällt auf.",
+      "example_en": "The house is attracting attention."
+    },
+    {
+      "pt": "a galocha",
+      "de": "der Gummistiefel",
+      "en": "the rubber boot",
+      "example": "Era uma mulher do terreno, que calçava galochas.",
+      "example_de": "Sie war eine Frau vom Feld, die Gummistiefel trug.",
+      "example_en": "She was a hands-on woman who wore rubber boots."
+    },
+    {
+      "pt": "a esmola",
+      "de": "das Almosen",
+      "en": "the alms/charity",
+      "example": "Um mendigo recebia esmola sob a forma de pão.",
+      "example_de": "Ein Bettler erhielt Almosen in Form von Brot.",
+      "example_en": "A beggar received alms in the form of bread."
+    },
+    {
+      "pt": "atrever-se a",
+      "de": "sich trauen",
+      "en": "to dare to",
+      "example": "Ninguém se atreve a abrir as arcas.",
+      "example_de": "Niemand traut sich, die Truhen zu öffnen.",
+      "example_en": "Nobody dares to open the chests."
+    },
+    {
+      "pt": "a qualificação",
+      "de": "die Qualifizierung",
+      "en": "the qualification/training",
+      "example": "As PME podem receber apoios para a qualificação.",
+      "example_de": "KMU können Förderung für die Qualifizierung erhalten.",
+      "example_en": "SMEs can get support for training."
+    },
+    {
+      "pt": "constipado",
+      "de": "erkältet",
+      "en": "having a cold",
+      "example": "Está constipado e não tem lenços.",
+      "example_de": "Er ist erkältet und hat keine Taschentücher.",
+      "example_en": "He has a cold and has no tissues."
+    },
+    {
+      "pt": "gravemente ferido",
+      "de": "schwer verletzt",
+      "en": "seriously injured",
+      "example": "A mulher ficou gravemente ferida no incêndio.",
+      "example_de": "Die Frau wurde bei dem Brand schwer verletzt.",
+      "example_en": "The woman was seriously injured in the fire."
+    }
   ]
 }
