@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-10",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚗",
+      "category": "COIMBRA & ACIDENTES",
+      "stories": [
+        {
+          "headline": "Carro bate em rail e capota na Avenida da Guarda Inglesa",
+          "text": "Uma mulher de cerca de 30 anos sofreu ferimentos ligeiros esta manhã, por volta das 6:50, na Avenida da Guarda Inglesa, em Coimbra. A condutora despistou-se, embateu num rail de proteção e a viatura capotou lateralmente. Foi transportada para os Hospitais da Universidade de Coimbra com ferimentos ligeiros."
+        },
+        {
+          "headline": "Antigo Café Faia Bar, em Condeixa, está a ser demolido",
+          "text": "O antigo Café Faia Bar, conhecido como Café do Arranhado, começou a ser demolido na zona do Nó da Faia, junto à antiga Estrada Nacional. Durante muitos anos foi ponto de passagem e de encontro, ligado a momentos de convívio, conversas e negócios."
+        }
+      ]
+    },
+    {
+      "emoji": "🇵🇹",
+      "category": "PORTUGAL & POLÍTICA",
+      "stories": [
+        {
+          "headline": "Governo dá tolerância de ponto a 24 e 31 de dezembro",
+          "text": "O Governo vai conceder tolerância de ponto aos trabalhadores que exercem funções públicas nos dias 24 e 31 de dezembro. O despacho do primeiro-ministro, Luís Montenegro, é publicado hoje em Diário da República. Habitualmente a medida aplica-se aos serviços da administração direta e indireta do Estado."
+        },
+        {
+          "headline": "Euro digital chega em 2029 após acordo europeu",
+          "text": "Os Estados-membros da UE e o Parlamento Europeu chegaram a acordo que abre caminho ao lançamento do euro digital em 2029. A versão eletrónica da moeda única, promovida pelo Banco Central Europeu, servirá para pagamentos online, em lojas e entre particulares, como alternativa europeia aos sistemas privados."
+        },
+        {
+          "headline": "2026 a caminho de ser um dos anos mais quentes de sempre",
+          "text": "De janeiro a novembro, este foi o período mais quente de sempre em Portugal continental desde 1931, com temperatura média 1,37 ºC acima do normal. Os dados são do IPMA e têm por base os primeiros onze meses do ano."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "CRIMES & SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Jovem de 17 anos morre após ser agredido e baleado por cinco pessoas",
+          "text": "Na Quinta do Conde, concelho de Sesimbra, um jovem de 17 anos morreu na noite de quarta-feira depois de ter sido agredido por cinco pessoas e baleado. A GNR foi chamada ao local após desacatos que envolveram os cinco indivíduos."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Sistema informático dos CODU do INEM voltou a funcionar",
+          "text": "O sistema dos Centros de Orientação de Doentes Urgentes (CODU) voltou a funcionar normalmente cerca das 23:30 de quarta-feira, após duas horas de paragem. A falha ocorreu num dos servidores internos, que foi excluído e o sistema continuou a operar com os restantes."
+        },
+        {
+          "headline": "Urgência de Ginecologia de Coimbra muda para a Maternidade Daniel de Matos",
+          "text": "A partir de 12 de dezembro, a Urgência de Ginecologia da ULS de Coimbra passa a funcionar na Maternidade Daniel de Matos. Sai do polo dos Hospitais da Universidade de Coimbra e fica integrada com a Urgência de Obstetrícia."
+        },
+        {
+          "headline": "Urgência Básica de Arganil fechou duas vezes em cinco dias",
+          "text": "O Serviço de Urgência Básica de Arganil esteve encerrado 12 horas em dois dias diferentes, a 3 e a 7 de dezembro, entre as 8:00 e as 20:00. A causa foi a dificuldade em assegurar médicos para o funcionamento da unidade."
+        }
+      ]
+    },
+    {
+      "emoji": "❄️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "Noites geladas no distrito de Coimbra: -3 ºC em Mira",
+          "text": "O frio vai fazer-se sentir esta quinta-feira no distrito de Coimbra, com mínimas a descer até aos -3 ºC em Mira, segundo o IPMA. Mira deverá ser o concelho mais frio do distrito, com máxima de 17 ºC."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & EVENTOS",
+      "stories": [
+        {
+          "headline": "Pampilhosa da Serra arranca com o Natal Serrano",
+          "text": "O \"Natal mais autêntico de Portugal\" começa amanhã em Pampilhosa da Serra, com inauguração às 18:00 no Mercado Municipal. A abertura é assinalada pela estreia do espetáculo multimédia «Pampilhosa do Natal e da Serra», que dá início a 13 dias dedicados à tradição, gastronomia e animação natalícia."
+        },
+        {
+          "headline": "Soure transforma-se na Fábrica do Pai Natal",
+          "text": "Soure prepara um Natal com pista de gelo, roda gigante infantil, carrossel parisiense e comboio. O programa \"Nosso Natal – Soure 2026\" decorre entre 11 e 25 de dezembro e inclui uma novidade: fogo de artifício no Dia de Natal, às 20:00, na Praça da República."
+        },
+        {
+          "headline": "Mercado de Natal regressa a Cantanhede",
+          "text": "O centro de Cantanhede recebe a partir de sábado o Mercado de Natal, com produtos locais, gastronomia, artesanato e lembranças para a quadra festiva. Está aberto até 23 de dezembro, com horários alargados ao fim de semana."
+        }
+      ]
+    },
+    {
+      "emoji": "🍽️",
+      "category": "COIMBRA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Na \"Mariazinha\" ainda se almoça à moda antiga em Coimbra",
+          "text": "Na Rua do Almoxarife, a taberna \"Mariazinha\" existe há quase 80 anos e é casa de pasto ao mesmo tempo. Maria Roseiro faz bifanas e o marido, Jacinto Correia, serve vinho ao copo. A casa já teve paredes pintadas, agora é tudo azulejo, mas mantém dois alvarás: taberna e casa de pastos."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE & CULTURA",
+      "stories": [
+        {
+          "headline": "Universidade de Coimbra lança ecossistema de educação não formal",
+          "text": "A UC lançou o UC.Prisma, um ecossistema de educação não formal com cinco estruturas: Exploratório, Jardim Botânico, Museu da Ciência, Observatório Geofísico e Astronómico e Rómulo. O objetivo é dinamizar ações de educação e comunicação de ciência na área de Ciência, Tecnologia, Engenharia e Matemática."
+        },
+        {
+          "headline": "Manuel Wiborg leva \"Ode Marítima\" à Casa da Cultura da Sertã",
+          "text": "A 13 de dezembro, às 17:30, a Casa da Cultura da Sertã recebe uma leitura encenada da \"Ode Marítima\", de Álvaro de Campos, heterónimo de Fernando Pessoa. O espetáculo é interpretado pelo ator e encenador Manuel Wiborg e tem entrada gratuita."
+        }
+      ]
+    },
+    {
+      "emoji": "🐦",
+      "category": "REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Macau proíbe carne de ave de Trancoso por gripe aviária",
+          "text": "A região semiautónoma chinesa de Macau proibiu a importação de carne de ave e derivados, incluindo ovos, do município de Trancoso, no distrito da Guarda. A decisão surge após a deteção de casos de gripe aviária."
+        }
+      ]
+    },
+    {
+      "emoji": "🍀",
+      "category": "INSÓLITO",
+      "stories": [
+        {
+          "headline": "Funcionários de aeroporto adotam lontra perdida e dão-lhe emprego",
+          "text": "Uma lontra de peluche perdida no aeroporto de Bismarck, nos Estados Unidos, tornou-se mascote dos funcionários e conquistou as redes sociais. \"Pinky\", de Sophie, de cinco anos, foi encontrada por um trabalhador que lhe deu uma nova função enquanto procurava a dona."
+        }
+      ]
+    }
+  ]
+}
