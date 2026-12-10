@@ -35236,5 +35236,111 @@
       "example_de": "Die Frau wurde bei dem Brand schwer verletzt.",
       "example_en": "The woman was seriously injured in the fire."
     }
+  ],
+  "2026-12-10": [
+    {
+      "pt": "embater em",
+      "de": "prallen gegen",
+      "en": "to crash into",
+      "example": "A condutora embateu no rail de proteção.",
+      "example_de": "Die Fahrerin prallte gegen die Schutzleitplanke.",
+      "example_en": "The driver crashed into the guard rail."
+    },
+    {
+      "pt": "a tolerância de ponto",
+      "de": "die Dienstbefreiung",
+      "en": "the day off (public sector)",
+      "example": "O Governo dá tolerância de ponto a 24 e 31 de dezembro.",
+      "example_de": "Die Regierung gewährt am 24. und 31. Dezember Dienstbefreiung.",
+      "example_en": "The Government grants a day off on 24 and 31 December."
+    },
+    {
+      "pt": "a gripe aviária",
+      "de": "die Vogelgrippe",
+      "en": "avian flu",
+      "example": "Macau proibiu a importação de carne de ave.",
+      "example_de": "Macau verbot die Einfuhr von Geflügelfleisch.",
+      "example_en": "Macau banned poultry imports."
+    },
+    {
+      "pt": "encenado",
+      "de": "inszeniert",
+      "en": "staged",
+      "example": "É uma leitura encenada da Ode Marítima.",
+      "example_de": "Es ist eine inszenierte Lesung der Ode Marítima.",
+      "example_en": "It is a staged reading of the Ode Marítima."
+    },
+    {
+      "pt": "perdido",
+      "de": "verloren",
+      "en": "lost/stray",
+      "example": "Adotaram uma lontra perdida no aeroporto.",
+      "example_de": "Sie adoptierten einen verlorenen Otter am Flughafen.",
+      "example_en": "They adopted a stray otter at the airport."
+    },
+    {
+      "pt": "transferir",
+      "de": "verlegen",
+      "en": "to transfer",
+      "example": "A urgência será transferida para a Maternidade.",
+      "example_de": "Die Notaufnahme wird in die Maternidade verlegt.",
+      "example_en": "The emergency unit will be transferred to the Maternity hospital."
+    },
+    {
+      "pt": "a ave",
+      "de": "das Geflügel",
+      "en": "the poultry/bird",
+      "example": "Proibiram a carne de ave de Trancoso.",
+      "example_de": "Sie verboten Geflügelfleisch aus Trancoso.",
+      "example_en": "They banned poultry meat from Trancoso."
+    },
+    {
+      "pt": "atordoar",
+      "de": "benommen machen",
+      "en": "to stun/daze",
+      "example": "O embate deixou a condutora atordoada.",
+      "example_de": "Der Aufprall machte die Fahrerin benommen.",
+      "example_en": "The impact left the driver dazed."
+    },
+    {
+      "pt": "cativar",
+      "de": "faszinieren",
+      "en": "to captivate",
+      "example": "A lontra cativou os funcionários do aeroporto.",
+      "example_de": "Der Otter faszinierte die Flughafenmitarbeiter.",
+      "example_en": "The otter captivated the airport staff."
+    },
+    {
+      "pt": "a vila",
+      "de": "die Kleinstadt",
+      "en": "the small town",
+      "example": "Soure quer transformar a vila num espaço de fantasia.",
+      "example_de": "Soure will die Kleinstadt in einen Fantasieraum verwandeln.",
+      "example_en": "Soure wants to turn the town into a fantasy space."
+    },
+    {
+      "pt": "a leitura",
+      "de": "die Lesung",
+      "en": "the reading (event)",
+      "example": "A leitura tem entrada gratuita.",
+      "example_de": "Die Lesung ist kostenlos.",
+      "example_en": "The reading has free entry."
+    },
+    {
+      "pt": "semiautónoma",
+      "de": "halbautonom",
+      "en": "semi-autonomous",
+      "example": "Macau é uma região semiautónoma chinesa.",
+      "example_de": "Macau ist eine halbautonome chinesische Region.",
+      "example_en": "Macau is a semi-autonomous Chinese region."
+    },
+    {
+      "pt": "o pólo aquático",
+      "de": "das Wasserball",
+      "en": "water polo",
+      "example": "Portugal sofreu nova derrota no pólo aquático.",
+      "example_de": "Portugal erlitt eine neue Wasserball-Niederlage.",
+      "example_en": "Portugal suffered another water polo defeat."
+    }
   ]
 }
