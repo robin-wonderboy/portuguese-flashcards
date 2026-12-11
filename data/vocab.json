@@ -35342,5 +35342,103 @@
       "example_de": "Portugal erlitt eine neue Wasserball-Niederlage.",
       "example_en": "Portugal suffered another water polo defeat."
     }
+  ],
+  "2026-12-11": [
+    {
+      "pt": "a reentrada",
+      "de": "der Wiedereintritt",
+      "en": "re-entry",
+      "example": "O objeto fez a reentrada na atmosfera.",
+      "example_de": "Das Objekt trat wieder in die Atmosphäre ein.",
+      "example_en": "The object re-entered the atmosphere."
+    },
+    {
+      "pt": "espichar",
+      "de": "ausziehen, in die Länge ziehen",
+      "en": "to stretch out",
+      "example": "É mais fácil espichar a filhó do que resolver a habitação.",
+      "example_de": "Es ist leichter, den Teig auszuziehen, als die Wohnungsfrage zu lösen.",
+      "example_en": "It's easier to stretch the pastry than to fix housing."
+    },
+    {
+      "pt": "teimosamente",
+      "de": "hartnäckig",
+      "en": "stubbornly",
+      "example": "Continuamos a ser teimosamente genuínos.",
+      "example_de": "Wir bleiben hartnäckig echt.",
+      "example_en": "We remain stubbornly genuine."
+    },
+    {
+      "pt": "entregar",
+      "de": "abgeben",
+      "en": "to hand over",
+      "example": "Os populares entregaram a coruja aos bombeiros.",
+      "example_de": "Die Anwohner übergaben die Eule der Feuerwehr.",
+      "example_en": "Locals handed the owl over to the firefighters."
+    },
+    {
+      "pt": "a ave de capoeira",
+      "de": "das Geflügel",
+      "en": "poultry",
+      "example": "A DGAV determinou o confinamento das aves de capoeira.",
+      "example_de": "Die DGAV ordnete die Einsperrung des Geflügels an.",
+      "example_en": "The DGAV ordered poultry to be confined."
+    },
+    {
+      "pt": "a filhó",
+      "de": "der frittierte Teigfladen",
+      "en": "traditional fried dough",
+      "example": "Na Pampilhosa fazem-se filhós espichadas.",
+      "example_de": "In Pampilhosa macht man ausgezogene Teigfladen.",
+      "example_en": "In Pampilhosa they make stretched fried dough."
+    },
+    {
+      "pt": "a coruja-do-mato",
+      "de": "der Waldkauz",
+      "en": "the tawny owl",
+      "example": "A GNR resgatou uma coruja-do-mato adulta.",
+      "example_de": "Die GNR rettete einen ausgewachsenen Waldkauz.",
+      "example_en": "The GNR rescued an adult tawny owl."
+    },
+    {
+      "pt": "chover golos",
+      "de": "Tore regnen",
+      "en": "to rain goals",
+      "example": "Foi uma verdadeira chuva de golos.",
+      "example_de": "Es war ein wahrer Tor-Regen.",
+      "example_en": "It was a real flood of goals."
+    },
+    {
+      "pt": "a correria",
+      "de": "die Hetzerei",
+      "en": "the rush",
+      "example": "Esqueça a correria dos centros comerciais.",
+      "example_de": "Vergessen Sie die Hetzerei der Einkaufszentren.",
+      "example_en": "Forget the rush of the shopping centres."
+    },
+    {
+      "pt": "o avental",
+      "de": "die Schürze",
+      "en": "the apron",
+      "example": "A governante vestiu o avental para fazer filhós.",
+      "example_de": "Die Regierungsvertreterin zog die Schürze an, um Teigfladen zu machen.",
+      "example_en": "The official put on an apron to make fried dough."
+    },
+    {
+      "pt": "o lema",
+      "de": "der Wahlspruch",
+      "en": "the slogan",
+      "example": "“Não nos vão roubar o direito a morar” é o lema.",
+      "example_de": "„Sie werden uns das Recht zu wohnen nicht nehmen“ ist der Wahlspruch.",
+      "example_en": "\"They won't take our right to live here\" is the slogan."
+    },
+    {
+      "pt": "a bolachinha",
+      "de": "das Plätzchen",
+      "en": "the little biscuit",
+      "example": "Há um cantinho com bolachinhas e pinturas faciais.",
+      "example_de": "Es gibt eine Ecke mit Plätzchen und Kinderschminken.",
+      "example_en": "There's a corner with biscuits and face painting."
+    }
   ]
 }
