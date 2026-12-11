@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-11",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🌌",
+      "category": "CIÊNCIA & CÉU",
+      "stories": [
+        {
+          "headline": "O fenómeno luminoso no céu veio do espaço",
+          "text": "O clarão que surpreendeu Coimbra e todo o país foi a reentrada na atmosfera de um estágio de foguetão. A Força Aérea confirmou que o objeto era o CZ-2F R/B (NORAD 101513), que entrou dentro da janela de previsão. Não houve qualquer risco para a população."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Pampilhosa da Serra abre as portas ao Natal dos afetos",
+          "text": "O Natal Serrano arrancou na quinta-feira no centro da vila, com fogueira, concertinas e filhoses acabadas de fazer. O presidente da Câmara, Jorge Custódio, disse que o município quer manter-se \"teimosamente genuíno\" e fugir à correria dos centros comerciais."
+        },
+        {
+          "headline": "Miranda do Corvo transforma o Mercado Municipal em espaço natalício",
+          "text": "O Mercadinho de Natal abre este sábado às 10h00, com música, atividades para crianças, pinturas faciais, bolachinhas e uma pista de gelo. Dois dias de festa pensados para famílias de todas as idades."
+        },
+        {
+          "headline": "\"É mais fácil espichar a filhó\" do que resolver a habitação",
+          "text": "A Secretária de Estado da Habitação, Patrícia Gonçalves Costa, passou pelo Natal Serrano e vestiu o avental para fazer filhós espichadas. Desafiada a comparar, respondeu entre sorrisos que espichar a filhó foi mais rápido, mas deixou uma mensagem de esperança sobre a habitação."
+        },
+        {
+          "headline": "Pingo Doce lança campanha para idosos que passam o Natal sozinhos",
+          "text": "Em parceria com a GNR e a Cáritas, os clientes podem doar 5 euros nas caixas de qualquer loja até 31 de dezembro. O valor reverte para cabazes solidários entregues a idosos sinalizados em todo o país."
+        }
+      ]
+    },
+    {
+      "emoji": "🍷",
+      "category": "GASTRONOMIA & TRADIÇÃO",
+      "stories": [
+        {
+          "headline": "Do bacalhau ao cabrito e às filhós: os 10 sabores do Natal",
+          "text": "No Centro de Portugal, a quadra celebra-se à mesa com receitas antigas e produtos regionais que passam de geração em geração. O bacalhau cozido com batatas e couve portuguesa continua a ser rei, ao lado do cabrito e das filhós."
+        },
+        {
+          "headline": "Rota da Bairrada tem cabazes e experiências vínicas para oferecer",
+          "text": "Os Espaços Bairrada reúnem vinhos, espumantes, cabazes personalizados e vouchers para experiências vínicas. Uma opção para quem quer presentear com identidade local."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "COIMBRA & SAÚDE",
+      "stories": [
+        {
+          "headline": "Coimbra vai ter uma nova Escola de Saúde Pública",
+          "text": "A estrutura da Universidade de Coimbra, co-coordenada pela ULS de Coimbra, é apresentada esta sexta-feira às 12h00 na Sala do Senado. Conta com a presença da Ministra da Saúde, Ana Paula Martins, e será orientada para formação, investigação e saúde global."
+        },
+        {
+          "headline": "Júri anula provas de médicos apanhados a usar IA",
+          "text": "Dois médicos foram apanhados com óculos de Inteligência Artificial durante a Prova Nacional de Acesso à formação especializada. O júri anulou as provas e remeteu os factos ao Ministério Público."
+        },
+        {
+          "headline": "Juntas de Freguesia ajudam no atendimento nos centros de saúde de Leiria",
+          "text": "Oito Juntas de Freguesia vão disponibilizar trabalhadores para assegurar o atendimento administrativo quando os profissionais das unidades estão ausentes. A medida resulta de protocolos assinados com a ULS da Região de Leiria."
+        }
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO",
+      "stories": [
+        {
+          "headline": "\"Não nos vão roubar o direito a morar\"",
+          "text": "A plataforma Casa para Viver mobilizou dezenas de milhares de pessoas em 32 cidades, de Angra do Heroísmo a Braga. Exigem a reversão da nova lei do arrendamento e já marcaram nova manifestação para 12 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "🐦",
+      "category": "AMBIENTE & ANIMAIS",
+      "stories": [
+        {
+          "headline": "DGAV determina confinamento obrigatório das aves de capoeira",
+          "text": "Face ao risco de disseminação da gripe aviária, todas as aves de capoeira e aves em cativeiro no Continente passam a estar confinadas. A medida foi anunciada pela Direção-Geral de Alimentação e Veterinária."
+        },
+        {
+          "headline": "GNR resgata coruja-do-mato entregue por populares aos bombeiros",
+          "text": "Uma coruja-do-mato adulta foi entregue no quartel dos Bombeiros de Macedo de Cavaleiros. O Núcleo de Proteção Ambiental de Bragança assegurou a recolha e o transporte da ave."
+        }
+      ]
+    },
+    {
+      "emoji": "🛡️",
+      "category": "PROTEÇÃO CIVIL",
+      "stories": [
+        {
+          "headline": "Castelo Branco ensina população a reagir a catástrofes",
+          "text": "Sessões de sensibilização sobre o Plano Municipal de Emergência vão percorrer as 22 freguesias do concelho, entre 15 de dezembro e 4 de maio de 2027. O objetivo é preparar a população para acidentes graves."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "MOBILIDADE",
+      "stories": [
+        {
+          "headline": "Novo elétrico promete 390 km de autonomia abaixo dos 24 mil euros",
+          "text": "A Leapmotor abriu as encomendas em Portugal para o B03, um compacto elétrico com preços de campanha a partir de 20.963 euros. Está disponível nas versões LOOK e DESIGN."
+        }
+      ]
+    },
+    {
+      "emoji": "🎶",
+      "category": "CULTURA & MÚSICA",
+      "stories": [
+        {
+          "headline": "LINA_ prepara álbum inspirado no Fado de Coimbra",
+          "text": "O disco chama-se COIMBRAS, tem edição prevista para 12 de março de 2027 e é antecipado pelo single \"Saudades de Coimbra\". A cantora continua a cruzar o Fado com outras linguagens musicais."
+        },
+        {
+          "headline": "Mirantour celebra 10 anos com concerto de Tony Carreira",
+          "text": "O convívio está marcado para 31 de janeiro de 2027 na Quinta do Nuno, em Fátima. As receitas do concerto acústico revertem para a Associação Sara Carreira."
+        },
+        {
+          "headline": "Zé Cabra suspende atividade por doença grave",
+          "text": "O cantor de 61 anos enfrenta uma doença oncológica e já passou por uma intervenção cirúrgica. Vai faltar a dois espetáculos solidários que estavam previstos."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Benfica não deu hipótese aos gregos: 6-1",
+          "text": "Noite de festa no Estádio da Luz, com uma verdadeira chuva de golos frente ao OFI Crete. Pavlidis abriu o marcador aos seis minutos, na sexta jornada da fase de liga da Liga Europa."
+        }
+      ]
+    },
+    {
+      "emoji": "🍀",
+      "category": "INSÓLITO",
+      "stories": [
+        {
+          "headline": "Super Jackpot dava para comprar uma quinta em Coimbra 33 vezes",
+          "text": "Com 130 milhões de euros em jogo, o Euromilhões permitiria comprar quase 33 vezes uma propriedade de sonho perto de Coimbra. Só falta a sorte grande."
+        }
+      ]
+    }
+  ]
+}
