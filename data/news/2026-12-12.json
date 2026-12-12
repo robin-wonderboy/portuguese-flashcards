@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-12",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🔥",
+      "category": "DESTAQUE",
+      "stories": [
+        {
+          "headline": "Bombeiros da Moita desabafam após tragédia familiar",
+          "text": "Os Bombeiros Voluntários do Concelho da Moita publicaram uma mensagem emotiva depois de um dia particularmente difícil, marcado pela morte de uma família na Baixa da Banheira, por suspeita de intoxicação por monóxido de carbono. A corporação recorda o impacto psicológico das ocorrências com vítimas mortais e lembra que, por detrás das fardas, estão pessoas que também sentem o peso das tragédias."
+        },
+        {
+          "headline": "Três jovens mortos em apenas quatro dias",
+          "text": "Três jovens foram mortos em Portugal em poucos dias, em crimes com alegadas ligações a grupos violentos. Os homicídios ocorreram em Corroios, Coimbra e Quinta do Conde, com raptos, perseguições e tiros, o que está a levantar preocupação perante a sucessão de episódios."
+        }
+      ]
+    },
+    {
+      "emoji": "🚌",
+      "category": "COIMBRA",
+      "stories": [
+        {
+          "headline": "Câmara de Coimbra contrai empréstimo para comprar 5 autocarros",
+          "text": "A Câmara de Coimbra vota na segunda-feira uma proposta de contratação de um empréstimo de cerca de dois milhões de euros para comprar cinco novos autocarros elétricos para os SMTUC. O empréstimo, previsto para 2027, tem como objetivo reforçar a renovação da frota dos transportes urbanos."
+        },
+        {
+          "headline": "Exposição inédita revela arquivos secretos de mestre da banda desenhada",
+          "text": "A Casa da Esquina recebe a partir deste sábado a exposição dedicada ao espólio artístico de Arlindo Fagundes (1945-2025), a primeira mostra em Portugal a trabalhar um arquivo de banda desenhada. Intitulada «Desarquivar Histórias aos Quadradinhos», reúne manuscritos, impressos e outros materiais acumulados pelo artista."
+        },
+        {
+          "headline": "Loja da Agrária prepara cabazes de Natal biológicos",
+          "text": "A Loja da Agrária, da Escola Superior Agrária de Coimbra, está a disponibilizar cabazes de Natal com produtos produzidos na própria instituição: queijos, compotas, vinhos, infusões e fruta desidratada. É possível personalizar as ofertas e ajustar os cabazes a diferentes gostos e orçamentos."
+        },
+        {
+          "headline": "Portugal dos Pequenitos convida crianças a pôr as mãos na massa",
+          "text": "Na oficina de doces de Natal, as crianças são desafiadas a preparar os seus próprios cake pops, a partir de bolo de cenoura ou de chocolate. A iniciativa junta criatividade, aprendizagem e muita gulodice."
+        },
+        {
+          "headline": "AAC cria minimercado a custos acessíveis para alunos",
+          "text": "A Associação Académica de Coimbra inaugurou a Loja AACessível, um espaço com todos os bens de um minimercado a custos acessíveis, para dar resposta ao aumento do custo de vida junto da comunidade estudantil. A loja fica no rés-do-chão do edifício da AAC e funciona na próxima semana em modo experimental."
+        }
+      ]
+    },
+    {
+      "emoji": "🌲",
+      "category": "REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Aldeia da Serra da Estrela decorada com giestas e pinheiros vai à SIC",
+          "text": "A Aldeia de Natal de Cabeça, no concelho de Seia, chega aos ecrãs de televisão este sábado, com uma visita de José Figueiras ao programa «Alô Portugal». Os 170 habitantes transformam a aldeia todos os anos com materiais naturais e reciclados, como giestas, ramos de pinheiro, folhas e canas de milho. A 13.ª edição decorre entre 5 de dezembro e 6 de janeiro."
+        },
+        {
+          "headline": "Seaentia investe 24 milhões em produção de corvina em Peniche",
+          "text": "A Seaentia lançou a primeira pedra da sua futura unidade de produção de corvina em aquacultura, em Peniche. O projeto representa um investimento de 24 milhões de euros e deverá estar concluído no final de 2027, com capacidade para produzir 700 toneladas por ano."
+        },
+        {
+          "headline": "Camila Rebelo bate recorde nacional que resistia desde 2017",
+          "text": "A nadadora do Benfica, natural de Vila Nova de Poiares, bateu o recorde nacional dos 400 metros estilos em piscina curta, nos Nacionais em piscina curta, com 4.34,27 minutos. O anterior recorde, de Victoria Kaminskaya, durava desde dezembro de 2017."
+        },
+        {
+          "headline": "Sever do Vouga ilumina comboio histórico com 90 mil luzes",
+          "text": "Um comboio com cerca de 90 mil luzes LED é a grande novidade do Natal em Sever do Vouga. A instalação «Vouguinha by Night», inspirada no histórico comboio a vapor do Vale do Vouga, tem cerca de 40 metros de comprimento e foi inaugurada na Ponte do Poço de S. Tiago."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "TRÂNSITO & MOBILIDADE",
+      "stories": [
+        {
+          "headline": "Três noites de cortes no IP3 entre 14 e 17 de dezembro",
+          "text": "A circulação no IP3 estará condicionada durante três noites, entre 14 e 17 de dezembro, no troço entre Santa Comba Dão e Viseu, para trabalhos de melhoria das condições de segurança. Os trabalhos incluem colocação de sinalização vertical, marcas rodoviárias e guardas rígidas de betão, e os condutores terão de usar a antiga EN2."
+        },
+        {
+          "headline": "Gasóleo desce 8 cêntimos na próxima semana",
+          "text": "O preço por litro do gasóleo deverá descer oito cêntimos e o da gasolina 1,5 cêntimos na próxima semana, segundo a estimativa do ACP. Quem for atestar o depósito pode compensar esperar por segunda-feira."
+        }
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "category": "METEO",
+      "stories": [
+        {
+          "headline": "Chuva regressa a Portugal na quarta-feira, 16 de dezembro",
+          "text": "Depois de vários dias de tempo seco, a chuva deverá regressar a Portugal continental na próxima quarta-feira, 16 de dezembro. A mudança será provocada pela aproximação de uma frente atlântica, que deverá pôr fim ao domínio do anticiclone. Até terça-feira o tempo mantém-se maioritariamente seco, com noites e madrugadas frias."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Região Centro pode chegar aos 95% de médicos de família em ano e meio",
+          "text": "A ministra da Saúde admitiu que o Centro do país poderá atingir uma cobertura de médicos de família na ordem dos 95% no próximo ano e meio. Ainda assim, reconhece que regiões como Lisboa e Vale do Tejo e o Alentejo continuam longe desse valor."
+        },
+        {
+          "headline": "Coimbra prepara maternidade para grávidas de todo o país",
+          "text": "A ministra da Saúde considera que a nova maternidade de Coimbra será uma estrutura fundamental para a região Centro e para o país, numa altura em que o projeto começa a avançar para a fase de concretização. Os detalhes sobre prazos foram remetidos para o presidente da ULS de Coimbra."
+        }
+      ]
+    },
+    {
+      "emoji": "📚",
+      "category": "EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "Governo quer provas finais no 6.º ano com peso na nota",
+          "text": "O Ministério da Educação pretende substituir as provas ModA do 6.º ano por provas finais a Português e Matemática com peso na avaliação dos alunos. A proposta de reforma do ensino obrigatório foi aprovada em Conselho de Ministros e integra os 1.º e 2.º ciclos num só bloco de seis anos."
+        },
+        {
+          "headline": "Matemática e Filosofia obrigatórias nos três anos do secundário",
+          "text": "Matemática e Filosofia passam a ser disciplinas obrigatórias ao longo dos três anos do ensino secundário, juntamente com uma língua estrangeira, somando-se a Português e Educação Física no tronco comum. A proposta foi apresentada pelo ministro Fernando Alexandre após o Conselho de Ministros."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA",
+      "stories": [
+        {
+          "headline": "Bruno Nunes deixa bancada do Chega",
+          "text": "O deputado Bruno Nunes pediu formalmente para passar à condição de deputado não inscrito. André Ventura lamentou a decisão, mas garantiu que o partido «não se vai deixar desfocar» do objetivo de governar."
+        },
+        {
+          "headline": "Governo quer quadruplicar fogo controlado para prevenir incêndios",
+          "text": "O secretário de Estado das Florestas afirmou que Portugal precisa de aumentar significativamente o fogo controlado para descontinuar zonas florestais, diminuindo as cargas de combustível e aumentando as áreas de pastoreio. A média entre 2018 e 2024 não chegou a 2.500 hectares por ano."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Benfica vence OFI Crete por 6-1 na Liga Europa",
+          "text": "Noite de festa no Estádio da Luz, com uma verdadeira chuva de golos. As águias entraram determinadas a resolver cedo a partida, com vantagem logo aos seis minutos por Pavlidis, na sexta jornada da fase de liga da Liga Europa."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & CULTURA",
+      "stories": [
+        {
+          "headline": "Virada Gandaresa em Cantanhede com mais de 50 atividades",
+          "text": "A associação Lúcia-Lima, em Cadima, organiza entre 31 de dezembro e 2 de janeiro a Virada Gandaresa, com concertos de Samuel Úria, Anarchicks e Voronet Blue. A quinta edição inclui cinema, literatura, artes visuais, oficinas, mercadinho e exposição coletiva, procurando descentralizar a cultura e valorizar a identidade da Gândara."
+        }
+      ]
+    }
+  ]
+}
