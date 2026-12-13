@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-13",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚗",
+      "category": "SEGURANÇA RODOVIÁRIA",
+      "stories": [
+        {
+          "headline": "Tragédia no IP3 em Penacova: um morto e quatro feridos",
+          "text": "Uma colisão entre dois veículos ligeiros provocou um morto e quatro feridos na madrugada deste domingo, 13 de dezembro, no Itinerário Principal 3 (IP3), em Penacova. Na sequência do acidente, a circulação rodoviária está cortada no sentido Coimbra-Viseu. Para o local foram mobilizados os Bombeiros Voluntários de Penacova, os Bombeiros de Santa Comba Dão, meios do INEM e a GNR."
+        },
+        {
+          "headline": "Três noites de cortes no IP3",
+          "text": "A circulação no IP3 vai estar condicionada durante três noites, entre 14 e 17 de dezembro, e os condutores terão de usar a antiga EN2. Os trabalhos incluem a colocação de sinalização vertical, a execução de marcas rodoviárias e a instalação de guardas rígidas de betão."
+        }
+      ]
+    },
+    {
+      "emoji": "❄️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "O frio vai apertar e a neve pode pintar de branco a Serra da Estrela",
+          "text": "O frio vai apertar na Serra da Estrela e a neve poderá regressar em força já na próxima semana. Depois de vários dias de céu limpo, a previsão aponta para uma mudança significativa do estado do tempo, com precipitação sob a forma de neve, temperaturas negativas e um cenário tipicamente invernal na montanha."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "OCORRÊNCIAS",
+      "stories": [
+        {
+          "headline": "Fim das buscas por Maria Augusta: idosa encontrada morta",
+          "text": "Uma mulher de 68 anos foi encontrada morta na tarde deste sábado, 12 de dezembro, numa habitação abandonada na freguesia de Rubiães, em Paredes de Coura, no distrito de Viana do Castelo. Tudo indica que se trata de Maria Augusta, desaparecida desde o início de setembro. A mulher sofria de Alzheimer e tinha sido procurada em várias operações de busca que terminaram sem sucesso."
+        },
+        {
+          "headline": "Incêndio consome zona do motor de carro junto ao Brasão 2000",
+          "text": "Um incêndio consumiu a zona do motor de um carro junto ao restaurante Brasão 2000. Não há registo de feridos."
+        },
+        {
+          "headline": "GNR desmantela bomba de combustível secreta ao serviço do narcotráfico",
+          "text": "Uma estrutura utilizada como apoio logístico ao tráfico de droga foi desativada pela GNR no concelho de Odemira. A intervenção decorreu a 10 de dezembro, após uma comunicação recebida pelo Centro de Cooperação Policial e Aduaneira. Foram apreendidos 5 mil litros de combustível, uma lancha e um inibidor de sinal, e há detidos."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA LOCAL & REGIÃO",
+      "stories": [
+        {
+          "headline": "Liliana Pimentel faz história em Condeixa",
+          "text": "Liliana Pimentel é a primeira mulher eleita presidente da Câmara Municipal de Condeixa-a-Nova desde 1976 e assume agora um novo desafio a nível europeu, como co-presidente do Conselho dos Municípios e Regiões da Europa. Em entrevista à Notícias de Coimbra, a autarca fez o balanço do primeiro ano de mandato e falou do orgulho em ter aberto caminho para outras mulheres."
+        },
+        {
+          "headline": "Águeda: engenho incendiário arremessado contra os Paços do Concelho",
+          "text": "Um engenho incendiário foi arremessado contra a porta principal dos Paços do Concelho de Águeda na noite de sexta-feira, 11 de dezembro. O incidente não provocou qualquer incêndio e é tratado pela autarquia como um ato isolado de vandalismo, sem ligação aos trabalhos da Assembleia Municipal que decorriam no edifício."
+        }
+      ]
+    },
+    {
+      "emoji": "🚒",
+      "category": "PROTEÇÃO CIVIL",
+      "stories": [
+        {
+          "headline": "Governo promete pagar 30 milhões de euros de dívida aos bombeiros",
+          "text": "O secretário de Estado da Proteção Civil, Rui Rocha, garantiu que na próxima semana estará efetuada a esmagadora maioria das transferências para regularizar a dívida de 30 milhões de euros. A Liga dos Bombeiros acusa, ainda assim, o Governo de estar com falta de tempo para a lei da proteção civil e das carreiras."
+        }
+      ]
+    },
+    {
+      "emoji": "⛽",
+      "category": "ECONOMIA & VIDA DIÁRIA",
+      "stories": [
+        {
+          "headline": "Combustíveis descem na segunda-feira",
+          "text": "O preço do gasóleo deverá descer oito cêntimos por litro e o da gasolina 1,5 cêntimos na próxima semana, segundo as previsões feitas com base nos valores da Direção-Geral de Energia e Geologia. Se vai atestar o depósito, vale a pena esperar por segunda-feira."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Coimbra prepara nova maternidade para grávidas de todo o país",
+          "text": "A ministra da Saúde considera que a nova maternidade de Coimbra será uma estrutura fundamental para a região Centro e para o país. A unidade vai receber grávidas e bebés de todo o Portugal."
+        },
+        {
+          "headline": "Região Centro pode chegar aos 95% de cobertura de médicos de família",
+          "text": "A região Centro pode atingir 95% de cobertura de médicos de família num ano e meio, segundo as projeções apresentadas."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE & ENSINO",
+      "stories": [
+        {
+          "headline": "Académica cria minimercado a custos acessíveis para alunos",
+          "text": "A Associação Académica de Coimbra inaugurou a Loja AACessível, um espaço no rés-do-chão do edifício da AAC com bens a custos acessíveis para estudantes. A loja vai funcionar na próxima semana ainda de forma experimental, para ajustar as necessidades."
+        },
+        {
+          "headline": "Investigadores da UC lançam obra infantojuvenil sobre o cérebro",
+          "text": "O Centro de Neurociências e Biologia Celular da Universidade de Coimbra apresenta na segunda-feira, dia 14, uma nova obra infantojuvenil sobre o cérebro. O evento tem lugar no TUMO Coimbra, com intervenções da equipa responsável pela criação."
+        },
+        {
+          "headline": "Governo quer criar provas finais no 6.º ano",
+          "text": "O Governo pretende criar provas finais no 6.º ano com peso na nota dos alunos, alargando o modelo de avaliação externa ao segundo ciclo do ensino básico."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "\"Até sempre Chico\": Coimbra despede-se de funcionário da Académica",
+          "text": "O funeral de Francisco de Sousa Linhares, funcionário da portaria da Associação Académica de Coimbra, realiza-se este domingo, 13 de dezembro, no Crematório Municipal de Coimbra, em Taveiro. As exéquias fúnebres estão marcadas para as 11h15, seguindo-se a cremação. Francisco Linhares, de 63 anos, era um funcionário acarinhado por gerações da Académica."
+        },
+        {
+          "headline": "Os Anaquim celebram 20 anos com concerto no Convento São Francisco",
+          "text": "A banda conimbricense sobe ao palco do Grande Auditório do Convento São Francisco com «O Último», um concerto que revisita os temas de duas décadas de histórias e cumplicidades. Os Anaquim deram o primeiro concerto em 2008, no Festival Santos da Casa, precisamente em Coimbra, e já editaram cinco álbuns de originais."
+        },
+        {
+          "headline": "Galeria Almedina recebe exposição de Francisca Sacadura Botte",
+          "text": "A Galeria Almedina, em Coimbra, acolhe uma exposição de pintura de Francisca Sacadura Botte."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Oito lugares mágicos onde o Natal ganha uma alma especial",
+          "text": "O Turismo Centro de Portugal destaca oito locais onde a época natalícia ganha uma identidade própria, entre eles Penela e Piódão, no distrito de Coimbra. Em Águeda, os tradicionais guarda-chuvas voltam a vestir-se de branco e de luz, num cenário vistoso que já é imagem de marca da cidade. Na aldeia de Cabeça, no concelho de Seia, o Natal é vivido de forma comunitária e sustentável, com materiais recicláveis, artesanato e iguarias locais."
+        },
+        {
+          "headline": "Portugal dos Pequenitos convida crianças a pôr as mãos na massa",
+          "text": "O Portugal dos Pequenitos convida os mais novos a participar numa oficina de doces de Natal."
+        },
+        {
+          "headline": "Aldeias do Xisto com vouchers de 25% de desconto",
+          "text": "Ainda não sabe o que oferecer? Há vouchers para escapadinhas nas Aldeias do Xisto com 25% de oferta, e a Rota da Bairrada tem cabazes e experiências vínicas."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO",
+      "stories": [
+        {
+          "headline": "Explosões em fábrica de explosivos na Sérvia fazem mais de mil feridos",
+          "text": "Rebentamentos numa fábrica de explosivos na Sérvia provocaram mais de mil feridos e fazem temer vítimas mortais, entre as quais um bombeiro."
+        },
+        {
+          "headline": "Encontrados os corpos dos portugueses desaparecidos após queda de avioneta na Galiza",
+          "text": "Foi o fim da angústia para três famílias portuguesas, com a localização dos corpos das vítimas da queda de uma avioneta na Galiza."
+        },
+        {
+          "headline": "Morre aos 117 anos a pessoa mais velha do mundo",
+          "text": "A pessoa mais velha do mundo morreu aos 117 anos."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Bruno Fernandes furioso com os adeptos",
+          "text": "O internacional português mostrou-se indignado nas redes sociais: «Está aqui uma criança a chorar», atirou, criticando o comportamento de alguns adeptos."
+        },
+        {
+          "headline": "Portuguesas terminam Taça do Mundo feminina de polo aquático no 13.º lugar",
+          "text": "A seleção portuguesa feminina de polo aquático fechou a Taça do Mundo no 13.º lugar."
+        }
+      ]
+    }
+  ]
+}
