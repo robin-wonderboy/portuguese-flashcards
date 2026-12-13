@@ -35602,5 +35602,151 @@
       "example_de": "Das Programm will die Kultur dezentralisieren.",
       "example_en": "The programme seeks to decentralise culture."
     }
+  ],
+  "2026-12-13": [
+    {
+      "pt": "cortada",
+      "de": "gesperrt, abgeschnitten",
+      "en": "cut off, closed",
+      "example": "A circulação está cortada no sentido Coimbra-Viseu.",
+      "example_de": "Der Verkehr ist in Richtung Coimbra-Viseu gesperrt.",
+      "example_en": "Traffic is closed in the Coimbra-Viseu direction."
+    },
+    {
+      "pt": "mobilizados",
+      "de": "eingesetzt (Rettungskräfte)",
+      "en": "mobilised, deployed",
+      "example": "Foram mobilizados bombeiros e meios do INEM.",
+      "example_de": "Feuerwehr und Rettungskräfte wurden eingesetzt.",
+      "example_en": "Firefighters and emergency services were deployed."
+    },
+    {
+      "pt": "pintar de branco",
+      "de": "weiß anmalen, weiß überziehen",
+      "en": "to paint white",
+      "example": "A neve promete pintar as paisagens de branco.",
+      "example_de": "Der Schnee verspricht, die Landschaften weiß zu überziehen.",
+      "example_en": "Snow promises to paint the landscapes white."
+    },
+    {
+      "pt": "a habitação abandonada",
+      "de": "das verlassene Haus",
+      "en": "the abandoned house",
+      "example": "Foi encontrada numa habitação abandonada.",
+      "example_de": "Sie wurde in einem verlassenen Haus gefunden.",
+      "example_en": "She was found in an abandoned house."
+    },
+    {
+      "pt": "acarinhado",
+      "de": "geliebt, gutherzig behandelt",
+      "en": "beloved, warmly cared for",
+      "example": "Um funcionário acarinhado por gerações da Académica.",
+      "example_de": "Ein Angestellter, von Generationen der Académica geschätzt.",
+      "example_en": "A staff member beloved by generations of Académica."
+    },
+    {
+      "pt": "as exéquias fúnebres",
+      "de": "die Trauerfeier",
+      "en": "the funeral rites",
+      "example": "As exéquias fúnebres estão marcadas para as 11h15.",
+      "example_de": "Die Trauerfeier ist für 11:15 Uhr angesetzt.",
+      "example_en": "The funeral rites are scheduled for 11:15."
+    },
+    {
+      "pt": "condicionada",
+      "de": "beeinträchtigt, eingeschränkt",
+      "en": "restricted, affected",
+      "example": "A circulação vai estar condicionada durante três noites.",
+      "example_de": "Der Verkehr wird drei Nächte lang eingeschränkt sein.",
+      "example_en": "Traffic will be restricted for three nights."
+    },
+    {
+      "pt": "as guardas rígidas",
+      "de": "die starre Leitplanke",
+      "en": "the rigid crash barriers",
+      "example": "Inclui a instalação de guardas rígidas de betão.",
+      "example_de": "Dazu gehört der Einbau starrer Betonleitplanken.",
+      "example_en": "It includes installing rigid concrete barriers."
+    },
+    {
+      "pt": "a esmagadora maioria",
+      "de": "die überwältigende Mehrheit",
+      "en": "the overwhelming majority",
+      "example": "A esmagadora maioria das transferências estará feita.",
+      "example_de": "Die überwältigende Mehrheit der Überweisungen wird erledigt sein.",
+      "example_en": "The overwhelming majority of transfers will be done."
+    },
+    {
+      "pt": "estar a tempo",
+      "de": "rechtzeitig sein",
+      "en": "to be in time",
+      "example": "Será que ainda vai a tempo de fazer a árvore?",
+      "example_de": "Schafft man es noch rechtzeitig mit dem Baum?",
+      "example_en": "Is there still time to put up the tree?"
+    },
+    {
+      "pt": "as gravidas",
+      "de": "die Schwangeren",
+      "en": "the pregnant women",
+      "example": "Uma maternidade que vai receber grávidas de todo o país.",
+      "example_de": "Eine Klinik, die Schwangere aus dem ganzen Land empfängt.",
+      "example_en": "A maternity unit that will receive pregnant women from all over the country."
+    },
+    {
+      "pt": "ameaçada",
+      "de": "bedroht",
+      "en": "threatened",
+      "example": "Foi ameaçada de morte com uma arma.",
+      "example_de": "Sie wurde mit einer Waffe mit dem Tod bedroht.",
+      "example_en": "She was threatened with death at gunpoint."
+    },
+    {
+      "pt": "a lontra",
+      "de": "der Otter",
+      "en": "the otter",
+      "example": "Funcionários de aeroporto adotaram uma lontra perdida.",
+      "example_de": "Flughafenmitarbeiter adoptierten einen verirrten Otter.",
+      "example_en": "Airport staff adopted a lost otter."
+    },
+    {
+      "pt": "as iguarias locais",
+      "de": "die regionalen Delikatessen",
+      "en": "the local delicacies",
+      "example": "Há artesanato e iguarias locais.",
+      "example_de": "Es gibt Kunsthandwerk und lokale Delikatessen.",
+      "example_en": "There is handicraft and local delicacies."
+    },
+    {
+      "pt": "vistoso",
+      "de": "auffällig, prächtig",
+      "en": "showy, striking",
+      "example": "A vila medieval ganha cenários coloridos e vistosos.",
+      "example_de": "Die mittelalterliche Stadt erhält bunte, prächtige Kulissen.",
+      "example_en": "The medieval town gains colourful, striking scenery."
+    },
+    {
+      "pt": "fazer história",
+      "de": "Geschichte schreiben",
+      "en": "to make history",
+      "example": "Liliana Pimentel faz história em Condeixa.",
+      "example_de": "Liliana Pimentel schreibt in Condeixa Geschichte.",
+      "example_en": "Liliana Pimentel makes history in Condeixa."
+    },
+    {
+      "pt": "o ato isolado",
+      "de": "die Einzeltat",
+      "en": "the isolated act",
+      "example": "É tratado como um ato isolado de vandalismo.",
+      "example_de": "Es wird als Einzeltat von Vandalismus behandelt.",
+      "example_en": "It is treated as an isolated act of vandalism."
+    },
+    {
+      "pt": "as transferências",
+      "de": "die Überweisungen",
+      "en": "the transfers",
+      "example": "Estará efetuada a esmagadora maioria das transferências.",
+      "example_de": "Die überwältigende Mehrheit der Überweisungen wird durchgeführt sein.",
+      "example_en": "The overwhelming majority of transfers will be completed."
+    }
   ]
 }
