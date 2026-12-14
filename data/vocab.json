@@ -35748,5 +35748,111 @@
       "example_de": "Die überwältigende Mehrheit der Überweisungen wird durchgeführt sein.",
       "example_en": "The overwhelming majority of transfers will be completed."
     }
+  ],
+  "2026-12-14": [
+    {
+      "pt": "amedrontar",
+      "de": "einschüchtern / Angst machen",
+      "en": "to intimidate, to frighten",
+      "example": "As mensagens amedrontaram a jornalista.",
+      "example_de": "Die Nachrichten machten der Journalistin Angst.",
+      "example_en": "The messages frightened the journalist."
+    },
+    {
+      "pt": "o piso húmido",
+      "de": "die nasse Fahrbahn",
+      "en": "the wet road surface",
+      "example": "A estrada tinha piso húmido.",
+      "example_de": "Die Straße hatte nasse Fahrbahn.",
+      "example_en": "The road had a wet surface."
+    },
+    {
+      "pt": "trancada",
+      "de": "eingeschlossen",
+      "en": "locked in",
+      "example": "A funcionária foi trancada na casa de banho.",
+      "example_de": "Die Angestellte wurde im Badezimmer eingeschlossen.",
+      "example_en": "The employee was locked in the bathroom."
+    },
+    {
+      "pt": "exaltar-se",
+      "de": "sich erhitzen / aufbrausen",
+      "en": "to get heated, to flare up",
+      "example": "Os ânimos começaram a exaltar-se.",
+      "example_de": "Die Gemüter begannen sich zu erhitzen.",
+      "example_en": "Tempers began to flare up."
+    },
+    {
+      "pt": "entrevistada",
+      "de": "interviewt",
+      "en": "interviewed",
+      "example": "A presidente foi entrevistada pelo NDC.",
+      "example_de": "Die Vorsitzende wurde vom NDC interviewt.",
+      "example_en": "The president was interviewed by NDC."
+    },
+    {
+      "pt": "desobstruídas",
+      "de": "freigeräumt",
+      "en": "unobstructed, cleared",
+      "example": "Mantenha as entradas de ar desobstruídas.",
+      "example_de": "Halten Sie die Luftzufuhr frei.",
+      "example_en": "Keep the air vents unobstructed."
+    },
+    {
+      "pt": "arejadas",
+      "de": "gut gelüftet",
+      "en": "well aired, ventilated",
+      "example": "As divisões devem estar arejadas.",
+      "example_de": "Die Räume sollten gut gelüftet sein.",
+      "example_en": "The rooms should be well ventilated."
+    },
+    {
+      "pt": "o aquecedor",
+      "de": "die Heizung / das Heizgerät",
+      "en": "the heater",
+      "example": "O aquecedor a gás pode ser perigoso.",
+      "example_de": "Der Gasheizofen kann gefährlich sein.",
+      "example_en": "The gas heater can be dangerous."
+    },
+    {
+      "pt": "faltar",
+      "de": "fehlen",
+      "en": "to be missing, to lack",
+      "example": "Faltam professores em muitas escolas.",
+      "example_de": "An vielen Schulen fehlen Lehrer.",
+      "example_en": "Teachers are missing in many schools."
+    },
+    {
+      "pt": "a prenda",
+      "de": "das Geschenk",
+      "en": "the gift, present",
+      "example": "O menino perdeu a prenda de Natal.",
+      "example_de": "Der Junge verlor das Weihnachtsgeschenk.",
+      "example_en": "The boy lost his Christmas present."
+    },
+    {
+      "pt": "furioso",
+      "de": "wütend",
+      "en": "furious",
+      "example": "Bruno Fernandes ficou furioso com os adeptos.",
+      "example_de": "Bruno Fernandes war wütend auf die Fans.",
+      "example_en": "Bruno Fernandes was furious with the fans."
+    },
+    {
+      "pt": "deitar ao chão",
+      "de": "umwerfen / zu Boden werfen",
+      "en": "to knock to the ground",
+      "example": "Tentaram deitar ao chão as baias.",
+      "example_de": "Sie versuchten, die Absperrungen umzuwerfen.",
+      "example_en": "They tried to knock the barriers to the ground."
+    },
+    {
+      "pt": "fugir sem prestar auxílio",
+      "de": "Fahrerflucht begehen",
+      "en": "to flee without helping (hit-and-run)",
+      "example": "O condutor fugiu sem prestar auxílio.",
+      "example_de": "Der Fahrer beging Fahrerflucht.",
+      "example_en": "The driver fled without rendering help."
+    }
   ]
 }
