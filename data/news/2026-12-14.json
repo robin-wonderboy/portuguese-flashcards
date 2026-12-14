@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-14",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA & JUSTIÇA",
+      "stories": [
+        {
+          "headline": "Assalto violento a bomba de combustível na EN3",
+          "text": "Uma funcionária de um posto Prio foi ameaçada com uma arma e trancada na casa de banho durante um assalto, este domingo à noite, na Estrada Nacional 3, em Torres Novas. O alerta foi dado pelas 20:30."
+        },
+        {
+          "headline": "Perseguição de quatro anos a locutora de rádio chega a tribunal",
+          "text": "Uma locutora da região de Viseu foi perseguida durante quatro anos por uma ouvinte, com ameaças de morte e mensagens de cariz sexual. Foram 1390 comunicações que a levaram a abandonar a estação. O caso chega agora ao Tribunal de Coimbra."
+        },
+        {
+          "headline": "Cinco manifestantes detidos na Praça do Município em Lisboa",
+          "text": "Manifestantes da Acampada de Lisboa passaram o perímetro de segurança e entraram na Praça do Município por volta da meia-noite. A PSP deteve cinco pessoas no local, depois de os ânimos se terem exaltado."
+        },
+        {
+          "headline": "Idosa de 84 anos julgada por tentar matar o vizinho",
+          "text": "Uma octogenária começou a ser julgada no Tribunal de Vila Real por tentativa de homicídio de um vizinho, atingido com um disparo em Ribeira de Pena. O Ministério Público acusa-a de ter agido de forma calculista e insensível."
+        },
+        {
+          "headline": "Carro vandalizado junto ao posto Repsol de Cernache",
+          "text": "Uma viatura ficou com o vidro traseiro e os faróis partidos, junto ao IC2. A proprietária diz que deixou o carro estacionado na manhã de 10 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "ACIDENTES & ESTRADAS",
+      "stories": [
+        {
+          "headline": "Mulher morre em colisão frontal no IP3 em Penacova",
+          "text": "Francinete de Lima Silva morreu na sequência de uma colisão frontal entre dois automóveis, na noite de sábado, junto ao Porto da Raiva. O acidente ocorreu às 23:47, numa curva, com nevoeiro e piso húmido. As circunstâncias estão por esclarecer."
+        },
+        {
+          "headline": "Atropelamento fatal em Famalicão. Condutor fugiu sem prestar auxílio",
+          "text": "Leandro Peixoto, de 22 anos, morreu atropelado na madrugada de domingo na avenida João XXI, em Vermoim. Estava a atravessar a estrada em frente a um bar quando foi atingido. O condutor não parou."
+        }
+      ]
+    },
+    {
+      "emoji": "🔥",
+      "category": "INCÊNDIOS & PROTEÇÃO CIVIL",
+      "stories": [
+        {
+          "headline": "Incêndio destrói casa na Sertã e leva prenda de Natal de um menino de 7 anos",
+          "text": "Uma família ficou desalojada na localidade de Verdelhos, concelho da Sertã, depois de um incêndio destruir por completo a habitação. Entre os bens perdidos estava a prenda de Natal de Lucas, de sete anos: \"Está tudo em cinzas. Perdemos tudo\"."
+        },
+        {
+          "headline": "Aquecedores e braseiras: alerta para o perigo do monóxido de carbono",
+          "text": "A Proteção Civil da Covilhã avisa que o gás, invisível e sem cheiro, pode ser fatal quando lareiras, salamandras e aquecedores a gás são usados sem ventilação. Recomenda entradas de ar desobstruídas e divisões arejadas."
+        },
+        {
+          "headline": "Funcionários apagam pequeno incêndio em cabos elétricos em Coimbra",
+          "text": "Um incêndio na parede exterior junto ao restaurante Sete, na noite de domingo, foi extinto rapidamente pelos funcionários com um extintor. Os Bombeiros de Coimbra foram mobilizados."
+        },
+        {
+          "headline": "Engenho incendiário atirado contra os Paços do Concelho de Águeda",
+          "text": "Um engenho foi arremessado contra a porta principal do edifício na noite de sexta-feira, sem provocar incêndio. A autarquia trata o caso como um ato isolado de vandalismo, sem ligação à Assembleia Municipal que decorria."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & PAÍS",
+      "stories": [
+        {
+          "headline": "Governo fala de \"resposta muito construtiva\" sobre a venda da TAP",
+          "text": "António Leitão Amaro disse que existiu uma resposta muito construtiva do país à possibilidade de venda total da TAP. O Governo promete diálogo nos próximos meses com todos os partidos, em especial PS e Chega."
+        },
+        {
+          "headline": "Montenegro: estrangeiros que não cumpram as regras serão expulsos",
+          "text": "O primeiro-ministro garantiu que quem vive em Portugal sem cumprir as regras será mandado embora, e que o Plano Nacional de Imigração fica concluído nas próximas semanas."
+        },
+        {
+          "headline": "BE acusa Governo de experimentalismo na reforma do ensino",
+          "text": "O Bloco de Esquerda considerou que a reforma anunciada é \"a pior das respostas\" para a falta de professores. O ministro da Educação prepara mudanças no ensino obrigatório."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO & UNIVERSIDADE",
+      "stories": [
+        {
+          "headline": "Alunos perderam mais de um milhão de aulas em dois meses",
+          "text": "O ministro da Educação revelou os dados do novo sistema NASA (Número de Alunos Sem Aulas), criado pela AGSE, que aponta as greves como uma das causas."
+        },
+        {
+          "headline": "4.417 alunos continuam sem todos os professores",
+          "text": "Desde o início do ano letivo, 4.417 estudantes não têm todos os docentes atribuídos. O Seixal é o concelho com mais casos."
+        },
+        {
+          "headline": "Alexandre Gomes toma posse como presidente da AAC",
+          "text": "A lista V - Valorizar a Académica venceu as eleições. A tomada de posse dos novos órgãos sociais para 2026/2027 é esta segunda-feira, às 17:30, no Polo 2 da Universidade de Coimbra."
+        },
+        {
+          "headline": "Estudantes de Coimbra oferecem serviços digitais gratuitos a IPSS",
+          "text": "A jeKnowledge, júnior empresa da FCTUC, lançou a plataforma jeKimpact. IPSS, ONG e associações locais podem candidatar-se ao desenvolvimento gratuito de projetos digitais."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Região Centro perto de 95% de cobertura de médicos de família",
+          "text": "A ministra da Saúde admite que o Centro do país chegue muito perto dos 95% no próximo ano e meio, embora Lisboa, Alentejo e Algarve continuem longe desse valor."
+        },
+        {
+          "headline": "Coimbra prepara nova maternidade para grávidas de todo o país",
+          "text": "A ministra da Saúde considera a estrutura fundamental para a região e para o país. O projeto começa a avançar para a fase de concretização."
+        },
+        {
+          "headline": "Idosa esperou 52 minutos por socorro após ser atacada pelo filho",
+          "text": "O caso levanta dúvidas sobre os tempos de resposta do INEM na região."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & MÚSICA",
+      "stories": [
+        {
+          "headline": "Orquestra Clássica do Centro pede mais apoio nos 25 anos",
+          "text": "A OCC assinalou 25 anos de atividade ininterrupta com homenagem ao maestro Virgílio Caseiro. \"O futuro constrói-se hoje\", disse a direção, apelando a mais apoio à cultura."
+        },
+        {
+          "headline": "Anaquim celebram 20 anos de carreira no Convento São Francisco",
+          "text": "A banda conimbricense regressa ao palco onde tudo começou com o espetáculo \"O Último\", que revisita duas décadas de temas e cumplicidades."
+        },
+        {
+          "headline": "LINA_ prepara álbum inspirado no Fado de Coimbra",
+          "text": "O disco \"COIMBRAS\" sai a 12 de março de 2027 e é antecipado pelo single \"Saudades de Coimbra\". A cantora cruza o Fado com outras linguagens musicais."
+        },
+        {
+          "headline": "Pedro Abrunhosa com três concertos em Coimbra em janeiro",
+          "text": "A digressão \"INVERBO\" passa pelo Convento São Francisco a 15, 16 e 17 de janeiro de 2027. No dia 16 há duas sessões, às 17h00 e às 21h30."
+        },
+        {
+          "headline": "Fórum Cultura arranca na Figueira da Foz",
+          "text": "A sexta edição, subordinada ao tema \"Cultura e Poder Local\", reúne autarcas, criadores e programadores para debater o papel dos municípios nas políticas culturais."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Golo tardio de Samu garante triunfo do FC Porto sobre o Estrela (3-2)",
+          "text": "Um bis de Froholdt e um golo de Samu aos 85 minutos deram a vitória aos dragões, que estiveram em desvantagem no Dragão na 14.ª jornada da I Liga."
+        },
+        {
+          "headline": "Bruno Fernandes furioso com adeptos: \"Está aqui uma criança a chorar\"",
+          "text": "O internacional português interrompeu uma sessão de autógrafos à saída de Old Trafford para ajudar uma criança empurrada pela multidão, após o empate com o RB Leipzig."
+        }
+      ]
+    },
+    {
+      "emoji": "📱",
+      "category": "TECNOLOGIA & EMPRESAS",
+      "stories": [
+        {
+          "headline": "Instagram, WhatsApp e Facebook em baixo em vários países",
+          "text": "As plataformas da Meta registaram interrupções de serviço, com um forte aumento de relatos no DownDetector desde as 04:00 de segunda-feira."
+        },
+        {
+          "headline": "Dario Amodei é a Personalidade do Ano da Time",
+          "text": "O diretor executivo da Anthropic foi escolhido pela revista norte-americana como a figura de 2026, num ano dominado pela inteligência artificial."
+        },
+        {
+          "headline": "GTA VI eleito Jogo do Ano e faz história",
+          "text": "Ninguém conseguiu travar o lançamento mais aguardado da década, que voltou a bater recordes."
+        }
+      ]
+    },
+    {
+      "emoji": "🌊",
+      "category": "ECONOMIA & REGIÃO",
+      "stories": [
+        {
+          "headline": "Peniche inaugura centro de 7 milhões de euros para a economia azul",
+          "text": "O SmartOcean Open Labs, no Porto de Pesca, foi financiado na totalidade pelo PRR. A estrutura apoia empresas e criação de emprego na investigação e inovação do mar."
+        },
+        {
+          "headline": "Há 100 anos Castanheira de Pera teve duas câmaras ao mesmo tempo",
+          "text": "Entre 1923 e 1926, o município foi governado por duas Câmaras que, em nome da lei, cobravam impostos e aplicavam multas. O caso é descrito como um dos períodos mais pitorescos da vila."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & IDEIAS",
+      "stories": [
+        {
+          "headline": "Os 8 lugares mágicos do Centro onde o Natal ganha alma",
+          "text": "O Turismo Centro de Portugal destaca oito destinos, entre eles Penela e Piódão, com iluminações, presépios, mercados e tradições antigas."
+        },
+        {
+          "headline": "Vouchers para escapadinhas nas Aldeias do Xisto com 25% de oferta",
+          "text": "A campanha Bookinxisto tem vouchers de 100, 200 e 500 euros, disponíveis até 31 de dezembro. Boa ideia de prenda que se escolhe mais tarde."
+        },
+        {
+          "headline": "Cuidado com os mimos: quatro alimentos de Natal que nunca deve dar ao cão",
+          "text": "Alguns doces e frutos secos típicos desta época podem custar a vida ao seu animal. Os especialistas deixam o aviso."
+        },
+        {
+          "headline": "Seis entradas fáceis para impressionar a família na noite de Natal",
+          "text": "Sugestões simples para quem quer poupar tempo e ainda montar uma mesa bonita sem gastar muito dinheiro."
+        }
+      ]
+    }
+  ]
+}
