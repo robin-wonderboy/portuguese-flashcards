@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-15",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA & ACIDENTES",
+      "stories": [
+        {
+          "headline": "Bebé de um mês sobrevive a colisão que matou a mãe na EN235",
+          "text": "Uma colisão entre dois carros em Sangalhos, concelho de Anadia, matou a mãe do bebé, de 36 anos, e o outro condutor, de 69 anos. A criança foi transportada para o Hospital Pediátrico de Coimbra e o pai, também de 36 anos, ficou ferido."
+        },
+        {
+          "headline": "Quatro dias, seis detidos: o balanço da PSP em Coimbra e Figueira da Foz",
+          "text": "A PSP deteve seis pessoas entre sexta-feira e segunda-feira. Cinco das detenções estão ligadas a crimes rodoviários e uma a suspeitas de tráfico de estupefacientes. O caso mais expressivo de condução sob o efeito do álcool aconteceu na madrugada de segunda-feira, em Coimbra."
+        },
+        {
+          "headline": "PJ detém homem de 27 anos suspeito de matar a própria mãe",
+          "text": "A Polícia Judiciária de Setúbal, com a GNR da Quinta do Conde, deteve fora de flagrante um homem por homicídio qualificado. A vítima, a mãe, tinha 48 anos e o crime ocorreu a 11 de dezembro em Sesimbra."
+        }
+      ]
+    },
+    {
+      "emoji": "🌦️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "Vai chover e trovejar em Coimbra: aviso amarelo na quarta-feira",
+          "text": "Sete distritos do continente ficam na quarta-feira sob aviso amarelo, entre as 09:00 e as 15:00. São Viseu, Porto, Vila Real, Viana do Castelo, Aveiro, Coimbra e Braga. São esperados períodos de chuva a passar a aguaceiros, com possibilidade de trovoada."
+        },
+        {
+          "headline": "Guarda, Bragança e Vila Real sob aviso amarelo por nevoeiro",
+          "text": "O IPMA colocou os três distritos do norte e interior sob o aviso menos grave devido ao nevoeiro persistente. Há também possibilidade de formação de gelo em alguns locais."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "ENSINO SUPERIOR & EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "AAC vai abrir residência de estudantes na Baixa de Coimbra",
+          "text": "José Machado despediu-se da presidência da Associação Académica de Coimbra com um anúncio: em parceria com a Câmara, prédios devolutos da Baixa vão ser transformados em casas acessíveis para estudantes. A residência será gerida apenas pela associação e nasce depois de \"longos meses de trabalho e negociações\"."
+        },
+        {
+          "headline": "Mais de 80 mil alunos estiveram uma semana sem aulas em novembro",
+          "text": "O ministro da Educação apresentou o novo sistema NASA (Número de Alunos Sem Aulas), que vai ser atualizado mensalmente e publicado online. Os dados de novembro mostram mais de 80 mil alunos com pelo menos uma semana sem aulas a uma disciplina."
+        },
+        {
+          "headline": "Professores de História dizem que a disciplina é indispensável à formação de cidadãos",
+          "text": "O debate sobre o peso da História no currículo continua, com os professores a defenderem que sem ela não há formação de cidadãos informados."
+        }
+      ]
+    },
+    {
+      "emoji": "🚆",
+      "category": "TRANSPORTES",
+      "stories": [
+        {
+          "headline": "Greve dos maquinistas: surpresas para quem viajar de comboio",
+          "text": "O SMAQ convocou greve total para sexta-feira e para a noite e madrugada da passagem de ano na CP. Os períodos de greve, totais e parciais, começam quinta-feira e prolongam-se até 01 de janeiro."
+        },
+        {
+          "headline": "IC8 em Pombal: obra de reparação consignada na sexta-feira, 10 meses depois",
+          "text": "O ministro das Infraestruturas anunciou que a obra no quilómetro 49, em Outeiro das Galegas, avança finalmente. Miguel Pinto Luz admitiu que \"é algo que já devia ter sido feito\" e que restam 22 ocorrências por resolver até ao fim do ano."
+        },
+        {
+          "headline": "Guardas prisionais prolongam greve até 31 de janeiro de 2027",
+          "text": "O sindicato emitiu novo pré-aviso para prolongar a greve iniciada a 17 de novembro, a exigir a regulamentação do pagamento de todo o trabalho extraordinário. Os serviços mínimos mantêm-se como exceção."
+        }
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO",
+      "stories": [
+        {
+          "headline": "Casas de Coimbra também estão a baixar de preço",
+          "text": "Um em cada dez anúncios de casas à venda baixou o preço no terceiro trimestre de 2026, segundo a análise do idealista. O desconto médio foi de 39.356 euros, ou 7% sobre o preço inicial. Setúbal, Lisboa e Évora lideram as descidas."
+        }
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "category": "POLÍTICA & JUSTIÇA",
+      "stories": [
+        {
+          "headline": "Constitucionalistas: os mandatos são dos deputados, não dos partidos",
+          "text": "Teresa Violante e Pedro Bacelar de Vasconcelos contrariam André Ventura na sequência da saída de Bruno Nunes do Chega. À luz da Constituição, defendem, o mandato pertence a quem foi eleito."
+        },
+        {
+          "headline": "Iniciativa Liberal considera preocupante haver ainda 4.700 alunos sem professor",
+          "text": "O partido questiona o Governo sobre a falta de docentes que continua sem solução meses depois do início do ano letivo."
+        }
+      ]
+    },
+    {
+      "emoji": "🦌",
+      "category": "REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Mealhada planta carvalho para assinalar 50 anos de democracia",
+          "text": "A plantação de um carvalho, a declamação de um poema por duas gerações e a homenagem aos autarcas marcaram a cerimónia junto aos novos Paços do Concelho. Recordam-se as primeiras eleições autárquicas democráticas, a 12 de dezembro de 1976. Condeixa e Tábua também assinalaram os 50 anos do poder local."
+        },
+        {
+          "headline": "Lixo do Centro pode transformar-se em energia em Tondela",
+          "text": "A CCDR Centro, a APA, as Comunidades Intermunicipais e a EGF assinaram esta manhã, na sede da CCDR em Coimbra, um acordo para valorizar energeticamente os resíduos da região."
+        },
+        {
+          "headline": "Caldas da Rainha com orçamento de 55 milhões de euros para 2027",
+          "text": "O município vai gerir mais 5,8 milhões de euros do que este ano, graças ao aumento dos impostos diretos aprovado pela Assembleia Municipal. As Grandes Opções do Plano totalizam cerca de 29,9 milhões."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "O Pai Natal está de malas feitas e a próxima paragem é Condeixa",
+          "text": "A Praça do Município recebe quinta-feira, às 21:00, a abertura da Tenda Polaris, no âmbito da programação \"Condeixa sob as Estrelas\". Haverá mercadinho, oficinas para crianças, cantares natalícios e a atuação da Orquestra do Agrupamento de Escolas."
+        },
+        {
+          "headline": "Mercadinho de Natal regressa a Vila Nova de Poiares",
+          "text": "Nos dias 19 e 20 de dezembro, o Mercado Municipal enche-se de artesanato, gastronomia e animação, com a chegada do Pai Natal a marcar o arranque. Passam pelo palco os Amigos da Paródia, as Paliteiras de Poyares e a Tuna da Universidade Sénior da ADIP."
+        },
+        {
+          "headline": "Não é um presépio qualquer: 350 peças e a fazer furor em Barcelos",
+          "text": "O \"Presépio a 7 Artes\", na Sala Gótica dos Paços do Concelho, já ultrapassou os 37 mil visitantes em 15 dias. As 350 peças únicas, feitas por artesãos de Barcelos, destacam a tradição cerâmica e o Figurado de Barcelos."
+        },
+        {
+          "headline": "Portugal dos Pequenitos convida crianças a criar enfeites de Natal",
+          "text": "No Atelier das Cores, dentro da Aldeia Natal, visitantes de todas as idades podem colorir um pingente para levar como recordação para a árvore de Natal. Há canetas, lápis, brilhantes e fitas à disposição."
+        }
+      ]
+    },
+    {
+      "emoji": "❤️",
+      "category": "SOLIDARIEDADE & SAÚDE",
+      "stories": [
+        {
+          "headline": "Rui luta contra doença rara e a campanha está na reta final",
+          "text": "Rui Bernardino tem 48 anos, vive em Coimbra e tem 95% de incapacidade devido à Ataxia de Friedreich. Precisa de uma carrinha adaptada à sua cadeira de rodas elétrica para recuperar independência, mas a campanha está a chegar ao fim sem atingir o objetivo."
+        },
+        {
+          "headline": "O Natal pode estar a pôr o seu coração em risco",
+          "text": "A APIC alerta para os excessos da época festiva e apela a hábitos saudáveis para prevenir a doença coronária. O mote é: \"Este Natal dê um presente ao seu coração\"."
+        }
+      ]
+    },
+    {
+      "emoji": "🐔",
+      "category": "ECONOMIA",
+      "stories": [
+        {
+          "headline": "Portugal garante mais 100 toneladas na pesca do bacalhau em 2027",
+          "text": "O secretário de Estado Salvador Malheiro diz que a quota global subiu, invertendo a tendência dos últimos anos. As pescas para 2027 são decididas terça-feira."
+        },
+        {
+          "headline": "Gripe das aves pode custar centenas de milhares de euros às empresas",
+          "text": "A ANCAVE avisa que o risco de disseminação em Portugal é muito elevado. O abate sanitário e a desinfeção têm apoios públicos, mas o maior prejuízo vem dos custos de inatividade."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica traz vitória para casa: 3-2 ao Sporting B",
+          "text": "Num jogo com duas reviravoltas no marcador, em Alcochete, a Briosa somou os três pontos e aproximou-se do pódio. Coundoul marcou aos sete minutos, mas Rafael Nel deu a volta ao resultado antes do intervalo."
+        },
+        {
+          "headline": "Golo tardio de Samu garante triunfo do FC Porto sobre o Estrela",
+          "text": "Bis de Froholdt e golo de Samu aos 85 minutos fecharam o 3-2 no Dragão, com os dragões a estarem em desvantagem. O FC Porto segue líder com 40 pontos, mais seis do que o Benfica."
+        }
+      ]
+    },
+    {
+      "emoji": "🍔",
+      "category": "CURIOSIDADES",
+      "stories": [
+        {
+          "headline": "Uma nova cadeia de smash burgers prepara-se para chegar a Coimbra",
+          "text": "A Street, marca conhecida pelos smash burgers, quer abrir em Coimbra, Braga e Setúbal. A técnica consiste em prensar a carne numa superfície quente, criando uma crosta tostada por fora e suculência por dentro."
+        },
+        {
+          "headline": "Turista portuguesa cai ao mar em Vigo e entra em paragem cardiorrespiratória",
+          "text": "Uma mulher de 70 anos foi atingida por uma onda ao tentar embarcar numa embarcação de passeios natalícios. Ficou presa entre o barco e o cais e foi transportada para o hospital."
+        }
+      ]
+    }
+  ]
+}
