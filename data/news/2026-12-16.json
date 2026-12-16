@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-16",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚗",
+      "category": "COIMBRA & CIDADE",
+      "stories": [
+        {
+          "headline": "Choque entre camião e carro provoca aparato na Avenida Fernão de Magalhães",
+          "text": "Um veículo ligeiro e um pesado de mercadorias colidiram cerca das 6:30, junto ao acesso ao centro comercial D. Dinis. O carro circulava na faixa da direita quando o camião o atingiu. A avenida ficou condicionada durante a manhã e a PSP esteve no local a gerir o trânsito."
+        },
+        {
+          "headline": "Abriu o novo café de Coimbra onde o tempo abranda",
+          "text": "A D'Avó Finanda Bakery & Café, criada por Bruna Mourão em homenagem às avós, abriu portas com pratos antigos nas paredes e frases que as avós repetiam. Há rolinhos de canela e café feito como antigamente. É um espaço que aposta na memória e na comida de casa."
+        },
+        {
+          "headline": "Presépio dos Bombeiros Sapadores já pode ser visitado",
+          "text": "A tradição com mais de 90 anos continua no quartel do Batalhão dos Bombeiros Sapadores de Coimbra, preservada por várias gerações de bombeiros. Há quem o visite desde criança e regresse agora com filhos e netos. Fica aberto ao público até janeiro."
+        },
+        {
+          "headline": "Médico de Coimbra vai liderar as 20 ordens profissionais do país",
+          "text": "Carlos Cortes, bastonário da Ordem dos Médicos, foi eleito presidente do Conselho Nacional das Ordens Profissionais para o triénio 2027-2029. É a primeira vez que a Ordem dos Médicos assume a liderança desta estrutura."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "OCORRÊNCIAS & JUSTIÇA",
+      "stories": [
+        {
+          "headline": "Incêndio em casa devoluta em Condeixa-a-Nova",
+          "text": "Os Bombeiros Voluntários de Condeixa-a-Nova foram alertados na noite de terça-feira para um incêndio urbano numa casa devoluta em Vila Seca. O alerta foi dado por populares. Houve apenas danos materiais e não se registaram feridos."
+        },
+        {
+          "headline": "Proprietário de restaurante de Aveiro é a segunda vítima mortal do choque em Anadia",
+          "text": "Jaime Semedo, de 66 anos, dono do restaurante \"Dois Duques\" em Aveiro, morreu na colisão entre dois automóveis na EN 235, junto ao Velódromo Nacional de Sangalhos. Natural de Mortágua, era conhecido na restauração da região."
+        },
+        {
+          "headline": "Jovem de 19 anos detido após roubo violento em Faro",
+          "text": "A PSP deteve em flagrante delito um jovem suspeito de furto qualificado, também arguido num caso de roubo violento. Sobre ele pendia um mandado de detenção na Guarda."
+        },
+        {
+          "headline": "Homem de 74 anos apanhado com 12 aves selvagens em gaiolas",
+          "text": "Uma denúncia levou a GNR a uma habitação no concelho de Aveiro, onde encontrou aves selvagens em pequenas gaiolas e armadilhas montadas para as capturar. Foram resgatados 12 animais e identificado o suspeito."
+        },
+        {
+          "headline": "Elevador da Glória: Carris abre inquérito laboral e informa Ministério Público",
+          "text": "Após o relatório preliminar da Comissão de Inquérito de Acidente Grave, a Carris abriu um processo prévio para apurar responsabilidades disciplinares. Os elementos foram enviados ao Ministério Público."
+        }
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "category": "TEMPO & PORTUGAL",
+      "stories": [
+        {
+          "headline": "Risco de chuva congelante: há regiões em risco de acordar com gelo",
+          "text": "Depois de dias de tempo seco, nevoeiro e temperaturas baixas, a chuva regressa esta quarta-feira acompanhada de vento. Segundo uma análise da Luso Meteo, existe a possibilidade pouco habitual de chuva congelante em algumas zonas do país."
+        },
+        {
+          "headline": "Onze caças F-15E aterraram na Base das Lajes",
+          "text": "A Base das Lajes, na Terceira, recebeu 11 caças F-15E da Força Aérea norte-americana, que terão vindo do Médio Oriente. As aeronaves chegaram em dois grupos, acompanhadas por reabastecedores KC-46 Pegasus, a caminho dos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "emoji": "💶",
+      "category": "ECONOMIA & CARTEIRA",
+      "stories": [
+        {
+          "headline": "Eletricidade sobe 1,9% em 2027 no mercado regulado",
+          "text": "A ERSE aprovou um aumento de 1,9% no preço da eletricidade em baixa tensão normal no mercado regulado, acima dos 1,5% propostos em outubro. A decisão abrange cerca de 775 mil clientes."
+        },
+        {
+          "headline": "Adeus às notas de euro como as conhecemos",
+          "text": "O Banco Central Europeu escolheu o novo desenho das notas para a próxima série. A proposta vencedora, \"Rios e aves: resiliência na diversidade\", foi criada pelo Atelier Goppel-Toperngpong e coloca a natureza como protagonista."
+        },
+        {
+          "headline": "Boa notícia para quem tem empréstimo à habitação",
+          "text": "O BCE reúne-se esta semana pela última vez este ano, depois de a Fed norte-americana ter subido as taxas de juro. Os analistas esperam uma subida das taxas europeias, mas o impacto nos créditos à habitação pode ficar contido."
+        },
+        {
+          "headline": "Portugueses na lista Forbes: da cortiça aos drones",
+          "text": "A Forbes destacou Maria Fernanda Amorim entre os mais ricos do mundo. Meses depois, surgiu outro nome nacional: Ricardo Mendes, cofundador da Tekever, que construiu uma fortuna com drones."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO & UNIVERSIDADE",
+      "stories": [
+        {
+          "headline": "Alunos terão mais aulas de Português e Matemática no ensino primário",
+          "text": "O novo currículo de seis anos terá 22,5 horas semanais, com foco em Português e Matemática nos primeiros dois anos. A mudança foi anunciada pelo secretário de Estado da Educação."
+        },
+        {
+          "headline": "Universidade de Coimbra cria plataforma de formação agroalimentar",
+          "text": "Designada 4Green & Smart AgriFood Production, a plataforma junta a UC, empresas e entidades do setor. Os cursos cobrem gestão da água, alterações climáticas, economia circular e transição digital."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & REGIÃO CENTRO",
+      "stories": [
+        {
+          "headline": "Penela assinala 50 anos de democracia local com homenagem a antigos autarcas",
+          "text": "A cerimónia evocativa das primeiras eleições autárquicas de 1976 decorreu no Auditório da Biblioteca António Arnaut. Mais de meia centena de autarcas foram homenageados, 17 deles a título póstumo."
+        },
+        {
+          "headline": "OesteCim aprova orçamento de 29,5 milhões para 2027",
+          "text": "A assembleia da Comunidade Intermunicipal do Oeste aprovou os documentos previsionais, que financiam programas como o Incentiva+TP e 72 projetos. São mais 1,6 milhões de euros do que no ano anterior."
+        },
+        {
+          "headline": "Chega quer requalificar o skatepark de Buarcos",
+          "text": "O partido aponta falhas sobretudo na segurança de quem usa o espaço. A moção vai a debate na Assembleia Municipal da Figueira da Foz a 18 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & NATAL",
+      "stories": [
+        {
+          "headline": "Presépio de croché feito por dezenas de voluntários dá cor às ruas de Seia",
+          "text": "O Presépio de Natal em croché pode ser visitado nas ruas de Santiago até 6 de janeiro. A iniciativa do Grupo de Cantares Casa Velha integra o projeto \"Os Fios que nos Unem\" e procura combater o isolamento."
+        },
+        {
+          "headline": "Pai Natal troca o trenó pela bicicleta em Anadia",
+          "text": "Cerca de 150 pessoas vestidas com trajes natalícios participaram no passeio de Cicloturismo de Pais Natais. O percurso de 15 quilómetros passou por várias localidades do concelho."
+        },
+        {
+          "headline": "Paulo Gonzo celebra 50 anos de carreira no MEO Arena",
+          "text": "Meio século de música e dezenas de canções que marcaram gerações. O espetáculo especial está marcado para 13 de novembro de 2027, em Lisboa."
+        },
+        {
+          "headline": "Nazaré prepara quatro dias de festa à beira-mar",
+          "text": "O município quer incentivar estadias mais prolongadas com festa para a passagem de ano e o arranque do Carnaval. A iniciativa atrai à vila milhares de visitantes."
+        },
+        {
+          "headline": "Curta portuguesa finalista nos Óscares 2027",
+          "text": "\"Porque hoje é sábado\", de Alice Eça Guimarães, está entre os finalistas na categoria de curta-metragem de animação. O filme de António Ferreira, \"A memória do cheiro das coisas\", rodado em Coimbra, ficou de fora."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica traz vitória para casa",
+          "text": "A equipa de Coimbra venceu o Sporting B por 3-2 em Alcochete, num jogo com duas reviravoltas no marcador. Com este resultado, a Briosa aproximou-se do pódio da II Liga."
+        }
+      ]
+    },
+    {
+      "emoji": "👮",
+      "category": "AUTORIDADES",
+      "stories": [
+        {
+          "headline": "GNR apreendeu 86 embarcações e 12 armas de guerra este ano",
+          "text": "Em 286 operações de combate ao tráfico de droga por via marítima, a GNR apreendeu também mais de 1.100 munições e 383 mil litros de combustível. A corporação diz tratar-se de valores recorde."
+        }
+      ]
+    }
+  ]
+}
