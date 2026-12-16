@@ -35921,5 +35921,119 @@
       "de": "umkehren",
       "en": "to reverse, to invert"
     }
+  ],
+  "2026-12-16": [
+    {
+      "pt": "devoluta",
+      "de": "leerstehend, verlassen",
+      "en": "vacant, abandoned",
+      "example": "O incêndio deflagrou numa casa devoluta.",
+      "example_de": "Das Feuer brach in einem leerstehenden Haus aus.",
+      "example_en": "The fire broke out in a vacant house."
+    },
+    {
+      "pt": "congelante",
+      "de": "gefrierend",
+      "en": "freezing",
+      "example": "Há risco de chuva congelante no interior.",
+      "example_de": "Im Landesinneren besteht Gefahr von gefrierendem Regen.",
+      "example_en": "There is a risk of freezing rain inland."
+    },
+    {
+      "pt": "caprichar",
+      "de": "sich Mühe geben, sich ins Zeug legen",
+      "en": "to go all out",
+      "example": "Quer caprichar no visual para o jantar.",
+      "example_de": "Sie will sich für das Abendessen besonders Mühe geben.",
+      "example_en": "She wants to go all out on her look for dinner."
+    },
+    {
+      "pt": "o rolhinho de canela",
+      "de": "die Zimtschnecke",
+      "en": "the cinnamon roll",
+      "example": "Servem pratos antigos e rolinhos de canela.",
+      "example_de": "Sie servieren alte Gerichte und Zimtschnecken.",
+      "example_en": "They serve old dishes and cinnamon rolls."
+    },
+    {
+      "pt": "o reabastecedor",
+      "de": "das Tankflugzeug",
+      "en": "the tanker aircraft",
+      "example": "Os caças foram acompanhados por reabastecedores.",
+      "example_de": "Die Jets wurden von Tankflugzeugen begleitet.",
+      "example_en": "The jets were accompanied by tankers."
+    },
+    {
+      "pt": "a gaiola",
+      "de": "der Käfig",
+      "en": "the cage",
+      "example": "As aves estavam presas em pequenas gaiolas.",
+      "example_de": "Die Vögel waren in kleinen Käfigen eingesperrt.",
+      "example_en": "The birds were locked in small cages."
+    },
+    {
+      "pt": "a cortiça",
+      "de": "der Kork",
+      "en": "cork",
+      "example": "Um empresário fez fortuna com a cortiça.",
+      "example_de": "Ein Unternehmer machte sein Vermögen mit Kork.",
+      "example_en": "One businessman made his fortune with cork."
+    },
+    {
+      "pt": "o penteado",
+      "de": "die Frisur",
+      "en": "the hairstyle",
+      "example": "Estes são os penteados que não vão falhar.",
+      "example_de": "Das sind die Frisuren, die garantiert klappen.",
+      "example_en": "These are the hairstyles that will not fail."
+    },
+    {
+      "pt": "a sandes",
+      "de": "das Sandwich, die Stulle",
+      "en": "the sandwich",
+      "example": "Uma sandes vai liderar o desfile de Natal.",
+      "example_de": "Ein Sandwich wird die Weihnachtsparade anführen.",
+      "example_en": "A sandwich will lead the Christmas parade."
+    },
+    {
+      "pt": "a mocidade",
+      "de": "die Jugend",
+      "en": "youth",
+      "example": "O passeio começou na Praça da Juventude.",
+      "example_de": "Der Ausflug begann am Platz der Jugend.",
+      "example_en": "The ride started at the youth square."
+    },
+    {
+      "pt": "a proa",
+      "de": "der Bug",
+      "en": "the bow",
+      "example": "A embarcação foi apreendida na proa.",
+      "example_de": "Das Boot wurde am Bug beschlagnahmt.",
+      "example_en": "The vessel was seized at the bow."
+    },
+    {
+      "pt": "deitar fumo",
+      "de": "Qualm absondern, rauchen",
+      "en": "to give off smoke",
+      "example": "A casa abandonada ainda deitava fumo de manhã.",
+      "example_de": "Das verlassene Haus qualmte am Morgen noch.",
+      "example_en": "The abandoned house was still smoking in the morning."
+    },
+    {
+      "pt": "abandonado",
+      "de": "verlassen",
+      "en": "abandoned",
+      "example": "O incêndio foi numa casa abandonada em Condeixa.",
+      "example_de": "Das Feuer war in einem verlassenen Haus in Condeixa.",
+      "example_en": "The fire was in an abandoned house in Condeixa."
+    },
+    {
+      "pt": "apurar responsabilidades",
+      "de": "Verantwortlichkeiten klären",
+      "en": "to establish responsibility",
+      "example": "A Carris abriu um inquérito para apurar responsabilidades.",
+      "example_de": "Carris eröffnete eine Untersuchung zur Klärung der Verantwortlichkeiten.",
+      "example_en": "Carris opened an inquiry to establish responsibility."
+    }
   ]
 }
