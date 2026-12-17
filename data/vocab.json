@@ -36035,5 +36035,127 @@
       "example_de": "Carris eröffnete eine Untersuchung zur Klärung der Verantwortlichkeiten.",
       "example_en": "Carris opened an inquiry to establish responsibility."
     }
+  ],
+  "2026-12-17": [
+    {
+      "pt": "a aldeia de xisto",
+      "de": "das Schieferdorf",
+      "en": "the schist village",
+      "example": "Gondramaz é uma aldeia de xisto perto de Coimbra.",
+      "example_de": "Gondramaz ist ein Schieferdorf bei Coimbra.",
+      "example_en": "Gondramaz is a schist village near Coimbra."
+    },
+    {
+      "pt": "erguer",
+      "de": "errichten/aufbauen",
+      "en": "to raise/build up",
+      "example": "Ele ergue o presépio há 44 anos.",
+      "example_de": "Er baut seit 44 Jahren die Krippe auf.",
+      "example_en": "He has been building the nativity scene for 44 years."
+    },
+    {
+      "pt": "a manutenção",
+      "de": "die Wartung",
+      "en": "the maintenance",
+      "example": "A deficiente manutenção dos carros é um risco.",
+      "example_de": "Die mangelhafte Wartung der Autos ist ein Risiko.",
+      "example_en": "Poor car maintenance is a risk."
+    },
+    {
+      "pt": "sem descanso",
+      "de": "ohne Pause/ruhelos",
+      "en": "without a break/restlessly",
+      "example": "Manteigas vive dias sem descanso.",
+      "example_de": "Manteigas erlebt ruhelose Tage.",
+      "example_en": "Manteigas is living through restless days."
+    },
+    {
+      "pt": "a lama",
+      "de": "der Schlamm",
+      "en": "the mud",
+      "example": "A lama chegou aos joelhos.",
+      "example_de": "Der Schlamm reichte bis zu den Knien.",
+      "example_en": "The mud reached knee height."
+    },
+    {
+      "pt": "redescobrir",
+      "de": "wiederentdecken",
+      "en": "to rediscover",
+      "example": "Redescobriram uma planta rara em Cantanhede.",
+      "example_de": "In Cantanhede wurde eine seltene Pflanze wiederentdeckt.",
+      "example_en": "A rare plant was rediscovered in Cantanhede."
+    },
+    {
+      "pt": "chover",
+      "de": "regnen",
+      "en": "to rain",
+      "example": "Vai chover todo o fim de semana.",
+      "example_de": "Es wird das ganze Wochenende regnen.",
+      "example_en": "It will rain all weekend."
+    },
+    {
+      "pt": "as despesas",
+      "de": "die Ausgaben",
+      "en": "the expenses",
+      "example": "A ajuda cobre parte das despesas de Natal.",
+      "example_de": "Die Hilfe deckt einen Teil der Weihnachtsausgaben.",
+      "example_en": "The aid covers part of the Christmas expenses."
+    },
+    {
+      "pt": "lento",
+      "de": "langsam",
+      "en": "slow",
+      "example": "O trânsito estava muito lento naquele troço.",
+      "example_de": "Der Verkehr war auf dem Abschnitt sehr langsam.",
+      "example_en": "Traffic was very slow on that stretch."
+    },
+    {
+      "pt": "a manjedoura",
+      "de": "die Krippe (Futterkrippe)",
+      "en": "the manger",
+      "example": "A cantata chama-se Uma Manjedoura Contra um Império.",
+      "example_de": "Die Kantate heißt Eine Krippe gegen ein Imperium.",
+      "example_en": "The cantata is called A Manger Against an Empire."
+    },
+    {
+      "pt": "imergir",
+      "de": "eintauchen",
+      "en": "to immerse",
+      "example": "Convida o público a imergir nas memórias.",
+      "example_de": "Es lädt das Publikum ein, in die Erinnerungen einzutauchen.",
+      "example_en": "It invites the public to immerse in memories."
+    },
+    {
+      "pt": "o sepultamento",
+      "de": "die Beisetzung",
+      "en": "the burial",
+      "example": "O sepultamento decorre na sexta-feira.",
+      "example_de": "Die Beisetzung findet am Freitag statt.",
+      "example_en": "The burial takes place on Friday."
+    },
+    {
+      "pt": "a viagem",
+      "de": "die Reise",
+      "en": "the trip",
+      "example": "As crianças embarcam numa viagem à Lua.",
+      "example_de": "Die Kinder machen eine Reise zum Mond.",
+      "example_en": "The children embark on a trip to the Moon."
+    },
+    {
+      "pt": "o brejo",
+      "de": "der Sumpf",
+      "en": "the marsh",
+      "example": "A planta foi encontrada num brejo húmido.",
+      "example_de": "Die Pflanze wurde in einem feuchten Sumpf gefunden.",
+      "example_en": "The plant was found in a damp marsh."
+    },
+    {
+      "pt": "o antiquário",
+      "de": "der Antiquitätenladen",
+      "en": "the antique shop",
+      "example": "Reuniu peças em antiquários de Macau.",
+      "example_de": "Er sammelte Stücke in Antiquitätengeschäften in Macau.",
+      "example_en": "He gathered pieces in Macau antique shops."
+    }
   ]
 }
