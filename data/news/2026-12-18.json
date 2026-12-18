@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-18",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🌪️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "Depressão Diane traz ondas de 18 metros e fim de semana de temporal",
+          "text": "O IPMA emitiu aviso vermelho para toda a costa de Portugal continental e avisos laranja para os distritos do norte e centro devido à chuva, vento e neve. No sábado a depressão Diane estará centrada na região da Irlanda, mas mesmo assim vai provocar forte agitação marítima, com ondas que podem chegar aos 18 metros de altura. É um fim de semana para ficar longe da praia."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "SEGURANÇA RODOVIÁRIA",
+      "stories": [
+        {
+          "headline": "Arranca a operação especial de Natal e Ano Novo nas estradas",
+          "text": "A campanha de segurança rodoviária arranca hoje em todo o país e prolonga-se até 03 de janeiro de 2027. A ANSR vai promover ações de sensibilização sobre velocidade e álcool ao volante, com reforço da fiscalização e do socorro nas principais estradas."
+        },
+        {
+          "headline": "Uma distração ao volante pode custar 1250 euros",
+          "text": "Quem não respeite as regras de cedência de passagem pode ser sancionado com coimas que chegam aos 1250 euros. Segundo o Código da Estrada, é obrigatório ceder passagem quando se sai de um parque de estacionamento, de uma zona de abastecimento ou de qualquer caminho particular."
+        }
+      ]
+    },
+    {
+      "emoji": "📰",
+      "category": "NOTÍCIAS DO CENTRO",
+      "stories": [
+        {
+          "headline": "Idoso desaparecido ao relento na Serra da Estrela foi encontrado com vida",
+          "text": "José Grilo, de 89 anos, estava desaparecido do Lar da Santa Casa da Misericórdia de Gouveia desde a tarde de quarta-feira. Passou a noite ao relento numa zona de mato na Serra da Estrela e foi encontrado na quinta-feira, com apenas ferimentos ligeiros."
+        },
+        {
+          "headline": "Novas regras de trânsito nas Aldeias do Xisto da Lousã",
+          "text": "A partir de sábado, 19 de dezembro, o acesso ao Talasnal e ao Casal Novo passa a ter trânsito interdito no sentido descendente, entre as 10:00 e as 21:00. A medida aplica-se aos sábados, domingos e feriados; a circulação no sentido ascendente mantém-se."
+        },
+        {
+          "headline": "Góis já tem transporte a pedido por telefone a partir de 1,10€",
+          "text": "O serviço SIT FLEXI cresceu em Góis ao longo de 2026, com 977 passageiros transportados e 584 reservas entre janeiro e novembro. Os dados foram apresentados pela CIM-RC na reunião do Conselho Local de Ação Social de Góis."
+        },
+        {
+          "headline": "Museu do Vinho do Dão e da Arte inaugurado em Nelas",
+          "text": "É o único espaço museológico dedicado ao vinho e à região demarcada do Dão, num investimento de dois milhões de euros. Foi construído de raiz na freguesia de Santar, a freguesia com mais área privada de vinha do concelho."
+        },
+        {
+          "headline": "Sabugal aprova orçamento de 40 milhões de euros para 2027",
+          "text": "A proposta foi aprovada por maioria, com os votos contra dos vereadores do PS e do Chega. Representa um aumento de cinco milhões face ao orçamento atual."
+        }
+      ]
+    },
+    {
+      "emoji": "🚆",
+      "category": "TRANSPORTES & GREVES",
+      "stories": [
+        {
+          "headline": "Greve dos maquinistas cancela 227 comboios até às 19:00",
+          "text": "Foram suprimidos 227 dos 1.071 serviços previstos (21,2%), com o longo curso a ser o mais afetado: 44 de 67 ligações Alfa Pendular e Intercidades foram canceladas. Em Coimbra foram suprimidas 10 das 28 ligações programadas (35,7%)."
+        },
+        {
+          "headline": "Milhares de passageiros apeados pelo dia de greve total",
+          "text": "A paralisação dos maquinistas dura todo o dia e é uma de várias convocadas pelo sindicato até 01 de janeiro. Quem tinha viagem marcada deve confirmar antes de sair de casa."
+        },
+        {
+          "headline": "Enfermeiros anunciam quinzena de greves em janeiro e fevereiro",
+          "text": "O Sindicato dos Enfermeiros Portugueses decidiu avançar com uma quinzena de greves no final de janeiro e início de fevereiro. As paralisações vão acontecer alternadamente por instituição, para exigir soluções do Ministério da Saúde."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA",
+      "stories": [
+        {
+          "headline": "Carneiro acusa Governo de querer «correr com a oposição à tacada»",
+          "text": "O secretário-geral do PS acusou o Governo de querer «degolar» a oposição e considerou que não há remodelação que salve um executivo sem liderança do primeiro-ministro. As declarações surgiram depois do jantar do Grupo Parlamentar do PSD."
+        },
+        {
+          "headline": "PS remete posição sobre privatização de 100% da TAP para «tempo oportuno»",
+          "text": "José Luís Carneiro disse que o partido vai ouvir os seus órgãos e personalidades do setor antes de tomar posição. Uma resposta fica para o tempo oportuno, com o cuidado devido."
+        }
+      ]
+    },
+    {
+      "emoji": "🕯️",
+      "category": "PORTUGAL",
+      "stories": [
+        {
+          "headline": "Morreu Judite Sousa, aos 66 anos",
+          "text": "A jornalista foi encontrada sem vida esta semana e o país está de luto. O funeral vai realizar-se no Porto, a sua cidade natal, num dos primeiros dias da próxima semana, segundo José Eduardo Moniz, da TVI."
+        },
+        {
+          "headline": "«Há notícias que nos custam»: Montenegro e Seguro reagem à morte da jornalista",
+          "text": "O primeiro-ministro confessou-se abalado e recordou o percurso, o talento e a determinação de Judite Sousa. António José Seguro recordou-a como «afável e cordial, com um sorriso ligeiro que revelava a sua atenção aos outros»."
+        },
+        {
+          "headline": "Maioria dos imigrantes satisfeitos com Portugal, mas denunciam desigualdades",
+          "text": "O Barómetro da Imigração conclui que a maioria faz um balanço positivo da vinda para o país e quer ficar. Ainda assim, aponta experiências desiguais na integração e episódios frequentes de discriminação."
+        }
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "category": "JUSTIÇA & CRIME",
+      "stories": [
+        {
+          "headline": "Enfermeiras condenadas por vender dados de grávidas em troca de cartões de compras",
+          "text": "O Tribunal da Feira condenou a penas de prisão suspensas duas enfermeiras da região de Aveiro por cederem dados pessoais de centenas de grávidas a uma delegada de informação médica, também condenada no mesmo processo."
+        },
+        {
+          "headline": "PJ detém suspeito de incêndio na Câmara Municipal de Águeda",
+          "text": "Um homem de 51 anos foi detido, fora de flagrante delito, fortemente indiciado por crimes de incêndio urbano, dano qualificado, introdução em lugar vedado ao público e injúrias agravadas. Os factos ocorreram na madrugada de 11 de dezembro."
+        },
+        {
+          "headline": "Rui Soares fica em prisão preventiva após ataque com ácido à antiga companheira",
+          "text": "Daniela Cardoso, de 38 anos, ficou com sequelas graves e cegou de um olho na agressão de 21 de janeiro de 2026, em Valongo. O homem aguarda julgamento em prisão preventiva."
+        },
+        {
+          "headline": "Homem morre esmagado pelo próprio carro no concelho de Odemira",
+          "text": "O homem, de 49 anos e nacionalidade estrangeira, estava debaixo da viatura a fazer uma reparação quando o carro lhe caiu em cima. O acidente aconteceu numa herdade perto de Brejão, na freguesia de São Teotónio."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Gripe aviária já infetou mais de dois milhões de aves em Portugal",
+          "text": "Os focos detetados este ano subiram para 21, após confirmações em Santarém e Faro. No total, 2.143.944 animais foram infetados; só em Ferreira do Zêzere foram confirmados mais cinco focos em explorações comerciais."
+        },
+        {
+          "headline": "Biogel de Coimbra pode evitar desvitalizações e salvar dentes",
+          "text": "Uma equipa da Universidade de Coimbra está a desenvolver um biogel que pode reverter a inflamação da polpa dentária, evitando tratamentos endodônticos, que são invasivos e dispendiosos. O projeto HOPE4PULP responde a uma lacuna: falham cerca de 20% das proteções pulpares diretas."
+        },
+        {
+          "headline": "Doentes de oncologia pediátrica de Coimbra com acesso a equipamentos desportivos",
+          "text": "A visita ao Hospital Pediátrico para assinalar a entrega dos equipamentos contou com a diretora-geral da Saúde. A iniciativa é promovida pela DGS através da ULS de Coimbra."
+        },
+        {
+          "headline": "Estudantes de Medicina levam o Natal aos doentes internados nos HUC",
+          "text": "Os doentes internados nos Hospitais da Universidade de Coimbra tiveram uma tarde diferente, com música, dança, jogos e surpresas. A iniciativa juntou o Núcleo de Estudantes de Medicina e o Serviço de Humanização da ULS de Coimbra."
+        }
+      ]
+    },
+    {
+      "emoji": "💼",
+      "category": "ECONOMIA & EMPRESAS",
+      "stories": [
+        {
+          "headline": "Lidl sobe salários até 100 euros por mês a partir de janeiro",
+          "text": "Cerca de 60% dos colaboradores das lojas e entrepostos vão receber um reforço de 100 euros brutos por mês, uma subida de 8%. O aumento aplica-se ao quarto escalão da carreira e a compensação anual total pode variar entre 17.175 e 21.235 euros."
+        },
+        {
+          "headline": "Consoada mais cara: há supermercados mais baratos que outros",
+          "text": "Bacalhau, peru, azeite, batatas, couves e ingredientes para as sobremesas estão mais caros do que no ano passado. Comparar preços entre supermercados pode poupar uma quantia significativa na carteira."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL & CULTURA",
+      "stories": [
+        {
+          "headline": "Há 60 anos que Joaquim e Licínia fazem um presépio em Tavarede",
+          "text": "A tradição começou quando Joaquim recebeu da mãe a responsabilidade de continuar o presépio da família. A obra destaca-se pelas numerosas figuras em movimento e pelo cuidado em cada pormenor."
+        },
+        {
+          "headline": "Covilhã prepara passagem de ano em grande com fogo de artifício",
+          "text": "Há festa na cidade até de madrugada, com fogo de artifício e música para receber 2027."
+        },
+        {
+          "headline": "Último fim de semana antes do Natal vai ser inesquecível na Região de Coimbra",
+          "text": "Há programas para todos os gostos na região, entre festas, mercados e iniciativas de Natal. Há apenas 24 vagas para descobrir as aves mais raras de inverno na Serra da Estrela."
+        },
+        {
+          "headline": "Natal Serrano já levou milhares de pessoas e ainda tem 5 dias de festa",
+          "text": "A iniciativa continua a atrair visitantes, com vários dias de programação pela frente. O Pai Natal está também a caminho de Penela, com um fim de semana cheio de surpresas."
+        }
+      ]
+    },
+    {
+      "emoji": "🧠",
+      "category": "SOCIEDADE & EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "Crianças de 7 anos já mostram sinais de dependência dos ecrãs",
+          "text": "Um em cada quatro alunos do 1.º ciclo usa dispositivos eletrónicos para fugir de sentimentos negativos, 12,2% sente uma tristeza insuportável mais de uma vez por semana e quase metade já se envolveu em lutas. Os dados são do relatório nacional feito em colaboração com a OMS."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica prepara jogo decisivo frente à AFS",
+          "text": "O treinador considera que a equipa terá um desafio exigente apesar do momento positivo, depois de duas vitórias consecutivas. O técnico quer aproveitar a confiança do grupo para se aproximar dos lugares cimeiros."
+        },
+        {
+          "headline": "Relvado novo obriga Académica a jogar longe de Coimbra",
+          "text": "O clube disponibiliza autocarros gratuitos para os adeptos que queiram acompanhar a equipa."
+        },
+        {
+          "headline": "Taça de Portugal: Benfica e FC Porto avançam para os quartos",
+          "text": "O Benfica venceu o Tondela por 3-1 e o FC Porto bateu a União de Leiria com um bis de Samu."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO",
+      "stories": [
+        {
+          "headline": "Deslizamento de terras no Peru provoca 19 mortos e 13 desaparecidos",
+          "text": "Uma avalanche de lama e rochas soterrou várias habitações nas encostas de uma montanha do distrito de Ascensión, a 3.600 metros de altitude. Dezenas de famílias ficaram desalojadas."
+        }
+      ]
+    }
+  ]
+}
