@@ -36343,5 +36343,159 @@
       "example_de": "Kabeljau, Truthahn und Olivenöl sind teurer.",
       "example_en": "Cod, turkey and olive oil are more expensive."
     }
+  ],
+  "2026-12-19": [
+    {
+      "pt": "o serviço mínimo",
+      "de": "der Notdienst, Minimalbetrieb",
+      "en": "the minimum service",
+      "example": "Circularam apenas os serviços mínimos previstos.",
+      "example_de": "Nur die vorgesehenen Mindestdienste fuhren.",
+      "example_en": "Only the planned minimum services ran."
+    },
+    {
+      "pt": "o repórter de imagem",
+      "de": "der Kameramann",
+      "en": "the cameraman",
+      "example": "O repórter de imagem João Beirão foi detido.",
+      "example_de": "Der Kameramann João Beirão wurde festgenommen.",
+      "example_en": "Cameraman João Beirão was arrested."
+    },
+    {
+      "pt": "delimitar",
+      "de": "abgrenzen, abstecken",
+      "en": "to demarcate",
+      "example": "Não estava delimitado qualquer perímetro.",
+      "example_de": "Es war kein Bereich abgegrenzt.",
+      "example_en": "No area had been demarcated."
+    },
+    {
+      "pt": "o financiamento",
+      "de": "die Finanzierung",
+      "en": "the financing",
+      "example": "Devido ao fim do ciclo de financiamento do PRR.",
+      "example_de": "Wegen des Endes des PRR-Finanzierungszyklus.",
+      "example_en": "Due to the end of the PRR financing cycle."
+    },
+    {
+      "pt": "a unidade fabril",
+      "de": "das Werk, die Fabrik",
+      "en": "the factory unit",
+      "example": "A nova unidade fabril vai empregar 40 pessoas.",
+      "example_de": "Das neue Werk wird 40 Menschen beschäftigen.",
+      "example_en": "The new factory will employ 40 people."
+    },
+    {
+      "pt": "empregar",
+      "de": "beschäftigen, anstellen",
+      "en": "to employ",
+      "example": "A fábrica vai empregar 40 pessoas.",
+      "example_de": "Die Fabrik wird 40 Personen einstellen.",
+      "example_en": "The factory will employ 40 people."
+    },
+    {
+      "pt": "sujeitar",
+      "de": "unterziehen, aussetzen",
+      "en": "to subject",
+      "example": "Vai ser submetido a uma intervenção cirúrgica urgente.",
+      "example_de": "Er wird sich einer dringenden Operation unterziehen.",
+      "example_en": "He will undergo urgent surgery."
+    },
+    {
+      "pt": "entrar em vigor",
+      "de": "in Kraft treten",
+      "en": "to come into force",
+      "example": "O regulamento entra em vigor em 1 de janeiro.",
+      "example_de": "Die Verordnung tritt am 1. Januar in Kraft.",
+      "example_en": "The regulation comes into force on 1 January."
+    },
+    {
+      "pt": "expressamente",
+      "de": "ausdrücklich",
+      "en": "expressly",
+      "example": "É preciso declarar expressamente que se quer ser português.",
+      "example_de": "Man muss ausdrücklich erklären, Portugiese werden zu wollen.",
+      "example_en": "One must expressly declare the wish to be Portuguese."
+    },
+    {
+      "pt": "a publicidade",
+      "de": "die Werbung",
+      "en": "advertising",
+      "example": "As alterações vão limitar a publicidade às apostas.",
+      "example_de": "Die Änderungen werden die Werbung für Wetten einschränken.",
+      "example_en": "The changes will limit betting advertising."
+    },
+    {
+      "pt": "aceder",
+      "de": "zugreifen, Zugang haben",
+      "en": "to access",
+      "example": "Podem aceder ao título de residência digital.",
+      "example_de": "Sie können auf den digitalen Aufenthaltstitel zugreifen.",
+      "example_en": "They can access the digital residence permit."
+    },
+    {
+      "pt": "o almoço",
+      "de": "das Mittagessen",
+      "en": "the lunch",
+      "example": "O almoço é no Restaurante Estádio Universitário.",
+      "example_de": "Das Mittagessen findet im Restaurante Estádio Universitário statt.",
+      "example_en": "The lunch is at the Restaurante Estádio Universitário."
+    },
+    {
+      "pt": "o bacalhau",
+      "de": "der Stockfisch, Kabeljau",
+      "en": "the cod",
+      "example": "O bacalhau cozido com batatas, couves e ovos.",
+      "example_de": "Gekochter Kabeljau mit Kartoffeln, Kohl und Eiern.",
+      "example_en": "Boiled cod with potatoes, greens and eggs."
+    },
+    {
+      "pt": "a gestão",
+      "de": "die Verwaltung, Bewirtschaftung",
+      "en": "the management",
+      "example": "O fogo na gestão dos terrenos.",
+      "example_de": "Feuer bei der Bewirtschaftung der Flächen.",
+      "example_en": "Fire in the management of the land."
+    },
+    {
+      "pt": "enquadrar",
+      "de": "einordnen, regeln",
+      "en": "to enshrine, to frame",
+      "example": "Devem voltar a ser reconhecidas e enquadradas legalmente.",
+      "example_de": "Sie sollen wieder anerkannt und rechtlich geregelt werden.",
+      "example_en": "They should again be recognised and legally regulated."
+    },
+    {
+      "pt": "o elevador",
+      "de": "der Aufzug, die Standseilbahn",
+      "en": "the lift, the funicular",
+      "example": "O acidente com o elevador da Glória causou 16 mortes.",
+      "example_de": "Der Unfall mit dem Aufzug da Glória forderte 16 Tote.",
+      "example_en": "The Gloria funicular accident caused 16 deaths."
+    },
+    {
+      "pt": "a triagem",
+      "de": "die Sortierung",
+      "en": "the sorting",
+      "example": "O incidente aconteceu durante a triagem de resíduos.",
+      "example_de": "Der Vorfall ereignete sich bei der Abfallsortierung.",
+      "example_en": "The incident happened during waste sorting."
+    },
+    {
+      "pt": "a residência legal",
+      "de": "der rechtmäßige Wohnsitz",
+      "en": "the legal residence",
+      "example": "Um dos progenitores tem residência legal.",
+      "example_de": "Ein Elternteil hat einen legalen Wohnsitz.",
+      "example_en": "One parent has legal residence."
+    },
+    {
+      "pt": "a proteção civil",
+      "de": "der Zivilschutz",
+      "en": "civil protection",
+      "example": "Segundo informações da Proteção Civil.",
+      "example_de": "Laut Angaben des Zivilschutzes.",
+      "example_en": "According to Civil Protection information."
+    }
   ]
 }
