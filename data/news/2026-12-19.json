@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-19",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "DESTAQUE / ACIDENTE NA A1",
+      "stories": [
+        {
+          "headline": "Tragédia junto a Fátima: colisão com 7 veículos faz 2 mortos",
+          "text": "Duas pessoas morreram e outras 12 ficaram feridas numa colisão que envolveu sete veículos na A1, ao quilómetro 124, no sentido Lisboa-Porto, junto a Fátima. Dois dos feridos estão em estado grave e sete sofreram ferimentos ligeiros; três foram assistidos no local. A circulação esteve cortada e o trânsito foi encaminhado pelo interior da cidade, com 43 operacionais e 19 veículos mobilizados."
+        },
+        {
+          "headline": "Vítimas tiveram de ser desencarceradas",
+          "text": "Algumas das vítimas ficaram presas nas ferragens e tiveram de ser desencarceradas pelos bombeiros. Os feridos foram transportados para unidades hospitalares da região."
+        }
+      ]
+    },
+    {
+      "emoji": "🚆",
+      "category": "TRANSPORTES",
+      "stories": [
+        {
+          "headline": "Greve dos maquinistas suprime 81,7% dos comboios da CP",
+          "text": "A greve total dos maquinistas da CP suprimiu 81,7% dos comboios programados entre as 00:00 e as 19:00. Circularam apenas os serviços mínimos (196 comboios) e foram suprimidos 877. No longo curso e no regional não circulou nenhuma composição; nos Urbanos de Coimbra, de 28 comboios previstos realizaram-se apenas seis."
+        },
+        {
+          "headline": "Uma distração ao volante pode custar 1250 euros",
+          "text": "Quem não respeitar as regras de cedência de passagem pode ser sancionado com coimas até 1250 euros. É obrigatório ceder passagem quando se sai de um parque de estacionamento, de uma área de abastecimento ou de qualquer prédio ou caminho particular."
+        }
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "category": "JUSTIÇA & SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Jornalista da CMTV detido pela PJ durante cobertura de assalto em Cascais",
+          "text": "Um repórter de imagem da CMTV foi algemado e conduzido a um carro da PJ enquanto cobria um assalto à mão armada num estabelecimento comercial em Cascais. A câmara foi confiscada e o jornalista foi acusado de um alegado crime de desobediência. A Comissão da Carteira Profissional de Jornalista condenou veementemente a detenção, sublinhando que não estava delimitado qualquer perímetro de segurança. O jornalista acabou por ser libertado."
+        },
+        {
+          "headline": "Carris constituída arguida pelo Ministério Público",
+          "text": "A empresa municipal foi constituída arguida no âmbito do inquérito ao acidente com o elevador da Glória, em Lisboa, que em setembro de 2025 causou 16 mortes."
+        },
+        {
+          "headline": "Manhã de desacatos num café acaba com homem atrás das grades",
+          "text": "Um dos três homens detidos pela GNR em Amareleja, no concelho de Moura, após desacatos num café e pastelaria, ficou em prisão preventiva. Os detidos têm entre 20 e 56 anos."
+        },
+        {
+          "headline": "Ameaça degolar companheira e incendiar casa com botija de gás",
+          "text": "Um homem foi detido depois de ameaçar degolar a companheira e incendiar a casa com uma botija de gás."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Intoxicação química deixa 7 funcionários hospitalizados em Valença",
+          "text": "Sete funcionários da Valorminho, empresa de tratamento de resíduos em São Pedro da Torre, no concelho de Valença, sofreram uma intoxicação por um produto químico. Segundo a Proteção Civil, o incidente aconteceu durante a triagem de resíduos, quando abriam sacos."
+        },
+        {
+          "headline": "Coimbra recebe campanha de doação de sangue antes do Natal",
+          "text": "A Associação Sant Nirankari Mission Portugal organiza hoje, sábado, mais uma campanha de doação de sangue no Centro de Sangue e da Transplantação de Coimbra, entre as 12:30 e as 15:30."
+        },
+        {
+          "headline": "André Ventura operado de urgência",
+          "text": "O presidente do Chega foi submetido a uma intervenção cirúrgica urgente, anunciou a direção nacional do partido momentos antes do jantar de Natal do grupo parlamentar. O Presidente da República desejou-lhe rápido restabelecimento."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Coimbra aprova orçamento de 230 milhões para 2027",
+          "text": "A Assembleia Municipal de Coimbra aprovou o orçamento para 2027, de 230 milhões de euros, cerca de menos 30 milhões do que em 2026 devido ao fim do ciclo de financiamento do PRR. A proposta passou com 25 votos a favor (22 do PS, dois do PAN e um do Livre)."
+        },
+        {
+          "headline": "Novo Regulamento da Nacionalidade entra em vigor a 1 de janeiro",
+          "text": "O novo regulamento, publicado em Diário da República, impõe regras mais restritivas para a aquisição da nacionalidade. Os filhos de estrangeiros nascidos em Portugal terão de declarar expressamente que querem ser portugueses, e um dos progenitores tem de ter residência legal."
+        },
+        {
+          "headline": "Apostas online com novas regras: Governo prepara proibições",
+          "text": "O Executivo prepara uma mudança profunda nas regras das apostas e jogos online, limitando a publicidade, impedindo o uso de dinheiro emprestado para apostar e reforçando a proteção de quem quer afastar-se das plataformas."
+        },
+        {
+          "headline": "Estrangeiros já podem aceder ao título de residência digital no Gov.pt",
+          "text": "A AIMA anunciou que os cidadãos estrangeiros podem agora aceder e apresentar o título de residência através do telemóvel na aplicação Gov.pt, dispensando deslocações presenciais."
+        },
+        {
+          "headline": "Faltam mais professores nas escolas do que no ano passado",
+          "text": "A Fenprof alertou para o agravamento da falta de professores, com quase 300 mil horas de aulas por assegurar este ano, acusando o Governo de preparar reformas apenas para adaptar as escolas à escassez de docentes."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE DE COIMBRA",
+      "stories": [
+        {
+          "headline": "Coimbra ganha nova residência universitária com 156 camas",
+          "text": "A Universidade de Coimbra inaugurou uma nova residência com 156 camas, fruto de um investimento de cerca de 15 milhões de euros. O edifício, que estava em ruínas, foi recuperado e deverá receber estudantes a partir do segundo semestre, a partir de 9 de fevereiro."
+        },
+        {
+          "headline": "Universidade promove iniciativas solidárias para quem passa o Natal fora de casa",
+          "text": "Os Serviços de Ação Social da UC organizam o habitual Buffet de Natal e outras iniciativas para reunir a comunidade académica e apoiar estudantes em situação de vulnerabilidade económica."
+        }
+      ]
+    },
+    {
+      "emoji": "🏙️",
+      "category": "REGIÃO & MUNICÍPIOS",
+      "stories": [
+        {
+          "headline": "Novo parque de sete hectares vai nascer junto ao rio Águeda",
+          "text": "A Câmara de Águeda aprovou o concurso público para a primeira fase do Parque Ambiental da Cidade, na margem esquerda do Rio Águeda. O investimento base é de 2,2 milhões de euros e o prazo de execução de 300 dias."
+        },
+        {
+          "headline": "Miranda do Corvo escolhida pela Europa para apresentar estratégia de apoio às famílias",
+          "text": "O município foi um dos selecionados pela European Urban Initiative para o Peer Review realizado em Drama, na Grécia, levando o Miranda Family Lab: uma estratégia que coloca as famílias no centro das políticas públicas municipais."
+        },
+        {
+          "headline": "Tondela: nova fábrica da Huf abrirá em setembro com investimento de 6 milhões",
+          "text": "A nova unidade fabril da Huf Portuguesa, na Zona Industrial de Tondela, vai empregar 40 pessoas. O projeto foi apresentado nos Paços do Concelho e representará um investimento de seis milhões de euros."
+        },
+        {
+          "headline": "Vagos quer mudar hábitos do vidro e percorre cafés e restaurantes",
+          "text": "A campanha \"Vidro com a Maré Certa\" quer reforçar a separação e reciclagem das embalagens de vidro, com ações de sensibilização dirigidas a cafés, restaurantes e à população em geral, com apoio da Sociedade Ponto Verde."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL EM COIMBRA",
+      "stories": [
+        {
+          "headline": "Portugal dos Pequenitos tem nevão de Natal em Coimbra",
+          "text": "Quem disse que é preciso ir à Serra da Estrela para sentir neve? O Portugal dos Pequenitos tem um nevão de Natal integrado na Aldeia Natal, pensado para miúdos e graúdos. Há também uma estrela de Natal desaparecida que as famílias têm 30 minutos para encontrar."
+        },
+        {
+          "headline": "\"Veio para ficar\": feira de Natal da Lousã regressa com atrações para toda a família",
+          "text": "A segunda edição da feira \"Lousã tem Natal\" conta com cerca de 50 expositores, pista de gelo e várias atividades, até à véspera da Consoada. O presidente da Câmara destacou a forte adesão e o regresso de muitos participantes."
+        },
+        {
+          "headline": "Concertos para Bebés regressam ao Convento São Francisco em 2027",
+          "text": "A temporada nacional da Companhia Musicalmente regressa com uma sessão por mês na Antiga Igreja do Convento São Francisco, com convidados especiais como Luísa Sobral e o DJ Gil Jerónimo."
+        },
+        {
+          "headline": "Porque é que comemos bacalhau na Consoada?",
+          "text": "O costume está ligado a antigas regras religiosas de jejum e abstinência de carne em vésperas de grandes celebrações. O bacalhau seco, barato e conservável, acabou por se tornar obrigatório em milhares de mesas na noite de 24 de dezembro."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica empata 0-0 em \"casa emprestada\"",
+          "text": "A Académica e o AVS empataram sem golos no Estádio Carlos Osório, em Oliveira de Azeméis, em jogo da 15.ª jornada da II Liga. Num jogo em que ambas pecaram na finalização, a Briosa soma o sexto jogo consecutivo sem perder e mantém o 5.º lugar, com 25 pontos."
+        },
+        {
+          "headline": "Taça: Benfica vence Tondela 3-1 e está nos 'quartos'",
+          "text": "O Benfica garantiu o apuramento para os quartos de final da Taça de Portugal, ao vencer o Tondela por 3-1, apesar de ter estado em desvantagem. Prestianni e um 'bis' de Pavlidis garantiram o triunfo; Duran falhou uma grande penalidade."
+        }
+      ]
+    },
+    {
+      "emoji": "🍽️",
+      "category": "GASTRONOMIA",
+      "stories": [
+        {
+          "headline": "Restaurante em Oliveira do Hospital tem vista para a Serra da Estrela e um bacalhau que atrai clientes de todo o país",
+          "text": "O Guinapo's, projeto familiar aberto em dezembro de 2025, aposta na gastronomia tradicional com um toque de inovação. O Bacalhau na Broa, a 18,50€, é a especialidade que querem transformar em imagem de marca da casa."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "CURIOSIDADES",
+      "stories": [
+        {
+          "headline": "Há uma rua portuguesa entre as 10 mais 'cool' do mundo",
+          "text": "A Rua do Forno do Tijolo, no bairro dos Anjos em Lisboa, alcançou o 8.º lugar no ranking das 28 ruas mais cool de 2026 da revista Time Out, sendo a única portuguesa no top 10. A lista distingue ruas pela oferta gastronómica, comércio independente e ambiente comunitário."
+        },
+        {
+          "headline": "Queimadas tradicionais podem ser a arma secreta contra os grandes incêndios",
+          "text": "Investigadores defendem que as práticas ancestrais de queima controlada, ligadas à pastorícia e à agricultura, devem voltar a ser reconhecidas e enquadradas legalmente. O tema esteve em destaque no Encontro Ibérico de Fogo Prescrito, em Monção."
+        }
+      ]
+    },
+    {
+      "emoji": "💰",
+      "category": "ECONOMIA",
+      "stories": [
+        {
+          "headline": "Greve na CGD: sindicato fala em dezenas de agências fechadas",
+          "text": "O STEC afirma que dezenas de agências fecharam e centenas funcionam com serviços mínimos, enquanto o banco garante que só encerraram três, nos Açores."
+        }
+      ]
+    }
+  ]
+}
