@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-20",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "❄️",
+      "category": "SERRA DA ESTRELA & NEVE",
+      "stories": [
+        {
+          "headline": "Neve fecha as estradas principais da Serra da Estrela",
+          "text": "As estradas principais do maciço central estão encerradas desde sábado devido à queda de neve. A proibição aplica-se aos troços Loriga – Lagoa Comprida e Lagoa Comprida – Torre. A região está sob aviso amarelo e a neve poderá descer a cotas mais baixas."
+        },
+        {
+          "headline": "Quer ver a neve? É melhor adiar a deslocação",
+          "text": "A GNR aconselha quem planeava subir à serra a adiar a viagem. Os acessos ao planalto superior continuam cortados e não há previsão de reabertura a curto prazo."
+        },
+        {
+          "headline": "A serra transformou-se num postal de Natal encantador",
+          "text": "A paisagem ficou pintada de branco e as imagens da queda de neve voltaram a atrair as atenções nesta época de Natal. O cenário é dos mais fotografados do país."
+        }
+      ]
+    },
+    {
+      "emoji": "🚆",
+      "category": "TRANSPORTES",
+      "stories": [
+        {
+          "headline": "Greve dos maquinistas da CP cancela 333 comboios",
+          "text": "Até às 19:00 foram suprimidos 333 comboios, a maioria dos Urbanos de Lisboa (205). Estavam programados 687 comboios e só 354 circularam, ou seja, quase metade foi cancelada."
+        },
+        {
+          "headline": "Um condutor apanhado a 147 km/h, sem carta e alcoolizado",
+          "text": "O homem foi detido na A42, em Lousada, numa zona limitada a 100 km/h. Apresentava uma taxa de álcool no sangue de 1,72 g/l e conduzia sem carta."
+        },
+        {
+          "headline": "Despiste em Tavarede faz dois feridos",
+          "text": "Um veículo ligeiro despistou-se na noite de sábado, na Figueira da Foz. As duas vítimas foram assistidas pelos bombeiros no local."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA",
+      "stories": [
+        {
+          "headline": "GNR deixa conselhos para um Natal mais seguro",
+          "text": "A GNR está a reforçar as ações de proximidade junto de comerciantes e população do distrito de Coimbra, no âmbito da Operação «Natal e Ano Novo 2026/2027». Os conselhos visam prevenir furtos e burlas na época festiva, alertando para não guardar grandes quantias na caixa registadora e estar atento a comportamentos suspeitos."
+        },
+        {
+          "headline": "Homem encapuzado tentou arrastar vizinha para o carro",
+          "text": "Um homem de 56 anos foi detido pela Polícia Judiciária em São Miguel, nos Açores, por suspeitas de tentar raptar uma vizinha de 34 anos. Abordou-a encapuzado e com uma faca quando ela estacionava o carro."
+        }
+      ]
+    },
+    {
+      "emoji": "⚫",
+      "category": "CRIME & LUTO",
+      "stories": [
+        {
+          "headline": "Rita, de 18 anos, esfaqueada até à morte pelo namorado em Viseu",
+          "text": "Rita Parente foi encontrada morta na habitação onde vivia com o companheiro, em Marzovelos, Viseu. O suspeito, de 26 anos, foi detido pela PSP de Viseu. O alerta foi dado pelas 01:00 de sábado."
+        },
+        {
+          "headline": "Bombeiros de luto pela morte da companheira Carina",
+          "text": "Carina Cabaço, bombeira de 2.ª dos Bombeiros Voluntários de Canha, morreu após uma doença prolongada. Numa nota de pesar, a corporação recordou-a como uma colega e amiga que fazia parte da família dos bombeiros."
+        },
+        {
+          "headline": "Dois amigos de Mirandela morreram em acidente na Hungria",
+          "text": "Dois jovens de 23 anos morreram quando a viatura em que seguiam colidiu com um camião numa autoestrada perto da fronteira com a Áustria. O acidente provocou ainda dois feridos ligeiros."
+        },
+        {
+          "headline": "Diogo perdeu a vida em choque em cadeia na A1",
+          "text": "Diogo Rodrigues, de 26 anos, natural da Venda da Cruz (Pombal), é uma das vítimas mortais do acidente com sete veículos entre Fátima e Leiria. Seguia com o irmão mais novo, que ficou ferido e foi hospitalizado. A circulação esteve cortada durante horas."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "COIMBRA & NATAL",
+      "stories": [
+        {
+          "headline": "Quem disse que não neva em Coimbra?",
+          "text": "O Portugal dos Pequenitos tem um nevão de Natal que promete fazer as delícias de miúdos e graúdos. A iniciativa integra a programação da Aldeia Natal e convida as famílias a vivenciar uma experiência diferente sem sair da cidade."
+        },
+        {
+          "headline": "Biblioteca expõe 16 ilustrações de Natal de alunos do concelho",
+          "text": "Os trabalhos foram distinguidos no desafio «Vamos Viver o Natal» e podem ser visitados gratuitamente até 6 de janeiro, Dia de Reis, na Casa Municipal da Cultura."
+        },
+        {
+          "headline": "Vento forte derrubou a árvore de Natal da Figueira da Foz",
+          "text": "A estrutura da Praça Europa caiu por volta das 12:20, sem resistir às rajadas de vento. A área foi isolada para garantir a segurança."
+        }
+      ]
+    },
+    {
+      "emoji": "🖼️",
+      "category": "CULTURA",
+      "stories": [
+        {
+          "headline": "Concerto de Natal no Convento do Bussaco",
+          "text": "O Quarteto de Cordas da Orquestra Clássica do Centro e a soprano Inês Moreira atuam este domingo, às 14:30, no Convento de Santa Cruz do Bussaco. A entrada acompanha a programação da Mata Nacional."
+        },
+        {
+          "headline": "Rui Mendes distinguido com a Medalha de Mérito Cultural",
+          "text": "O Governo distingue o ator pelos 70 anos de atividade e pelo «contributo excecional para o teatro e a cultura portuguesa». A medalha é entregue segunda-feira pela ministra Margarida Balseiro Lopes, no Teatro Nacional D. Maria II."
+        },
+        {
+          "headline": "Seguro visitou exposição dos 50 anos de carreira de Tim",
+          "text": "António José Seguro recordou a importância das canções do vocalista dos Xutos & Pontapés na sua vida e na de várias gerações. Destacou a música de Tim como parte da memória coletiva do país."
+        }
+      ]
+    },
+    {
+      "emoji": "🎪",
+      "category": "EVENTOS & COMUNIDADE",
+      "stories": [
+        {
+          "headline": "«Lousã tem Natal» regressa com 50 expositores e pista de gelo",
+          "text": "A segunda edição da feira da Lousã decorre até à véspera da Consoada, com atividades para toda a família. O presidente da Câmara destacou a adesão à iniciativa e muitos participantes que regressam da primeira edição."
+        },
+        {
+          "headline": "Pai Natal surpreendeu mil crianças em Oliveira do Hospital",
+          "text": "O espetáculo de teatro de Natal na Casa da Cultura César Oliveira decorreu em quatro sessões nos dias 14 e 15 de dezembro. Contou com a presença do Pai Natal."
+        },
+        {
+          "headline": "O artesão que encontra figuras nos troncos",
+          "text": "Amândio, de Condeixa-a-Velha, trabalha a madeira ao vivo na Tenda Polaris. Encontra nos troncos figuras e formas que ganham vida através do seu trabalho manual, talento que começou a desenvolver em criança."
+        },
+        {
+          "headline": "Tony Carreira de volta à terra natal para o Natal Serrano",
+          "text": "O cantor regressa este domingo a Pampilhosa da Serra para reencontrar as tradições da região. A autarquia aproveitou para destacar as tradicionais filhós, que considera «as melhores do mundo»."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE & EDUCAÇÃO",
+      "stories": [
+        {
+          "headline": "Nova residência universitária com 156 camas inaugurada em Coimbra",
+          "text": "A UC investiu cerca de 15 milhões de euros num edifício que estava em ruínas. A residência deverá receber estudantes a partir de 9 de fevereiro, no segundo semestre."
+        },
+        {
+          "headline": "SASUC promove iniciativas solidárias na época natalícia",
+          "text": "O Buffet de Natal realizou-se no Restaurante Estádio Universitário. As iniciativas visam reunir a comunidade académica, preservar tradições e apoiar estudantes em situação de vulnerabilidade económica."
+        },
+        {
+          "headline": "Faltam quase 300 mil horas de aulas por assegurar",
+          "text": "A Fenprof alertou que a falta de professores se agravou este ano e acusou o Governo de preparar reformas apenas para adaptar as escolas à escassez de docentes."
+        }
+      ]
+    },
+    {
+      "emoji": "❤️",
+      "category": "SOLIDARIEDADE",
+      "stories": [
+        {
+          "headline": "Camisola assinada por CR7 pode mudar o Natal de Matilde",
+          "text": "Uma camisola autografada por Cristiano Ronaldo vai ser sorteada numa campanha para ajudar Matilde Martins, de 15 anos, que sofre de epidermólise bolhosa, a doença da borboleta. A família precisa de ajuda para suportar os elevados custos de medicamentos e tratamentos."
+        },
+        {
+          "headline": "Bombeiros de Pombal resgataram dois cães de um poço",
+          "text": "Os animais ficaram presos no interior de um poço em Casalinho da Foz. A equipa foi mobilizada e retirou-os em segurança, sublinhando que «todas as vidas contam»."
+        }
+      ]
+    },
+    {
+      "emoji": "🏭",
+      "category": "ECONOMIA",
+      "stories": [
+        {
+          "headline": "Nova fábrica da Huf abrirá em setembro em Tondela",
+          "text": "A unidade fabril representa um investimento de seis milhões de euros e vai empregar 40 pessoas na Zona Industrial de Tondela. O projeto foi apresentado nos Paços do Concelho."
+        },
+        {
+          "headline": "Cidadãos estrangeiros já podem aceder ao título de residência digital",
+          "text": "A funcionalidade está disponível na aplicação Gov.pt e permite comprovar a situação de residência através do telemóvel. O título digital fica disponível a partir da decisão de concessão, enquanto decorre a emissão do cartão físico."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Académica empata 0-0 em «casa emprestada»",
+          "text": "O jogo de abertura da 15.ª jornada da II Liga foi disputado no Estádio Carlos Osório, em Oliveira de Azeméis. Depois de um início apático, a equipa somou o sexto jogo consecutivo sem perder e mantém o 5.º lugar com 25 pontos."
+        },
+        {
+          "headline": "Guarda-redes abandonou a baliza para salvar adversário",
+          "text": "Farid Chaâl deixou o seu posto para socorrer Exoucia Moanda, que caiu inanimado no relvado após um choque de cabeça, na Argélia. Pediu de imediato a intervenção da equipa médica."
+        }
+      ]
+    }
+  ]
+}
