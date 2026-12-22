@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-22",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🏦",
+      "category": "SEGURANÇA & JUSTIÇA",
+      "stories": [
+        {
+          "headline": "Ataque informático deixa clientes da CGD sem acesso às contas online",
+          "text": "A Caixa Geral de Depósitos suspendeu temporariamente o acesso às contas bancárias através do site e da aplicação móvel, na sequência de um ciberataque detetado pelos sistemas de segurança do banco público. A instituição garante que não encontrou, até ao momento, sinais de que os dados pessoais ou as contas dos clientes tenham sido comprometidos."
+        },
+        {
+          "headline": "Esquema de burlas e empresas fictícias rende 50 mil euros: PJ detém mulher",
+          "text": "Uma mulher foi detida pela Polícia Judiciária, suspeita de dezenas de crimes de burla qualificada e branqueamento de capitais. A atividade terá permitido um lucro ilícito de cerca de 50 mil euros, recorrendo à falsificação de identidade e a empresas fictícias."
+        },
+        {
+          "headline": "Polícias da esquadra do Rato condenados a pagar mais de 84 mil euros às vítimas",
+          "text": "Os dois agentes, condenados a 16 e 8 anos de prisão por crimes de tortura e tentativa de violação, terão de pagar mais de 84 mil euros de indemnização, segundo o acórdão do Tribunal Central Criminal de Lisboa."
+        },
+        {
+          "headline": "Menina de 6 anos ganha coragem e revela tudo à mãe: tio fica em prisão preventiva",
+          "text": "O homem ficou em prisão preventiva por abuso sexual, depois de a criança ter contado à mãe o que se passava."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "TRANSPORTES & REGIÃO",
+      "stories": [
+        {
+          "headline": "Coimbra mais perto da alta velocidade: Governo aprova adjudicação do troço Oiã–Soure",
+          "text": "O Conselho de Ministros aprovou o relatório final de adjudicação ao consórcio vencedor do segundo troço da alta velocidade ferroviária, entre Oiã e Soure. A obra deverá ser adjudicada ao agrupamento liderado pela espanhola Sacyr, excluindo a proposta da Mota-Engil."
+        },
+        {
+          "headline": "Autocarros dos SMTUC falham menos viagens e chegam mais a horas",
+          "text": "Três meses depois das alterações à rede, os números mostram autocarros mais pontuais e muito menos viagens falhadas desde a reestruturação que entrou em vigor a 10 de setembro."
+        },
+        {
+          "headline": "Quiosques devolutos sob o IC2 voltam a concurso em Coimbra",
+          "text": "A Câmara de Coimbra vai votar um novo concurso público para explorar os quiosques C1 e C2, sob o viaduto do IC2. O objetivo é criar um espaço de apoio aos passageiros dos autocarros expresso, com cafetaria e sala de espera."
+        },
+        {
+          "headline": "Uma distração ao volante pode custar 1250 euros",
+          "text": "O Código da Estrada obriga a ceder passagem quando se sai de um parque de estacionamento ou de uma zona de abastecimento. Quem não respeitar pode ser sancionado com coimas que chegam aos 1250 euros."
+        },
+        {
+          "headline": "Mulher atropelada junto ao Hospital dos Covões",
+          "text": "Uma mulher de cerca de 65 anos ficou ferida na sequência de um atropelamento em frente ao Hospital dos Covões. Sofreu apenas escoriações e foi considerada ferido ligeiro, tendo sido encaminhada para o CHUC."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "COIMBRA & ACADEMIA",
+      "stories": [
+        {
+          "headline": "Universidade de Coimbra homenageia Alberto João Jardim com Diploma de Honra",
+          "text": "O ex-presidente do Governo Regional da Madeira, licenciado em Direito pela UC, é homenageado numa cerimónia no Funchal, com a presença do vice-reitor para as Relações Externas e Alumni."
+        },
+        {
+          "headline": "Governo aprova 3.320 milhões para ciência e inovação em cinco anos",
+          "text": "O Conselho de Ministros aprovou 3.320 milhões de euros no âmbito do contrato-programa com a Agência para a Investigação e Inovação para 2027-2031. O financiamento vai orientar-se sobretudo para áreas-chave, para reforçar a competitividade."
+        },
+        {
+          "headline": "Universidade Politécnica de Coimbra distingue cinco ideias inovadoras",
+          "text": "Cinco projetos de áreas distintas foram premiados no concurso «@GIR pelo Território», que quer transformar ideias em oportunidades de negócio na Região de Coimbra. Cada prémio vale 750 euros."
+        },
+        {
+          "headline": "Secretário de Estado e presidente do Turismo de Portugal no Bussaco",
+          "text": "Pedro Machado e Carlos Abade visitaram a Mata Nacional do Bussaco para discutir prioridades estratégicas e as possibilidades de candidatura da Fundação a programas de apoio e financiamento."
+        }
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO & ECONOMIA",
+      "stories": [
+        {
+          "headline": "Coimbra também está a baixar o preço das casas",
+          "text": "Um em cada dez anúncios de casas à venda baixou o preço no terceiro trimestre de 2026, com um desconto médio de 39.356 euros, equivalente a 7% do preço inicial. Em Coimbra, as descidas de preço abrangem 10% dos anúncios."
+        },
+        {
+          "headline": "O que esperam os portugueses para 2027?",
+          "text": "Uma sondagem da Pitagórica mostra que os portugueses não estão particularmente otimistas: a maioria não acredita que a situação do país vá melhorar no próximo ano."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "DGS quer perceber se as crianças portuguesas estão a comer pior",
+          "text": "Os hábitos alimentares das crianças, adolescentes e grupos socioeconomicamente desfavorecidos são a principal preocupação da Direção-Geral da Saúde. O novo Inquérito Nacional de Alimentação e Atividade Física vai abranger cerca de 5800 pessoas durante 12 meses."
+        },
+        {
+          "headline": "«Quem precisa de cuidados hoje não pode esperar por 2030»",
+          "text": "A Plataforma Saúde em Diálogo exige ação imediata e a criação de um Estatuto do Doente Crónico no Pacto para a Saúde 2030. Pede também mais participação dos doentes nas decisões sobre o SNS e acesso a tratamentos inovadores."
+        },
+        {
+          "headline": "Gripe das aves volta a ser detetada em Aveiro",
+          "text": "Um novo foco foi confirmado em Ílhavo, numa gaivota-de-patas-amarelas, subindo para 22 o número de focos confirmados este ano, indicou a DGAV."
+        },
+        {
+          "headline": "Época de exames também se nota na pele. Como cuidar das borbulhas",
+          "text": "O stress dos exames faz aparecer mais borbulhas. Especialistas explicam como manter a pele tratada nesta altura."
+        }
+      ]
+    },
+    {
+      "emoji": "🎄",
+      "category": "NATAL NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Castelo de Penela transformou-se num presépio gigante",
+          "text": "O Penela Presépio está de regresso entre 5 de dezembro e 3 de janeiro, com milhares de figuras, hologramas, videomapping e propostas sensoriais. O percurso segue a Estrela Guia até à Gruta da Natividade, com cenários à escala real."
+        },
+        {
+          "headline": "Castelo Mágico de Montemor-o-Velho é um parque de diversões de Natal",
+          "text": "Até 23 de dezembro, as muralhas do monumento recebem pista de gelo natural, carrossel, mini roda gigante, comboio temático, insufláveis e uma rena mecânica, além de escalada e realidade virtual."
+        },
+        {
+          "headline": "Covilhã entrega vales solidários a mais de 750 agregados familiares",
+          "text": "Integrada no programa «Natal com Arte», a iniciativa apoia pessoas em situação de fragilidade social e económica no concelho."
+        },
+        {
+          "headline": "Inês Neto abre o café para quem não tem companhia na Consoada",
+          "text": "Depois de deixar de passar o Natal em família, abriu o seu café na noite de 24 para receber quem passa a consoada sozinho."
+        },
+        {
+          "headline": "A pergunta que divide as famílias: abrir os presentes à meia-noite ou de manhã?",
+          "text": "Todos os anos a mesma discussão: há quem abra os presentes à meia-noite e há quem espere pelo dia de Natal."
+        }
+      ]
+    },
+    {
+      "emoji": "🌳",
+      "category": "AMBIENTE & CIÊNCIA",
+      "stories": [
+        {
+          "headline": "Carvalho de 467 anos na Batalha pode ser Árvore do Ano",
+          "text": "O «Carvalho do Padre Zé», no Reguengo do Fetal, é um dos dez finalistas do concurso Árvore do Ano 2027. Já escapou ao abate e é um dos maiores exemplares de carvalho-português do país."
+        },
+        {
+          "headline": "Estudo revela o perigo silencioso que mata botos na costa portuguesa",
+          "text": "Investigadores da Universidade de Aveiro concluíram que os botos e as frotas de pesca se alimentam das mesmas espécies, o que ajuda a explicar o elevado número de animais capturados acidentalmente nas redes."
+        },
+        {
+          "headline": "Radiação pode alterar proteína ligada a doença incurável",
+          "text": "Uma equipa internacional com investigadores de Ciências ULisboa demonstrou que a exposição à radiação ionizante pode alterar a agregação da huntingtina, proteína associada à doença de Huntington."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Sporting recebe o lanterna-vermelha Estoril Praia antes de visitar o Benfica",
+          "text": "No encerramento da 15.ª jornada, o conjunto de Paulo Fonseca está obrigado a ganhar, sem o defesa Maxi Araújo, suspenso, a uma semana do dérbi com o Benfica."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Papa Leão XIV deverá visitar Portugal em junho de 2027",
+          "text": "A visita deverá decorrer entre 10 e 14 de junho de 2027 e poderá incluir Lisboa, o Santuário de Fátima e uma passagem pelo Norte, com Braga entre as cidades consideradas."
+        },
+        {
+          "headline": "Morreu a portuguesa que caiu ao mar em Vigo",
+          "text": "A turista de 61 anos, que caiu ao mar a 13 de dezembro quando se preparava para um passeio natalício, morreu no Hospital Álvaro Cunqueiro depois de uma semana a lutar pela vida."
+        },
+        {
+          "headline": "David Carreira e Carolina Carvalho confirmam separação",
+          "text": "O cantor e a atriz anunciaram oficialmente o fim da relação, depois de semanas de rumores, através de uma mensagem divulgada em simultâneo nas redes sociais."
+        }
+      ]
+    }
+  ]
+}
