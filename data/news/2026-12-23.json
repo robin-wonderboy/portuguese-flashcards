@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-23",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🚨",
+      "category": "CIDADE & SEGURANÇA",
+      "stories": [
+        {
+          "headline": "Advogado de Coimbra agride polícias nas urgências dos CHUC",
+          "text": "Um homem transportado pelos Bombeiros Sapadores de Coimbra para as urgências do CHUC, na madrugada desta quarta-feira, terá tentado atacar os operacionais que o socorreram e chegou a agredir dois agentes da autoridade. O episódio foi relatado por testemunhas nas urgências hospitalares. A situação está sob investigação."
+        },
+        {
+          "headline": "Homem que atirou namorada ao rio encontrado morto em casa",
+          "text": "Roberto Neto, de 31 anos, foi encontrado morto esta terça-feira na sua residência em Torrados, Felgueiras, dois dias depois de alegadamente ter atirado a namorada ao rio Tâmega, em Amarante, e de ter fugido no carro da vítima. O casal, ambos na casa dos 30 anos, terá combinado encontrar-se junto ao rio."
+        },
+        {
+          "headline": "Último adeus a Pedro Diogo na quarta-feira",
+          "text": "Pedro Afonso Soares Diogo, de 28 anos, uma das duas vítimas mortais da colisão em cadeia de sexta-feira na A1, é sepultado esta quarta-feira. O jovem seguia no mesmo automóvel que Diogo Gaspar Rodrigues, de 26 anos; eram colegas de trabalho e regressavam de uma ação de formação. O acidente envolveu sete viaturas entre Fátima e Leiria."
+        },
+        {
+          "headline": "Antigo autarca de Tabuaço absolvido de abuso de poder",
+          "text": "O antigo presidente da Câmara de Tabuaço, Carlos Carvalho, foi absolvido pelo Tribunal Judicial de Viseu dos crimes de abuso de poder e prevaricação. No acórdão, o tribunal concluiu que não se provaram quaisquer condutas passíveis de consubstanciar uma ação típica. A decisão foi conhecida na segunda-feira."
+        }
+      ]
+    },
+    {
+      "emoji": "🌊",
+      "category": "METEO & AVISOS",
+      "stories": [
+        {
+          "headline": "Mar agitado: aviso amarelo para as praias do distrito de Coimbra",
+          "text": "Os distritos do Porto, Viana do Castelo, Leiria, Aveiro, Coimbra e Braga vão estar na quinta-feira sob aviso amarelo devido à previsão de agitação marítima forte, segundo o IPMA. O aviso estará em vigor entre as 06:00 e as 15:00 de quinta-feira. Há alerta para quem frequenta as praias."
+        },
+        {
+          "emoji": "",
+          "headline": "Sismo de magnitude 4,7 sentido em mais de 240 localidades",
+          "text": "Um sismo de magnitude 4,7 assustou esta terça-feira os habitantes de várias regiões do sul de Espanha. O abalo, com epicentro em Cacín, na província de Granada, foi sentido em mais de 240 localidades de seis províncias da Andaluzia. Não há registo de vítimas nem de danos materiais significativos."
+        }
+      ]
+    },
+    {
+      "emoji": "🚒",
+      "category": "REGIÃO & INCÊNDIOS",
+      "stories": [
+        {
+          "headline": "Curto-circuito provoca incêndio em Tábua",
+          "text": "Um curto-circuito numa máquina de ar condicionado provocou um incêndio urbano na manhã desta quarta-feira, em Venda da Serra, freguesia de Mouronho, concelho de Tábua. O alerta foi dado às 6:38 e foram mobilizados quatro veículos e 14 operacionais dos Bombeiros Voluntários de Tábua. O comandante Rui Leitão acompanhou a operação."
+        },
+        {
+          "headline": "Incêndio no telhado de uma habitação em Serpins",
+          "text": "Vários operacionais foram mobilizados na terça-feira para um incêndio urbano numa habitação em Codeçais, Serpins, concelho da Lousã. O alerta foi dado às 21:06 e no local estão 19 operacionais apoiados por sete viaturas. Segundo o presidente da Junta de Freguesia, Jorge Lima, o fogo afetou o telhado do edifício."
+        },
+        {
+          "headline": "GNR apreende mais de 6 toneladas de cobre furtado em Espanha",
+          "text": "A GNR apreendeu 6.340 quilos de cobre furtado em Espanha numa empresa metalúrgica em Burinhosa, Pataias, concelho de Alcobaça. O material está avaliado em cerca de 66 mil euros. A apreensão foi feita no âmbito de uma investigação relacionada com o furto de cabos."
+        },
+        {
+          "headline": "Teatro amador de Cantanhede distinguido a nível nacional",
+          "text": "O Ciclo de Teatro Amador do Concelho de Cantanhede e o programa 'Gente da Nossa Terra' foram selecionados para o primeiro Inventário de Políticas Culturais no Poder Local, que reúne 89 iniciativas de referência. Cantanhede foi um dos 13 municípios com dois projetos distinguidos."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA & PAÍS",
+      "stories": [
+        {
+          "headline": "Presidente decide hoje ou amanhã sobre o Orçamento do Estado",
+          "text": "O Presidente da República, António José Seguro, afirmou que vai decidir 'hoje ou amanhã' sobre o Orçamento do Estado de 2027. 'Os senhores já sabem: será hoje ou amanhã', disse aos jornalistas após uma cerimónia de entrega de chaves de habitação com renda acessível, em Oeiras."
+        },
+        {
+          "headline": "Gabinete de crise para a cibersegurança ativado em modo de alerta",
+          "text": "O Conselho Superior de Segurança do Ciberespaço admitiu um 'agravamento significativo da situação no ciberespaço global e nacional' e acionou o gabinete de crise em modo de alerta. O anúncio foi feito pelo Governo em comunicado, após reunião do conselho. A secretária-geral propôs a ativação."
+        },
+        {
+          "headline": "Prazo de pagamentos ao fisco adiado até 24 de dezembro após ataque à CGD",
+          "text": "As empresas que não conseguiram fazer pagamentos ao fisco na segunda-feira por causa do ataque informático à CGD vão poder fazê-lo até dia 24 sem serem alvo de coimas. A decisão foi tomada pelo Governo num despacho publicado no Portal das Finanças, dispensando penalidades pelo atraso."
+        },
+        {
+          "headline": "Ministra destaca redução da violência no desporto mas pede cautela",
+          "text": "A ministra da Cultura, Juventude e Desporto, Margarida Balseiro Lopes, enalteceu a diminuição do número de incidentes de violência no desporto, segundo o relatório RAViD. A governante vincou que a quebra mostra que 'está no caminho certo', mas não se deve 'baixar a guarda'."
+        }
+      ]
+    },
+    {
+      "emoji": "💰",
+      "category": "ECONOMIA & TRANSPORTES",
+      "stories": [
+        {
+          "headline": "Concorrência multa hospitais privados em 133 milhões de euros",
+          "text": "A Autoridade da Concorrência aplicou coimas superiores a 133 milhões de euros à Associação Portuguesa de Hospitalização Privada e aos maiores hospitais privados por coordenarem, entre 2016 e 2019, a sua estratégia negocial com a ADSE. É a segunda decisão condenatória neste processo."
+        },
+        {
+          "headline": "28,7 milhões para a região de Coimbra em 2027",
+          "text": "A Região Metropolitana de Coimbra vai dispor de 28,7 milhões de euros em 2027, com a mobilidade e os transportes a absorverem cerca de 10,4 milhões, mais de um terço do total. O orçamento foi aprovado pela Assembleia Intermunicipal, reunida no auditório de Penacova. Há verbas também para videovigilância florestal."
+        },
+        {
+          "headline": "Empreitada de 2,9 milhões leva saneamento a cinco lugares de Pombal",
+          "text": "A Câmara de Pombal lançou o concurso público, com preço base de 2,9 milhões de euros sem IVA, para levar saneamento a cinco lugares nas freguesias de Carnide, Ilha e na sede do concelho. O anúncio foi publicado em Diário da República."
+        },
+        {
+          "headline": "Greve na CP não afetou os comboios de Coimbra",
+          "text": "A greve dos maquinistas da CP cancelou 56 comboios entre as 00:00 e as 08:00, todos do serviço Urbanos de Lisboa, mais de metade do total programado. Os comboios de Coimbra não foram afetados pela paralisação."
+        },
+        {
+          "headline": "Autocarros dos SMTUC falham menos viagens e chegam mais a horas",
+          "text": "Três meses depois das alterações à rede dos SMTUC, os números mostram autocarros mais pontuais e muito menos viagens falhadas desde a reestruturação que entrou em vigor a 10 de setembro. Os dados foram apresentados pela presidente da empresa."
+        },
+        {
+          "headline": "Escolas de Coimbra vão ter mais quatro assistentes operacionais",
+          "text": "Depois de 19 contratações em novembro, a autarquia conimbricense vai reforçar as escolas com mais quatro funcionários em janeiro de 2027, com contrato por tempo indeterminado. As vagas resultam de aposentações e visam garantir o normal funcionamento das escolas."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE & UNIVERSIDADE",
+      "stories": [
+        {
+          "headline": "Portugueses aderem mais à vacina da gripe do que ao reforço da covid-19",
+          "text": "Perto de 2,5 milhões de pessoas já receberam a vacina contra a gripe desde o final de setembro, enquanto o número de vacinadas com o reforço sazonal contra a covid-19 está em pouco mais de um milhão. Os dados constam do relatório semanal da DGS."
+        },
+        {
+          "headline": "Diabetes tipo 1 pode ser detetada antes dos sintomas",
+          "text": "Diversas sociedades científicas e associações de doentes recomendam o rastreio da diabetes tipo 1 com análises aos anticorpos a partir dos dois anos de idade, alertando que há alterações importantes que podem surgir anos antes da doença. O consenso científico nacional foi publicado em novembro na revista Endocrinology Insights."
+        },
+        {
+          "headline": "Investigadores da UC com mais de 20 anos de vínculos precários",
+          "text": "Noventa investigadores das universidades de Coimbra e Aveiro acumulam mais de mil anos de atividade profissional, dos quais cerca de 975 em bolsas de investigação ou contratos a termo, numa média de quase onze anos de precariedade por investigador. Os resultados são de inquéritos do Sindicato dos Professores da Região Centro."
+        },
+        {
+          "headline": "DGS quer perceber se as crianças portuguesas estão a comer pior",
+          "text": "Os hábitos alimentares das crianças, adolescentes e grupos socioeconomicamente desfavorecidos estão entre as principais preocupações da DGS, que quer perceber se as desigualdades nesta área se agravaram na última década. O novo Inquérito Nacional de Alimentação e Atividade Física prevê abranger cerca de 5.800 pessoas durante 12 meses."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & NATAL",
+      "stories": [
+        {
+          "headline": "'O Quebra-Nozes' na Figueira da Foz com lotação quase esgotada",
+          "text": "A magia do Natal sobe ao palco do Centro de Artes e Espetáculos da Figueira da Foz, mas quem quiser assistir terá de se apressar. O espetáculo de bailado 'O Quebra-Nozes', marcado para domingo, 27 de dezembro, às 17h00, está com a lotação praticamente esgotada. A produção é da Classic Stage."
+        },
+        {
+          "headline": "Passagem de Ano na Alameda da Carvalha, na Sertã",
+          "text": "A entrada em 2027 vai ser feita em ritmo de festa na Alameda da Carvalha, na Sertã, com música, pirotecnia e entrada livre. As celebrações começam às 21h30 com Nuno Pereira, seguindo-se rock and roll dos The Johnny Estrangeiros e, depois do fogo de artifício, Funil & Abelhinha e o DJ Hugo Rafael. O recinto terá tasquinhas de comes e bebes."
+        },
+        {
+          "headline": "Diogo Piçarra em versão acústica na Lousã",
+          "text": "Diogo Piçarra atua no Teatro Municipal da Lousã a 13 de fevereiro de 2027, num concerto especial integrado na 13.ª edição do Festival Às Vezes o Amor. O músico sobe ao palco acompanhado pelo guitarrista Francisco Aragão, num formato acústico que coloca a voz e as letras no centro do espetáculo."
+        },
+        {
+          "headline": "Há uma tradição de Natal em que se deixa uma cadeira vazia à mesa",
+          "text": "Na noite de Natal a mesa costuma estar cheia de familiares, pratos tradicionais e doces. Mas há regiões de Portugal onde uma cadeira vazia também fazia parte da Consoada. Não era um lugar esquecido: representava simbolicamente alguém que já tinha morrido e que regressava à casa onde tinha vivido."
+        },
+        {
+          "headline": "Novo spot de café abriu na Rua Ferreira Borges",
+          "text": "Simplicidade, minimalismo e a busca constante pela perfeição são o mote do espaço que a marca The Coffee abriu no número 161 da Rua Ferreira Borges, em Coimbra. O conceito junta 'o melhor do café brasileiro combinado com a pureza e o perfeccionismo do Japão'. Há uma área de degustação junto a uma oliveira."
+        },
+        {
+          "headline": "3 dias pela Serra da Estrela: roteiro pela Torre e aldeias de montanha",
+          "text": "A Serra da Estrela continua a ser um dos destinos mais procurados para uma escapadinha de montanha, mas quando chega a neve algumas das principais estradas do maciço central podem fechar de um momento para o outro. A Torre, o ponto mais alto de Portugal continental, pode mesmo deixar de estar acessível de automóvel."
+        }
+      ]
+    },
+    {
+      "emoji": "🍽️",
+      "category": "GASTRONOMIA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Quatro restaurantes do Centro entre os melhores do país",
+          "text": "A gastronomia portuguesa volta a estar em destaque na edição de 2026 do Guia Boa Cama Boa Mesa, que distinguiu 39 restaurantes de norte a sul do País, incluindo quatro da região Centro - um deles na Mealhada. Há cinco estabelecimentos com Garfo de Platina, 14 com Garfo de Ouro e 20 com Garfo de Prata."
+        },
+        {
+          "headline": "Luzes de Natal nos carros podem sair muito caras",
+          "text": "Com a chegada do Natal há cada vez mais condutores a decorar os automóveis com luzes coloridas, numa tentativa de levar o espírito da quadra para as estradas. Mas o que parece uma decoração inofensiva pode trazer problemas com as autoridades. A utilização de iluminação natalícia no exterior está sujeita às regras do Código da Estrada e pode resultar numa coima elevada."
+        },
+        {
+          "headline": "Criadores de ovinos e caprinos têm de declarar animais em janeiro",
+          "text": "Os criadores de ovinos e caprinos têm de declarar os animais em janeiro, sob pena de coimas. O aviso é dirigido a todos os produtores da região."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Sporting sofre mas consegue reviravolta com o Estoril",
+          "text": "O Sporting venceu na receção ao Estoril Praia por 3-1, na 15.ª jornada da I Liga, num jogo em que esteve a perder com o último classificado. Zalazar, Luís Guilherme e Ioannidis marcaram os golos dos 'leões', anulando o golo de Begraoui. O Sporting mantém-se a sete pontos do Benfica e a dez do líder FC Porto."
+        },
+        {
+          "headline": "Clássica da Figueira com monitorização GPS de ciclistas",
+          "text": "A Clássica da Figueira da Foz vai usar um sistema pioneiro de monitorização GPS de ciclistas e da caravana, uma novidade na organização da prova."
+        }
+      ]
+    }
+  ]
+}
