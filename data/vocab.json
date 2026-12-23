@@ -37054,5 +37054,199 @@
       "example_de": "Die Eiche gehört zum Naturerbe der Region.",
       "example_en": "The oak is part of the region's natural heritage."
     }
+  ],
+  "2026-12-23": [
+    {
+      "pt": "a lota",
+      "de": "der Fischmarkt",
+      "en": "fish auction market",
+      "example": "O peixe vai direto para a lota.",
+      "example_de": "Der Fisch geht direkt zum Fischmarkt.",
+      "example_en": "The fish goes straight to the fish market."
+    },
+    {
+      "pt": "a caldeirada",
+      "de": "der Fischeintopf",
+      "en": "fish stew",
+      "example": "Na Mealhada servem caldeirada aos domingos.",
+      "example_de": "In Mealhada gibt es sonntags Fischeintopf.",
+      "example_en": "In Mealhada they serve fish stew on Sundays."
+    },
+    {
+      "pt": "o pão de ló",
+      "de": "der Biskuitkuchen",
+      "en": "sponge cake",
+      "example": "Há pão de ló na mesa de Natal.",
+      "example_de": "Es gibt Biskuitkuchen auf dem Weihnachtstisch.",
+      "example_en": "There's sponge cake on the Christmas table."
+    },
+    {
+      "pt": "o vinho da casa",
+      "de": "der Hauswein",
+      "en": "house wine",
+      "example": "Pedi um vinho da casa.",
+      "example_de": "Ich bestellte einen Hauswein.",
+      "example_en": "I ordered a house wine."
+    },
+    {
+      "pt": "o caracol",
+      "de": "die Schnecke",
+      "en": "snail",
+      "example": "Em Coimbra comem-se caracóis no verão.",
+      "example_de": "In Coimbra isst man im Sommer Schnecken.",
+      "example_en": "In Coimbra they eat snails in summer."
+    },
+    {
+      "pt": "a soneca",
+      "de": "das Nickerchen",
+      "en": "nap",
+      "example": "Depois do almoço faz uma soneca.",
+      "example_de": "Nach dem Mittagessen macht er ein Nickerchen.",
+      "example_en": "After lunch he takes a nap."
+    },
+    {
+      "pt": "esmurrar",
+      "de": "hämmern, prügeln",
+      "en": "to hammer, to punch",
+      "example": "O suspeito esmurrou a porta.",
+      "example_de": "Der Verdächtige hämmerte gegen die Tür.",
+      "example_en": "The suspect hammered on the door."
+    },
+    {
+      "pt": "a barulheira",
+      "de": "der Lärm",
+      "en": "racket",
+      "example": "Que barulheira é esta?",
+      "example_de": "Was für ein Lärm ist das?",
+      "example_en": "What is this racket?"
+    },
+    {
+      "pt": "atordoado",
+      "de": "benommen",
+      "en": "dazed",
+      "example": "Ficou atordoado com o acidente.",
+      "example_de": "Er war vom Unfall benommen.",
+      "example_en": "He was dazed from the accident."
+    },
+    {
+      "pt": "desenrascar",
+      "de": "hinbekommen, sich behelfen",
+      "en": "to manage, to get by",
+      "example": "Desenrasca-se sozinho desde miúdo.",
+      "example_de": "Er kommt seit Kindheit allein zurecht.",
+      "example_en": "He's managed on his own since childhood."
+    },
+    {
+      "pt": "a candeia",
+      "de": "die Öllampe",
+      "en": "oil lamp",
+      "example": "A candeia ainda ardia na janela.",
+      "example_de": "Die Öllampe brannte noch am Fenster.",
+      "example_en": "The oil lamp was still burning in the window."
+    },
+    {
+      "pt": "a rabanada",
+      "de": "die Arme Ritter",
+      "en": "French toast (PT style)",
+      "example": "Em Portugal come-se rabanada na consoada.",
+      "example_de": "In Portugal isst man an Heiligabend Arme Ritter.",
+      "example_en": "In Portugal they eat French toast on Christmas Eve."
+    },
+    {
+      "pt": "a aletria",
+      "de": "die Nudel-Dessertspeise",
+      "en": "sweet noodle pudding",
+      "example": "A aletria é um doce de Natal.",
+      "example_de": "Aletria ist eine Weihnachtssüßspeise.",
+      "example_en": "Aletria is a Christmas dessert."
+    },
+    {
+      "pt": "o chouriço",
+      "de": "die Paprikawurst",
+      "en": "chorizo",
+      "example": "Assaram chouriço na fogueira.",
+      "example_de": "Sie grillten Chorizo am Feuer.",
+      "example_en": "They grilled chorizo on the fire."
+    },
+    {
+      "pt": "a couve",
+      "de": "der Kohl",
+      "en": "cabbage, kale",
+      "example": "A couve portuguesa é essencial na sopa.",
+      "example_de": "Portugiesischer Kohl ist unverzichtbar in der Suppe.",
+      "example_en": "Portuguese kale is essential in the soup."
+    },
+    {
+      "pt": "o pinhão",
+      "de": "der Pinienkern",
+      "en": "pine nut",
+      "example": "O pinhão faz parte dos doces de Natal.",
+      "example_de": "Pinienkerne gehören zu den Weihnachtssüßigkeiten.",
+      "example_en": "Pine nuts are part of Christmas sweets."
+    },
+    {
+      "pt": "o saneamento",
+      "de": "die Abwasserentsorgung",
+      "en": "sewage system",
+      "example": "O concurso prevê a construção da rede de saneamento.",
+      "example_de": "Die Ausschreibung sieht den Bau des Abwassernetzes vor.",
+      "example_en": "The tender provides for building the sewage network."
+    },
+    {
+      "pt": "a pirotecnia",
+      "de": "das Feuerwerk",
+      "en": "pyrotechnics",
+      "example": "A festa terá música e pirotecnia.",
+      "example_de": "Das Fest bietet Musik und Feuerwerk.",
+      "example_en": "The party will have music and fireworks."
+    },
+    {
+      "pt": "a cadeira vazia",
+      "de": "der leere Stuhl",
+      "en": "empty chair",
+      "example": "Há tradições em que se deixa uma cadeira vazia à mesa.",
+      "example_de": "Es gibt Traditionen, bei denen ein leerer Stuhl am Tisch bleibt.",
+      "example_en": "There are traditions of leaving an empty chair at the table."
+    },
+    {
+      "pt": "enaltecer",
+      "de": "hervorheben, loben",
+      "en": "to praise",
+      "example": "A ministra enalteceu a diminuição dos incidentes.",
+      "example_de": "Die Ministerin lobte den Rückgang der Vorfälle.",
+      "example_en": "The minister praised the drop in incidents."
+    },
+    {
+      "pt": "a bolsa de investigação",
+      "de": "das Forschungsstipendium",
+      "en": "research grant",
+      "example": "Quase todos os anos foram em bolsas de investigação.",
+      "example_de": "Fast alle Jahre waren in Forschungsstipendien.",
+      "example_en": "Almost all the years were on research grants."
+    },
+    {
+      "pt": "o contrato a termo",
+      "de": "der befristete Vertrag",
+      "en": "fixed-term contract",
+      "example": "Muitos investigadores têm contratos a termo.",
+      "example_de": "Viele Forscher haben befristete Verträge.",
+      "example_en": "Many researchers have fixed-term contracts."
+    },
+    {
+      "pt": "inofensivo",
+      "de": "harmlos",
+      "en": "harmless",
+      "example": "Parece uma decoração inofensiva.",
+      "example_de": "Es scheint eine harmlose Dekoration zu sein.",
+      "example_en": "It seems a harmless decoration."
+    },
+    {
+      "pt": "a guita",
+      "de": "die Kohle (Geld)",
+      "en": "cash (slang)",
+      "example": "Não há guita para isto.",
+      "example_de": "Dafür gibt es keine Kohle.",
+      "example_en": "There's no cash for this."
+    }
   ]
 }
