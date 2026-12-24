@@ -37248,5 +37248,183 @@
       "example_de": "Dafür gibt es keine Kohle.",
       "example_en": "There's no cash for this."
     }
+  ],
+  "2026-12-24": [
+    {
+      "pt": "a parelha",
+      "de": "das Paar, das Gespann",
+      "en": "the pair",
+      "example": "Uma parelha de F-16M vai invadir os céus de Coimbra.",
+      "example_de": "Ein Paar F-16M wird den Himmel über Coimbra durchqueren.",
+      "example_en": "A pair of F-16Ms will cross the sky over Coimbra."
+    },
+    {
+      "pt": "debandar",
+      "de": "sich davonmachen",
+      "en": "to scram",
+      "example": "Dizem que só saiu do país depois de debandar do negócio.",
+      "example_de": "Man sagt, er habe das Land verlassen, nachdem er aus dem Geschäft ausgestiegen war.",
+      "example_en": "They say he left the country after walking away from the business."
+    },
+    {
+      "pt": "a farinha",
+      "de": "das Mehl",
+      "en": "the flour",
+      "example": "Mais de duas toneladas de farinha foram usadas no Natal Serrano.",
+      "example_de": "Mehr als zwei Tonnen Mehl wurden beim Natal Serrano verwendet.",
+      "example_en": "More than two tonnes of flour were used at Natal Serrano."
+    },
+    {
+      "pt": "serrano",
+      "de": "aus dem Bergland",
+      "en": "mountain (adj.)",
+      "example": "O Natal Serrano voltou a superar os 15 mil visitantes.",
+      "example_de": "Das Natal Serrano übertraf wieder 15.000 Besucher.",
+      "example_en": "The Natal Serrano again surpassed 15,000 visitors."
+    },
+    {
+      "pt": "aguçar",
+      "de": "verschärfen",
+      "en": "to sharpen, to heighten",
+      "example": "O frio aguça as dores nos joelhos.",
+      "example_de": "Die Kälte verschärft die Schmerzen in den Knien.",
+      "example_en": "The cold sharpens the pain in the knees."
+    },
+    {
+      "pt": "a ladainha",
+      "de": "die Litanei, die Leier",
+      "en": "the litany",
+      "example": "Foi uma ladainha de queixas sobre o trânsito.",
+      "example_de": "Es war eine Litanei von Beschwerden über den Verkehr.",
+      "example_en": "It was a litany of complaints about traffic."
+    },
+    {
+      "pt": "escassear",
+      "de": "knapp sein, fehlen",
+      "en": "to run short",
+      "example": "A paciência começa a escassear nas urgências.",
+      "example_de": "Die Geduld beginnt in den Notaufnahmen knapp zu werden.",
+      "example_en": "Patience is starting to run short in emergency rooms."
+    },
+    {
+      "pt": "ralhar",
+      "de": "schimpfen, schelten",
+      "en": "to scold",
+      "example": "A vizinha ralhou com os miúdos por causa do barulho.",
+      "example_de": "Die Nachbarin schimpfte mit den Kindern wegen des Lärms.",
+      "example_en": "The neighbour scolded the kids because of the noise."
+    },
+    {
+      "pt": "a enxerga",
+      "de": "die Strohmatratze",
+      "en": "the straw mattress",
+      "example": "O idoso dormia numa enxerga velha.",
+      "example_de": "Der alte Mann schlief auf einer alten Strohmatratze.",
+      "example_en": "The old man slept on an old straw mattress."
+    },
+    {
+      "pt": "farfalhar",
+      "de": "rascheln",
+      "en": "to rustle",
+      "example": "As folhas secas farfalhavam no jardim.",
+      "example_de": "Die trockenen Blätter raschelten im Garten.",
+      "example_en": "The dry leaves rustled in the garden."
+    },
+    {
+      "pt": "a goteira",
+      "de": "das Leck, der Tropfen",
+      "en": "the leak",
+      "example": "A chuva deixou uma goteira no telhado.",
+      "example_de": "Der Regen hinterliess ein Leck im Dach.",
+      "example_en": "The rain left a leak in the roof."
+    },
+    {
+      "pt": "a labareda",
+      "de": "die Flamme, Lohe",
+      "en": "the blaze",
+      "example": "As labaredas chegaram a ver-se de longe.",
+      "example_de": "Die Flammen waren von Weitem zu sehen.",
+      "example_en": "The flames could be seen from far away."
+    },
+    {
+      "pt": "trôpego",
+      "de": "wackelig, tatterig",
+      "en": "tottering",
+      "example": "O velhote caminhava trôpego pela calçada.",
+      "example_de": "Der alte Mann ging wackelig über das Pflaster.",
+      "example_en": "The old man walked tottering along the pavement."
+    },
+    {
+      "pt": "o musgo",
+      "de": "das Moos",
+      "en": "the moss",
+      "example": "O musgo dá um ar fresco ao presépio.",
+      "example_de": "Das Moos gibt der Krippe einen frischen Look.",
+      "example_en": "The moss gives the nativity scene a fresh look."
+    },
+    {
+      "pt": "a vieira",
+      "de": "die Jakobsmuschel",
+      "en": "the scallop",
+      "example": "O chef preparou vieiras para a ceia.",
+      "example_de": "Der Koch bereitete Jakobsmuscheln für das Abendessen zu.",
+      "example_en": "The chef prepared scallops for supper."
+    },
+    {
+      "pt": "o croquete",
+      "de": "die Krokette",
+      "en": "the croquette",
+      "example": "Reinventou os croquetes com um toque de laranja.",
+      "example_de": "Er erfand die Kroketten mit einem Hauch Orange neu.",
+      "example_en": "He reinvented the croquettes with a hint of orange."
+    },
+    {
+      "pt": "o alvoroço",
+      "de": "der Aufruhr, Trubel",
+      "en": "the commotion",
+      "example": "O anúncio causou alvoroço entre os clientes.",
+      "example_de": "Die Ankündigung verursachte Aufruhr unter den Kunden.",
+      "example_en": "The announcement caused commotion among customers."
+    },
+    {
+      "pt": "a canela",
+      "de": "der Zimt",
+      "en": "the cinnamon",
+      "example": "Polvilhou as rabanadas com canela e açúcar.",
+      "example_de": "Er bestreute die Rabanadas mit Zimt und Zucker.",
+      "example_en": "He sprinkled the rabanadas with cinnamon and sugar."
+    },
+    {
+      "pt": "o afluente",
+      "de": "der Nebenfluss",
+      "en": "the tributary",
+      "example": "O Mondego tem vários afluentes na serra.",
+      "example_de": "Der Mondego hat mehrere Nebenflüsse in der Serra.",
+      "example_en": "The Mondego has several tributaries in the mountains."
+    },
+    {
+      "pt": "o carteiro",
+      "de": "der Briefträger",
+      "en": "the postman",
+      "example": "O carteiro tem trabalhado até tarde nesta quadra.",
+      "example_de": "Der Briefträger hat in dieser Zeit bis spät gearbeitet.",
+      "example_en": "The postman has been working late this season."
+    },
+    {
+      "pt": "o rancho",
+      "de": "die Trachtengruppe",
+      "en": "the folk group",
+      "example": "Um rancho folclórico animou a praça.",
+      "example_de": "Eine Trachtengruppe belebte den Platz.",
+      "example_en": "A folk group livened up the square."
+    },
+    {
+      "pt": "o buraco",
+      "de": "das Loch",
+      "en": "the hole",
+      "example": "O buraco na estrada estragou duas jantes.",
+      "example_de": "Das Loch in der Straße beschädigte zwei Felgen.",
+      "example_en": "The pothole ruined two wheel rims."
+    }
   ]
 }
