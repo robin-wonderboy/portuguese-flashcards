@@ -37426,5 +37426,119 @@
       "example_de": "Das Loch in der Straße beschädigte zwei Felgen.",
       "example_en": "The pothole ruined two wheel rims."
     }
+  ],
+  "2026-12-25": [
+    {
+      "pt": "esconder-se",
+      "de": "sich verstecken",
+      "en": "to hide",
+      "example": "Os dois barões estavam escondidos num parque de autocaravanas.",
+      "example_de": "Die zwei Drogenbosse versteckten sich auf einem Wohnmobilstellplatz.",
+      "example_en": "The two drug lords were hiding in a caravan park."
+    },
+    {
+      "pt": "distribuir",
+      "de": "verteilen",
+      "en": "to distribute",
+      "example": "A aldeia distribui castanhas e vinho depois do Natal.",
+      "example_de": "Das Dorf verteilt nach Weihnachten Kastanien und Wein.",
+      "example_en": "The village hands out chestnuts and wine after Christmas."
+    },
+    {
+      "pt": "fechar portas",
+      "de": "die Türen schließen",
+      "en": "to shut down",
+      "example": "A ourivesaria histórica fecha portas ao fim de 90 anos.",
+      "example_de": "Die historische Goldschmiede schließt nach 90 Jahren ihre Türen.",
+      "example_en": "The historic jeweller's is closing after 90 years."
+    },
+    {
+      "pt": "apinhado",
+      "de": "überfüllt",
+      "en": "crowded",
+      "example": "As urgências estão apinhadas nesta quadra.",
+      "example_de": "Die Notaufnahmen sind in dieser Zeit überfüllt.",
+      "example_en": "The emergency rooms are crowded this season."
+    },
+    {
+      "pt": "impercetível",
+      "de": "unmerklich",
+      "en": "imperceptible",
+      "example": "Um gesto quase impercetível durante as compras salvou-lhe a vida.",
+      "example_de": "Eine fast unmerkliche Geste beim Einkaufen rettete ihr das Leben.",
+      "example_en": "An almost imperceptible gesture while shopping saved her life."
+    },
+    {
+      "pt": "preventiva",
+      "de": "vorbeugend",
+      "en": "preventive",
+      "example": "O suspeito ficou em prisão preventiva.",
+      "example_de": "Der Verdächtige kam in Untersuchungshaft.",
+      "example_en": "The suspect was placed in preventive detention."
+    },
+    {
+      "pt": "o cepo",
+      "de": "der Klotz, Scheit",
+      "en": "the yule log",
+      "example": "Em Candosa a festa faz-se à volta do cepo a arder.",
+      "example_de": "In Candosa feiert man rund um den brennenden Klotz.",
+      "example_en": "In Candosa the party happens around the burning log."
+    },
+    {
+      "pt": "o penedo",
+      "de": "der Felsbrocken",
+      "en": "the boulder",
+      "example": "Um penedo escondia uma mensagem misteriosa em Penacova.",
+      "example_de": "Ein Felsbrocken verbarg in Penacova eine geheimnisvolle Botschaft.",
+      "example_en": "A boulder hid a mysterious message in Penacova."
+    },
+    {
+      "pt": "o ourives",
+      "de": "der Goldschmied",
+      "en": "the goldsmith, jeweller",
+      "example": "O ourives da Baixa vai reformar-se.",
+      "example_de": "Der Goldschmied in der Altstadt geht in Rente.",
+      "example_en": "The goldsmith in the old town is retiring."
+    },
+    {
+      "pt": "embrulhar",
+      "de": "einpacken, verpacken",
+      "en": "to wrap",
+      "example": "Os pais embrulharam os presentes à noite.",
+      "example_de": "Die Eltern packten die Geschenke nachts ein.",
+      "example_en": "The parents wrapped the presents at night."
+    },
+    {
+      "pt": "prender",
+      "de": "festnehmen",
+      "en": "to arrest",
+      "example": "A polícia prendeu dois homens na Guarda.",
+      "example_de": "Die Polizei nahm zwei Männer in der Guarda fest.",
+      "example_en": "The police arrested two men in Guarda."
+    },
+    {
+      "pt": "guardar",
+      "de": "aufbewahren",
+      "en": "to keep",
+      "example": "Há uma razão para guardar o papel de embrulho.",
+      "example_de": "Man sollte das Geschenkpapier aufbewahren.",
+      "example_en": "There's a reason to keep the wrapping paper."
+    },
+    {
+      "pt": "a serra",
+      "de": "das Gebirge",
+      "en": "the mountain range",
+      "example": "O turista perdeu-se na serra do Algarve.",
+      "example_de": "Der Tourist verirrte sich im Gebirge der Algarve.",
+      "example_en": "The tourist got lost in the Algarve hills."
+    },
+    {
+      "pt": "o sino",
+      "de": "die Glocke",
+      "en": "the bell",
+      "example": "Os sinos tocaram à meia-noite.",
+      "example_de": "Die Glocken läuteten um Mitternacht.",
+      "example_en": "The bells rang at midnight."
+    }
   ]
 }
