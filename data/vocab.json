@@ -37540,5 +37540,119 @@
       "example_de": "Die Glocken läuteten um Mitternacht.",
       "example_en": "The bells rang at midnight."
     }
+  ],
+  "2026-12-26": [
+    {
+      "pt": "a hipotermia",
+      "de": "die Unterkühlung",
+      "en": "hypothermia",
+      "example": "a mulher apresentava sinais de hipotermia quando foi retirada do mar",
+      "example_de": "Die Frau zeigte Anzeichen von Unterkühlung, als sie aus dem Meer geholt wurde",
+      "example_en": "the woman showed signs of hypothermia when pulled from the sea"
+    },
+    {
+      "pt": "hospitalizado",
+      "de": "ins Krankenhaus eingeliefert",
+      "en": "hospitalised",
+      "example": "uma mulher foi hospitalizada na sequência de violência doméstica",
+      "example_de": "Eine Frau wurde nach häuslicher Gewalt ins Krankenhaus eingeliefert",
+      "example_en": "a woman was hospitalised following domestic violence"
+    },
+    {
+      "pt": "desorientado",
+      "de": "orientierungslos",
+      "en": "disoriented",
+      "example": "a cadela andava desorientada no dia de Natal",
+      "example_de": "Die Hündin lief am Weihnachtstag orientierungslos umher",
+      "example_en": "the dog was wandering disoriented on Christmas Day"
+    },
+    {
+      "pt": "espalhar",
+      "de": "verbreiten, ausbreiten",
+      "en": "to spread",
+      "example": "que a paz do Natal se espalhe por todo o mundo",
+      "example_de": "Möge der Frieden von Weihnachten sich in der ganzen Welt verbreiten",
+      "example_en": "may the peace of Christmas spread throughout the world"
+    },
+    {
+      "pt": "ofuscar",
+      "de": "verblenden",
+      "en": "to overshadow",
+      "example": "não se deixe a inteligência artificial ofuscar a humanidade",
+      "example_de": "Man soll nicht zulassen, dass KI die Menschheit verblendet",
+      "example_en": "we must not let AI overshadow humanity"
+    },
+    {
+      "pt": "a serenidade",
+      "de": "die Gelassenheit",
+      "en": "serenity",
+      "example": "o rei Felipe VI pediu serenidade diante do clima de confronto",
+      "example_de": "König Felipe VI bat angesichts der Konfrontation um Gelassenheit",
+      "example_en": "King Felipe VI called for calm amid the climate of confrontation"
+    },
+    {
+      "pt": "evacuar",
+      "de": "evakuieren",
+      "en": "to evacuate",
+      "example": "o edifício teve de ser evacuado devido ao incêndio",
+      "example_de": "Das Gebäude musste wegen des Brandes evakuiert werden",
+      "example_en": "the building had to be evacuated because of the fire"
+    },
+    {
+      "pt": "subterrâneo",
+      "de": "unterirdisch",
+      "en": "underground",
+      "example": "uma passagem subterrânea continua a alimentar a curiosidade",
+      "example_de": "Ein unterirdischer Gang nährt weiterhin die Neugier",
+      "example_en": "an underground passage keeps fuelling curiosity"
+    },
+    {
+      "pt": "ar derreter",
+      "de": "schmelzen",
+      "en": "to melt",
+      "example": "a neve derrete ao sol da tarde nas Penhas Douradas",
+      "example_de": "Der Schnee schmilzt in der Nachmittagssonne in den Penhas Douradas",
+      "example_en": "the snow melts in the afternoon sun at Penhas Douradas"
+    },
+    {
+      "pt": "a gestação",
+      "de": "die Schwangerschaft",
+      "en": "pregnancy, gestation",
+      "example": "Camila nasceu após 39 semanas e quatro dias de gestação",
+      "example_de": "Camila wurde nach 39 Wochen und vier Tagen Schwangerschaft geboren",
+      "example_en": "Camila was born after 39 weeks and four days of pregnancy"
+    },
+    {
+      "pt": "o salário",
+      "de": "das Gehalt, der Lohn",
+      "en": "salary",
+      "example": "a transportadora recusa aumentar os salários acima de 2%",
+      "example_de": "Die Fluggesellschaft weigert sich, die Gehälter um mehr als 2 % zu erhöhen",
+      "example_en": "the airline refuses to raise salaries above 2%"
+    },
+    {
+      "pt": "a doação",
+      "de": "die Spende, Schenkung",
+      "en": "donation",
+      "example": "está a preparar o acolhimento de uma doação riquíssima",
+      "example_de": "Man bereitet die Annahme einer sehr wertvollen Schenkung vor",
+      "example_en": "they are preparing to receive a very valuable donation"
+    },
+    {
+      "pt": "a gratidão",
+      "de": "die Dankbarkeit",
+      "en": "gratitude",
+      "example": "na noite de 31 de dezembro há uma vigília de ação de graças",
+      "example_de": "In der Nacht des 31. Dezember gibt es eine Vigil der Danksagung",
+      "example_en": "on the night of 31 December there is a thanksgiving vigil"
+    },
+    {
+      "pt": "abrir os olhos",
+      "de": "die Augen öffnen",
+      "en": "to open one's eyes",
+      "example": "Gonçalo abriu os olhos por breves instantes na véspera de Natal",
+      "example_de": "Gonçalo öffnete am Heiligabend für kurze Augenblicke die Augen",
+      "example_en": "Gonçalo opened his eyes for brief moments on Christmas Eve"
+    }
   ]
 }
