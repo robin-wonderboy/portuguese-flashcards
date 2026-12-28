@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-28",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🎉",
+      "category": "PASSAGEM DE ANO",
+      "stories": [
+        {
+          "headline": "Há festa em Coimbra, Figueira da Foz e Praia de Mira",
+          "text": "A música vai marcar a despedida de 2026 na região Centro, com concertos gratuitos e espetáculos de fogo de artifício. Rádio Macau, Diogo Piçarra, José Cid e Fernando Daniel sobem aos palcos, e há até uma caminhada noturna com luzes fluorescentes. Na Figueira da Foz a festa é na Avenida de Espanha, arranca às 22:30 e tem espetáculo piromusical à meia-noite."
+        },
+        {
+          "headline": "Condeixa estreia passagem de ano em tenda coberta",
+          "text": "Pela primeira vez o município organiza uma festa aberta à população, na Tenda Polaris instalada na Praça do Município. A festa começa às 22:00 e prolonga-se até às 4:00 da madrugada, com entrada gratuita, música e fogo de artifício. A presidente da Câmara garante que o frio e a chuva não vão estragar o convívio."
+        }
+      ]
+    },
+    {
+      "emoji": "💰",
+      "category": "ECONOMIA & CUSTO DE VIDA",
+      "stories": [
+        {
+          "headline": "Nem o pão escapa: luz, gás, rendas e portagens sobem em 2027",
+          "text": "A partir de janeiro, as famílias enfrentam uma subida generalizada de preços. A ERSE aprovou um aumento de 1,9% na eletricidade no mercado regulado, e o gás sobe cerca de 2%. Também as rendas, as portagens e as telecomunicações vão pesar mais na carteira."
+        },
+        {
+          "headline": "Um em cada três veículos produzidos em Portugal sai de Mangualde",
+          "text": "A fábrica da Stellantis em Mangualde prepara-se para fechar 2026 com o maior volume de produção da sua história: cerca de 93 mil veículos, mais 1,5% do que em 2025."
+        }
+      ]
+    },
+    {
+      "emoji": "🚌",
+      "category": "MOBILIDADE & REGIÃO",
+      "stories": [
+        {
+          "headline": "SMTUC mais pontuais e com menos viagens falhadas",
+          "text": "Três meses depois da reestruturação da rede, entrada em vigor a 10 de setembro, os autocarros de Coimbra chegam mais a horas e falham menos viagens. Os números foram apresentados pela presidente da empresa."
+        },
+        {
+          "headline": "Quiosques devolutos sob o IC2 voltam a concurso",
+          "text": "A Câmara de Coimbra vai lançar um novo concurso público para explorar os quiosques C1 e C2, na Rua do Padrão, depois de o concurso anterior ter terminado sem adjudicação. O objetivo é criar um espaço de apoio aos passageiros dos autocarros expresso."
+        },
+        {
+          "headline": "Uma distração ao volante pode custar 1250 euros",
+          "text": "Quem não respeitar as regras de cedência de passagem pode ser sancionado com coimas que chegam aos 1250 euros. A obrigação aplica-se quando se sai de um parque de estacionamento, de uma área de abastecimento ou de qualquer caminho particular."
+        }
+      ]
+    },
+    {
+      "emoji": "🚑",
+      "category": "SEGURANÇA & ACIDENTES",
+      "stories": [
+        {
+          "headline": "Motociclista morre após despiste em Coimbra",
+          "text": "Um homem de 59 anos morreu na noite de domingo, na sequência de um despiste de motociclo na Estrada Nacional 111-1, na zona da Cidreira. O alerta foi dado pelas 20:27. A vítima residia numa localidade próxima do local do acidente."
+        },
+        {
+          "headline": "Homem barricou-se com duas facas e ateou fogo à casa",
+          "text": "Momentos de grande tensão em São Martinho do Bispo: um homem de 53 anos barricou-se em casa armado com duas facas e acabou por provocar um incêndio na habitação. A família conseguiu fugir com uma criança. O indivíduo estaria a atravessar um episódio psicótico."
+        },
+        {
+          "headline": "GNR detém condutor sem carta procurado por homicídio",
+          "text": "Em Braga, a GNR intercetou um holandês de 43 anos que circulava em excesso de velocidade, com uma taxa de álcool no sangue de 1,078 g/l, sem título de condução e com inspeção em atraso. Sobre ele pendia um mandado de detenção internacional por homicídio nos Países Baixos."
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "category": "POLÍTICA",
+      "stories": [
+        {
+          "headline": "Montenegro promete respostas sem 'fantasias'",
+          "text": "Na terceira mensagem de Natal como primeiro-ministro, Luís Montenegro defendeu respostas moderadas, previsíveis e realistas, recusando vender ilusões com medidas populistas que possam afetar as contas públicas."
+        },
+        {
+          "headline": "Guterres afasta regresso à vida pública em Portugal",
+          "text": "O secretário-geral da ONU disse numa entrevista à Lusa que quer recuperar o contacto quotidiano com a família e regressar a Lisboa. António Guterres assumiu que não tenciona voltar à política portuguesa."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & EVENTOS",
+      "stories": [
+        {
+          "headline": "Pedro Abrunhosa traz 'INVERBO' a Coimbra",
+          "text": "Quatro concertos no Convento São Francisco, entre 15 e 17 de janeiro de 2027, numa digressão que cruza canções novas com os clássicos da carreira e reforça a ligação entre música e poesia."
+        },
+        {
+          "headline": "12 grupos invadem a Baixa com o Natal à moda antiga",
+          "text": "O desfile etnográfico ligou o Largo da Portagem à Praça 8 de Maio, com centenas de participantes e cânticos tradicionais. Os chamados 'Cantares ao Menino' foram o momento alto da tarde."
+        },
+        {
+          "headline": "Vila de Xisto de Gondramaz anima Miranda do Corvo",
+          "text": "Entre casas de xisto e luzes de Natal, a aldeia serrana é o pano de fundo de um passeio em família até 6 de janeiro. Na Biblioteca Miguel Torga há também uma exposição de Ricardo Ladeira."
+        }
+      ]
+    },
+    {
+      "emoji": "✈️",
+      "category": "TRANSPORTES & GREVES",
+      "stories": [
+        {
+          "headline": "Greve no handling da Ryanair até ao fim do ano",
+          "text": "Os trabalhadores de assistência em terra estão em greve ao trabalho suplementar desde sexta-feira, com greve total no domingo e na segunda. Acusam a companhia de recusar aumentos salariais acima de 2%, o que pode acarretar atrasos."
+        }
+      ]
+    },
+    {
+      "emoji": "🛒",
+      "category": "CONSUMO",
+      "stories": [
+        {
+          "headline": "Não gostou da prenda? As lojas podem recusar a troca",
+          "text": "Depois do Natal são muitos os consumidores à procura de trocar presentes, mas em Portugal a legislação distingue compras em loja física e online. Nos estabelecimentos físicos, o comerciante não é sempre obrigado a aceitar a devolução."
+        }
+      ]
+    },
+    {
+      "emoji": "🏃",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "A maior prova de trail de sempre em Portugal nasce a partir de Ansião",
+          "text": "De 14 a 21 de fevereiro de 2027, o Terras do Ancião Ultra Trail vai percorrer 500 quilómetros, passando por 73 freguesias de 22 concelhos. A 13.ª edição estreia esta distância, que tem de ser cumprida no limite de uma semana."
+        },
+        {
+          "headline": "António Barbosa após derrota da Briosa: 'Ninguém sai feliz quando não ganha'",
+          "text": "O treinador da Académica reagiu com naturalidade à derrota do fim de semana, admitindo que a equipa tem de melhorar para subir na tabela."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Coimbra entre os distritos com mais intoxicações por monóxido de carbono",
+          "text": "O INEM recebeu este ano 827 chamadas de emergência relacionadas com monóxido de carbono entre 1 de janeiro e 13 de dezembro, envolvendo 840 adultos e 80 crianças. Com o uso intensivo de lareiras e aquecedores no inverno, o risco aumenta."
+        }
+      ]
+    },
+    {
+      "emoji": "🕯️",
+      "category": "OBITUÁRIO",
+      "stories": [
+        {
+          "headline": "Morreu o realizador Carlos Brandão Lucas",
+          "text": "O realizador e antigo jornalista morreu aos 83 anos em Carnaxide, concelho de Oeiras. A notícia foi divulgada pela mulher, Marina Brandão Lucas, e confirmada por amigos da família."
+        }
+      ]
+    }
+  ]
+}
