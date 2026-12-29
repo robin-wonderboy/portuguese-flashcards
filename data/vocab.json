@@ -37938,5 +37938,159 @@
       "example_de": "Der Streik kann Verspätungen an Flughäfen mit sich bringen.",
       "example_en": "The strike may entail airport delays."
     }
+  ],
+  "2026-12-29": [
+    {
+      "pt": "a rajada de vento",
+      "de": "die Windböe",
+      "en": "gust of wind",
+      "example": "São esperadas rajadas de vento até 50 km/h.",
+      "example_de": "Es werden Windböen bis 50 km/h erwartet.",
+      "example_en": "Gusts of up to 50 km/h are expected."
+    },
+    {
+      "pt": "o arrastamento",
+      "de": "das Wegtreiben (ins Meer)",
+      "en": "sweeping away (into the sea)",
+      "example": "Há perigo de arrastamento para o mar.",
+      "example_de": "Es besteht Gefahr, ins Meer gezogen zu werden.",
+      "example_en": "There is a danger of being swept out to sea."
+    },
+    {
+      "pt": "a orla costeira",
+      "de": "die Küstenlinie",
+      "en": "coastline",
+      "example": "Evite passeios junto à orla costeira.",
+      "example_de": "Vermeiden Sie Spaziergänge entlang der Küstenlinie.",
+      "example_en": "Avoid walks along the coastline."
+    },
+    {
+      "pt": "a pista de iniciação",
+      "de": "die Anfängerpiste",
+      "en": "beginner slope",
+      "example": "A pista de iniciação abriu na Serra da Estrela.",
+      "example_de": "Die Anfängerpiste in der Serra da Estrela ist geöffnet.",
+      "example_en": "The beginner slope opened in Serra da Estrela."
+    },
+    {
+      "pt": "o esqui",
+      "de": "der Ski",
+      "en": "ski",
+      "example": "Já pode preparar os esquis para a serra.",
+      "example_de": "Sie können die Ski für das Gebirge vorbereiten.",
+      "example_en": "You can now get your skis ready for the mountains."
+    },
+    {
+      "pt": "cortar a estrada",
+      "de": "die Straße sperren",
+      "en": "to close the road",
+      "example": "A Ponte de Santa Clara vai estar cortada.",
+      "example_de": "Die Ponte de Santa Clara wird gesperrt.",
+      "example_en": "Santa Clara Bridge will be closed."
+    },
+    {
+      "pt": "as finanças equilibradas",
+      "de": "geordnete Finanzen",
+      "en": "balanced finances",
+      "example": "É possível começar 2027 com as finanças mais equilibradas.",
+      "example_de": "Man kann 2027 mit geordneten Finanzen beginnen.",
+      "example_en": "It's possible to start 2027 with more balanced finances."
+    },
+    {
+      "pt": "as compras por impulso",
+      "de": "Impulskäufe",
+      "en": "impulse purchases",
+      "example": "As compras por impulso pesam no orçamento familiar.",
+      "example_de": "Impulskäufe belasten das Familienbudget.",
+      "example_en": "Impulse purchases weigh on the household budget."
+    },
+    {
+      "pt": "os subscritores",
+      "de": "die Abonnenten",
+      "en": "subscribers",
+      "example": "A loja revelou a data aos subscritores.",
+      "example_de": "Der Laden verriet das Datum den Abonnenten.",
+      "example_en": "The store revealed the date to subscribers."
+    },
+    {
+      "pt": "o foco (de infeção)",
+      "de": "der Ausbruchsherd",
+      "en": "outbreak (focus)",
+      "example": "Foram detetados dois novos focos de gripe das aves.",
+      "example_de": "Zwei neue Ausbrüche der Vogelgrippe wurden entdeckt.",
+      "example_en": "Two new bird flu outbreaks were detected."
+    },
+    {
+      "pt": "o desporto de lazer",
+      "de": "die Freizeitsportart",
+      "en": "leisure sport",
+      "example": "Há perigo para atividades desportivas junto ao mar.",
+      "example_de": "Es besteht Gefahr für sportliche Aktivitäten am Meer.",
+      "example_en": "There is danger for sporting activities by the sea."
+    },
+    {
+      "pt": "a agitação do mar",
+      "de": "der Seegang",
+      "en": "rough sea swell",
+      "example": "A agitação do mar obriga a aviso amarelo.",
+      "example_de": "Der Seegang erfordert eine gelbe Warnung.",
+      "example_en": "The rough sea forces a yellow warning."
+    },
+    {
+      "pt": "a ponte sobre o rio",
+      "de": "die Brücke über den Fluss",
+      "en": "bridge over the river",
+      "example": "A nova ponte sobre o Mondego abre em janeiro.",
+      "example_de": "Die neue Brücke über den Mondego öffnet im Januar.",
+      "example_en": "The new bridge over the Mondego opens in January."
+    },
+    {
+      "pt": "apressar-se",
+      "de": "sich beeilen",
+      "en": "to hurry",
+      "example": "Quem quer descer a pista deve apressar-se.",
+      "example_de": "Wer die Piste hinunter will, sollte sich beeilen.",
+      "example_en": "Whoever wants to ski down should hurry."
+    },
+    {
+      "pt": "escasso",
+      "de": "knapp, spärlich",
+      "en": "scarce",
+      "example": "A precipitação será mais escassa em janeiro.",
+      "example_de": "Der Niederschlag wird im Januar spärlicher sein.",
+      "example_en": "Rainfall will be scarcer in January."
+    },
+    {
+      "pt": "antecipado",
+      "de": "vorzeitig, früher als geplant",
+      "en": "early, brought forward",
+      "example": "A abertura da ponte foi antecipada.",
+      "example_de": "Die Brückeneröffnung wurde vorgezogen.",
+      "example_en": "The bridge opening was brought forward."
+    },
+    {
+      "pt": "desnecessário",
+      "de": "unnötig",
+      "en": "unnecessary",
+      "example": "Janeiro é o momento de evitar despesas desnecessárias.",
+      "example_de": "Januar ist der Zeitpunkt, unnötige Ausgaben zu vermeiden.",
+      "example_en": "January is the time to avoid unnecessary expenses."
+    },
+    {
+      "pt": "de cor",
+      "de": "auswendig",
+      "en": "by heart",
+      "example": "Se estudou em Coimbra, sabe de cor o caminho.",
+      "example_de": "Wer in Coimbra studierte, kennt den Weg auswendig.",
+      "example_en": "If you studied in Coimbra, you know the way by heart."
+    },
+    {
+      "pt": "a olho nu",
+      "de": "mit bloßem Auge",
+      "en": "with the naked eye",
+      "example": "A avaria foi visível a olho nu.",
+      "example_de": "Die Panne war mit bloßem Auge sichtbar.",
+      "example_en": "The breakdown was visible to the naked eye."
+    }
   ]
 }
