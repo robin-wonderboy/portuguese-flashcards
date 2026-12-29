@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-29",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🌦️",
+      "category": "METEOROLOGIA & AVISOS",
+      "stories": [
+        {
+          "headline": "O tempo vai mudar em Portugal no início de 2027",
+          "text": "Os primeiros dias do ano serão marcados por chuva, vento e agitação marítima, sobretudo no Norte e Centro, com o dia 2 de janeiro a ser dos mais instáveis. A partir daí a tendência aponta para o regresso do tempo anticiclónico, com temperaturas acima do habitual e precipitação mais escassa. Entre 31 de dezembro e 2 de janeiro são esperadas rajadas de 40 a 50 km/h nas zonas mais expostas."
+        },
+        {
+          "headline": "Mar vai ficar agitado no distrito de Coimbra",
+          "text": "Oito distritos de Portugal continental vão estar na quinta-feira sob aviso amarelo por agitação marítima forte. Em Coimbra o aviso está em vigor entre as 6h e as 18h, com ondas de noroeste de 4 a 5 metros. O IPMA alerta para correntes de retorno e perigo de arrastamento para o mar em atividades junto à orla costeira."
+        }
+      ]
+    },
+    {
+      "emoji": "⛷️",
+      "category": "SERRA & TURISMO",
+      "stories": [
+        {
+          "headline": "Já pode preparar os esquis para a Serra da Estrela",
+          "text": "A época de neve começa esta terça-feira, 29 de dezembro, com a abertura da pista de iniciação. A abertura de novas pistas depende das condições meteorológicas e da neve disponível. Os bilhetes são vendidos exclusivamente online e sem marcação prévia por e-mail a entrada não é garantida."
+        },
+        {
+          "headline": "Passeio em janeiro descobre cogumelos e ouve fado na Pampilhosa da Serra",
+          "text": "Nos dias 16 e 17 de janeiro volta o fascinante mundo dos cogumelos a Pampilhosa da Serra. O passeio combina descoberta de cogumelos, prova de iguarias da região e música, incluindo fado."
+        }
+      ]
+    },
+    {
+      "emoji": "🎉",
+      "category": "PASSAGEM DE ANO",
+      "stories": [
+        {
+          "headline": "Nininho Vaz Maia põe Coimbra a cantar na passagem de ano",
+          "text": "O cantor atua a 30 de dezembro, às 23h30, no Terreiro do Mosteiro de Santa Clara-a-Velha, trazendo a mistura de flamenco e pop contemporânea que marca a sua música. É um dos grandes nomes do Fim de Ano Coimbra 2026."
+        },
+        {
+          "headline": "Atenção: estas ruas vão estar cortadas em Coimbra",
+          "text": "Os primeiros cortes de trânsito começam às 20h de 31 de dezembro. A Ponte de Santa Clara e a Avenida Emídio Navarro fecham entre as 23h e a 1h de 1 de janeiro, devido ao espetáculo de fogo de artifício sobre o Mondego."
+        },
+        {
+          "headline": "Condeixa e Aveiro preparam o Fim de Ano",
+          "text": "Condeixa-a-Nova tem festa de entrada livre com música, DJ e fogo de artifício. A Câmara de Aveiro disponibiliza novos espaços de estacionamento para facilitar o acesso à festa."
+        },
+        {
+          "headline": "Há música de Natal (e é grátis) esta terça em Coimbra",
+          "text": "Esta terça-feira, às 20h30, os Arautos do Evangelho atuam na Igreja da Rainha Santa Isabel, no Mosteiro de Santa Clara-a-Nova. Durante cerca de uma hora há cânticos natalícios com coro e conjunto instrumental."
+        }
+      ]
+    },
+    {
+      "emoji": "🛣️",
+      "category": "SEGURANÇA RODOVIÁRIA",
+      "stories": [
+        {
+          "headline": "15 mortos em dez dias: ministro fala em \"guerra civil\" nas estradas",
+          "text": "O ministro da Administração Interna diz que a sinistralidade rodoviária continua \"dramaticamente elevada\" e que \"temos uma guerra civil porque as pessoas não respeitam as regras mínimas\". O Governo promete reforçar prevenção, fiscalização e repressão, com novidades nos próximos dias."
+        },
+        {
+          "headline": "PSP apanha homem com 4,36 g/l de álcool em Pombal",
+          "text": "Um homem de 47 anos foi detido pela PSP em Pombal depois de conduzir com uma taxa nove vezes acima do limite legal. Estava num estado preocupante e os agentes acabaram por levá-lo até casa."
+        },
+        {
+          "headline": "Violenta colisão no IC2 mata casal de avós",
+          "text": "Manuel Carvalho, de 68 anos, e Maria Teresa Pires Pereira Carvalho, de 69, morreram numa colisão violenta no IC2. Vão ser sepultados juntos na véspera de Ano Novo."
+        },
+        {
+          "headline": "Nova ponte sobre o Mondego abre no primeiro sábado de 2027",
+          "text": "A Ponte EuroVelo, que liga Vila Verde e Alqueidão na Figueira da Foz, abre à circulação a 2 de janeiro, a partir das 15h30. A Câmara Municipal confirma que a infraestrutura pode ser usada logo no início do ano."
+        },
+        {
+          "headline": "Material de reportagem apreendido ao repórter da CMTV continua por devolver",
+          "text": "O equipamento de trabalho apreendido ao repórter de imagem João Beirão continua por devolver, apesar das promessas do Ministério Público."
+        }
+      ]
+    },
+    {
+      "emoji": "🏠",
+      "category": "HABITAÇÃO & ECONOMIA",
+      "stories": [
+        {
+          "headline": "Arrendar casa em Coimbra ficou mais barato e os preços estão a cair",
+          "text": "Os preços das casas para arrendar em Portugal subiram 6,1% em setembro face ao ano anterior, no terceiro mês consecutivo de subidas. Em Coimbra, porém, os preços estão a descer e há dois concelhos do distrito onde as casas estão mais baratas, um deles com uma queda de 6%."
+        },
+        {
+          "headline": "Leiria investe 22,7 ME em 118 habitações para renda acessível",
+          "text": "A Câmara de Leiria aprovou o lançamento de um concurso público internacional para a construção de 118 habitações de renda acessível."
+        },
+        {
+          "headline": "Renasceu das cinzas, recebeu 2,7 milhões e agora cai na insolvência",
+          "text": "O Tribunal de Aveiro declarou a insolvência da Unibike, empresa de pintura e montagem de bicicletas elétricas para marcas internacionais."
+        },
+        {
+          "headline": "5 despesas que pode evitar logo nos primeiros dias de 2027",
+          "text": "Depois dos gastos do Natal, janeiro é o momento ideal para rever hábitos: cancelar subscrições que já não usa, travar compras por impulso e evitar despesas desnecessárias. Com mudanças simples dá para começar 2027 com as finanças mais equilibradas."
+        },
+        {
+          "headline": "Ilarina já não vai perder a casa onde vive há 64 anos",
+          "text": "A mulher de 90 anos que estava em risco de despejo já tem solução e vai poder continuar no apartamento, na Estrela, em Lisboa. O senhorio deverá avançar com um novo acordo de arrendamento."
+        }
+      ]
+    },
+    {
+      "emoji": "🚌",
+      "category": "TRANSPORTES",
+      "stories": [
+        {
+          "headline": "Passageiros retirados pelo canal após avaria no Metro Mondego",
+          "text": "Uma avaria num veículo do Metro Mondego, na zona da Tremoa no sentido de Coimbra, obrigou à retirada de passageiros pelo canal de evacuação. A circulação está interrompida."
+        },
+        {
+          "headline": "Autocarros dos SMTUC falham menos viagens e chegam mais a horas",
+          "text": "Os transportes urbanos de Coimbra registam uma melhoria nos indicadores de pontualidade e de viagens realizadas."
+        },
+        {
+          "headline": "Quiosques devolutos sob o IC2 voltam a concurso em Coimbra",
+          "text": "Os quiosques vazios debaixo do IC2 vão voltar a ser postos a concurso pela autarquia."
+        }
+      ]
+    },
+    {
+      "emoji": "🎮",
+      "category": "CIDADE & CULTURA",
+      "stories": [
+        {
+          "headline": "Coimbra transforma-se num jogo e só precisa de um computador",
+          "text": "O Coimbra City tem mais de 40 missões espalhadas pela Baixa, Alta e Praça da República, cheias de referências que só quem conhece a cidade vai apanhar, além de modo multijogador. O jogo é gratuito e corre diretamente no navegador, sem instalar nada. É um projeto da Vértice Studio inspirado na vida de estudante."
+        },
+        {
+          "headline": "Vai passar o ano novo em Aveiro? Há novos locais onde pode deixar o carro",
+          "text": "A Câmara de Aveiro vai disponibilizar novos espaços de estacionamento na noite de Passagem de Ano."
+        },
+        {
+          "headline": "Filarmónica da Abrunheira enche auditório no Concerto de Natal",
+          "text": "A Filarmónica Instrução e Recreio de Abrunheira, de Montemor-o-Velho, encheu o auditório no concerto de 26 de dezembro."
+        },
+        {
+          "headline": "Tony Carreira e a terra onde \"o tempo passa mais devagar\"",
+          "text": "O cantor voltou a recordar o cantinho onde cresceu, com as memórias da terra bem presentes na sua vida."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "ENSINO & CIÊNCIA",
+      "stories": [
+        {
+          "headline": "UPCoimbra lidera projeto que capacitou mulheres para criar negócios sociais",
+          "text": "A Universidade Politécnica de Coimbra coordenou um projeto internacional que capacitou jovens mulheres de Angola, Cabo Verde e Moçambique para criar negócios sociais."
+        },
+        {
+          "headline": "Investigadores da UC com mais de 20 anos de vínculos precários",
+          "text": "Há investigadores na Universidade de Coimbra que somam mais de duas décadas de contratos precários, denunciando a instabilidade na carreira científica."
+        }
+      ]
+    },
+    {
+      "emoji": "⚖️",
+      "category": "JUSTIÇA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Homem de 33 anos detido por violar e agredir a companheira durante meses",
+          "text": "A Polícia Judiciária deteve em Lisboa um homem suspeito de violação agravada e violência doméstica. A vítima temia pela vida e pela filha menor."
+        },
+        {
+          "headline": "Idoso desaparecido encontrado a dormir num banco num pinhal",
+          "text": "Um homem de 83 anos desaparecido desde a tarde de 26 de dezembro foi localizado durante a noite num pinhal nas Caldas da Rainha, a dormir num banco."
+        },
+        {
+          "headline": "PJ cria equipas de prevenção e análise para o cibercrime",
+          "text": "A Unidade Nacional de Combate ao Cibercrime da Polícia Judiciária criou duas novas equipas dedicadas à prevenção e análise, incluindo pornografia de menores."
+        }
+      ]
+    },
+    {
+      "emoji": "⚠️",
+      "category": "SAÚDE & ANIMAIS",
+      "stories": [
+        {
+          "headline": "Gripe das aves volta em força: mais de 100 mil animais infetados",
+          "text": "Foram detetados dois novos focos em Ferreira do Zêzere, no distrito de Santarém, com quase 110 mil animais infetados em explorações de Areias e Pias. Os dados são da DGAV."
+        },
+        {
+          "headline": "Pode estar a ser filmado sem saber: CNPD avisa sobre óculos inteligentes",
+          "text": "A Comissão Nacional de Proteção de Dados alertou para os problemas de privacidade causados por óculos inteligentes que gravam sem que os outros saibam."
+        },
+        {
+          "headline": "INEM aumenta financiamento das ambulâncias dos bombeiros para o dobro",
+          "text": "A Liga dos Bombeiros Portugueses e a Cruz Vermelha Portuguesa dizem que os acordos assinados com o INEM permitirão melhorar o socorro pré-hospitalar."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "FC Porto vence Nacional e coloca mais pressão no dérbi",
+          "text": "O FC Porto venceu em casa o Nacional por 3-1, em jogo da 16.ª jornada da I Liga."
+        },
+        {
+          "headline": "Vitinha, Félix e Ronaldo entre os vencedores dos Globe Soccer Awards",
+          "text": "Os futebolistas portugueses estiveram entre os vencedores da 17.ª edição dos Globe Soccer Awards, no Dubai. Ronaldo disse que o golo 1000 será a maior conquista da carreira."
+        },
+        {
+          "headline": "Jorge Jesus vai ser homenageado na \"final four\" da Taça da Liga",
+          "text": "O atual selecionador português, recordista e seis vezes vencedor da Taça da Liga, vai receber uma homenagem durante a competição."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "MUNDO",
+      "stories": [
+        {
+          "headline": "México, Brasil e Canadá pedem contenção após ataques a Cuba dos EUA",
+          "text": "Os governos dos três países apelaram ao \"pleno respeito pela soberania\" de Cuba. O Presidente cubano afirma que Havana \"nunca atacará\" os Estados Unidos."
+        },
+        {
+          "headline": "Austrália em alerta máximo para incêndios devido à vaga de calor",
+          "text": "As autoridades australianas declararam alerta máximo de incêndios florestais em várias regiões do sul do país devido à vaga de calor."
+        },
+        {
+          "headline": "Brasil em alerta máximo: onda de calor vai atingir 2.387 cidades",
+          "text": "Uma onda de calor de \"grande perigo\" vai atingir 2.387 cidades brasileiras, numa área que abrange 15 estados."
+        }
+      ]
+    }
+  ]
+}
