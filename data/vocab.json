@@ -38092,5 +38092,183 @@
       "example_de": "Die Panne war mit bloßem Auge sichtbar.",
       "example_en": "The breakdown was visible to the naked eye."
     }
+  ],
+  "2026-12-30": [
+    {
+      "pt": "a badalada",
+      "de": "der Glockenschlag",
+      "en": "the chime / bell toll",
+      "example": "Depois das doze badaladas, come-se as passas.",
+      "example_de": "Nach den zwölf Glockenschlägen isst man die Rosinen.",
+      "example_en": "After the twelve chimes, you eat the raisins."
+    },
+    {
+      "pt": "a passa",
+      "de": "die Rosine",
+      "en": "the raisin",
+      "example": "Cumpre-se o ritual de comer doze passas à meia-noite.",
+      "example_de": "Man befolgt das Ritual, um Mitternacht zwölf Rosinen zu essen.",
+      "example_en": "You follow the ritual of eating twelve raisins at midnight."
+    },
+    {
+      "pt": "o cortesão",
+      "de": "der Höfling",
+      "en": "the courtier",
+      "example": "Um cortesão lançou suspeitas sobre a rainha.",
+      "example_de": "Ein Höfling erhob Verdacht gegen die Königin.",
+      "example_en": "A courtier cast suspicion on the queen."
+    },
+    {
+      "pt": "ressarcir",
+      "de": "entschädigen",
+      "en": "to compensate",
+      "example": "O município ainda não foi ressarcido pelos danos.",
+      "example_de": "Die Gemeinde wurde für die Schäden noch nicht entschädigt.",
+      "example_en": "The municipality has not yet been compensated for the damage."
+    },
+    {
+      "pt": "esterilizar",
+      "de": "sterilisieren",
+      "en": "to sterilise",
+      "example": "O apoio serve para esterilizar cães e gatos.",
+      "example_de": "Die Unterstützung dient der Sterilisation von Hunden und Katzen.",
+      "example_en": "The support is for sterilising dogs and cats."
+    },
+    {
+      "pt": "fazer questão de",
+      "de": "Wert darauf legen",
+      "en": "to insist on / make a point of",
+      "example": "Faz questão de cumprir o ritual todos os anos.",
+      "example_de": "Sie legt jedes Jahr Wert darauf, das Ritual einzuhalten.",
+      "example_en": "She makes a point of keeping the ritual every year."
+    },
+    {
+      "pt": "largar o leme",
+      "de": "das Steuer aus der Hand geben",
+      "en": "to let go of the helm (give up control)",
+      "example": "Montenegro não larga o leme do Governo.",
+      "example_de": "Montenegro gibt das Steuer der Regierung nicht aus der Hand.",
+      "example_en": "Montenegro will not let go of the helm of government."
+    },
+    {
+      "pt": "trepar",
+      "de": "hochklettern",
+      "en": "to climb up",
+      "example": "Trepou pela fachada para entrar.",
+      "example_de": "Er kletterte die Fassade hinauf, um hineinzukommen.",
+      "example_en": "He climbed up the facade to get in."
+    },
+    {
+      "pt": "a sobrinha-neta",
+      "de": "die Großnichte",
+      "en": "the great-niece",
+      "example": "Dedica a música à sobrinha-neta.",
+      "example_de": "Er widmet das Lied seiner Großnichte.",
+      "example_en": "He dedicates the song to his great-niece."
+    },
+    {
+      "pt": "a superlotação",
+      "de": "die Überfüllung",
+      "en": "the overcrowding",
+      "example": "A superlotação do hospital agravou-se.",
+      "example_de": "Die Überfüllung des Krankenhauses verschlimmerte sich.",
+      "example_en": "The hospital's overcrowding worsened."
+    },
+    {
+      "pt": "a chuva fraca",
+      "de": "der leichte Regen",
+      "en": "light rain",
+      "example": "Prevê-se chuva fraca para quinta-feira.",
+      "example_de": "Für Donnerstag ist leichter Regen vorhergesagt.",
+      "example_en": "Light rain is forecast for Thursday."
+    },
+    {
+      "pt": "o voto de pesar",
+      "de": "die Beileidsbekundung",
+      "en": "the vote of condolence",
+      "example": "O executivo aprovou um voto de pesar.",
+      "example_de": "Der Stadtrat billigte eine Beileidsbekundung.",
+      "example_en": "The council approved a vote of condolence."
+    },
+    {
+      "pt": "o toque de recolher",
+      "de": "die Ausgangssperre",
+      "en": "the curfew",
+      "example": "Foi decretado um toque de recolher em Havana.",
+      "example_de": "In Havanna wurde eine Ausgangssperre verhängt.",
+      "example_en": "A curfew was imposed in Havana."
+    },
+    {
+      "pt": "a vaga de frio",
+      "de": "die Kältewelle",
+      "en": "the cold snap",
+      "example": "Uma vaga de frio chega na quinta-feira.",
+      "example_de": "Am Donnerstag kommt eine Kältewelle.",
+      "example_en": "A cold snap arrives on Thursday."
+    },
+    {
+      "pt": "o destacamento",
+      "de": "die Einheit / Abordnung",
+      "en": "the detachment",
+      "example": "Um destacamento da GNR reforçou a fiscalização.",
+      "example_de": "Eine Einheit der GNR verstärkte die Kontrollen.",
+      "example_en": "A GNR detachment reinforced the checks."
+    },
+    {
+      "pt": "o hambúrguer",
+      "de": "der Burger",
+      "en": "the burger",
+      "example": "Os hambúrgueres são de comer e chorar por mais.",
+      "example_de": "Die Burger sind so gut, dass man mehr will.",
+      "example_en": "The burgers are so good you want more."
+    },
+    {
+      "pt": "a gelataria",
+      "de": "die Eisdiele",
+      "en": "the ice-cream parlour",
+      "example": "A gelataria começou numa bicicleta.",
+      "example_de": "Die Eisdiele begann mit einem Fahrrad.",
+      "example_en": "The ice-cream parlour started on a bicycle."
+    },
+    {
+      "pt": "o sanatório",
+      "de": "die Lungenheilstätte",
+      "en": "the sanatorium",
+      "example": "Foi um sanatório para tratar a tuberculose.",
+      "example_de": "Es war eine Lungenheilstätte zur Behandlung der Tuberkulose.",
+      "example_en": "It was a sanatorium for treating tuberculosis."
+    },
+    {
+      "pt": "tratar",
+      "de": "behandeln",
+      "en": "to treat",
+      "example": "O sanatório servia para tratar a tuberculose.",
+      "example_de": "Die Heilstätte diente zur Behandlung der Tuberkulose.",
+      "example_en": "The sanatorium served to treat tuberculosis."
+    },
+    {
+      "pt": "a promulgação",
+      "de": "die Ausfertigung / Verkündung",
+      "en": "the promulgation",
+      "example": "O Presidente promulgou a alteração ao regime.",
+      "example_de": "Der Präsident fertigte die Änderung des Regimes aus.",
+      "example_en": "The President promulgated the amendment."
+    },
+    {
+      "pt": "o abono de família",
+      "de": "das Kindergeld",
+      "en": "the child benefit",
+      "example": "O abono de família é pago na quarta-feira.",
+      "example_de": "Das Kindergeld wird am Mittwoch ausgezahlt.",
+      "example_en": "The child benefit is paid on Wednesday."
+    },
+    {
+      "pt": "o marégrafo",
+      "de": "der Gezeitenmesser",
+      "en": "the tide gauge",
+      "example": "O marégrafo registou um nível elevado.",
+      "example_de": "Der Gezeitenmesser verzeichnete einen hohen Stand.",
+      "example_en": "The tide gauge recorded a high level."
+    }
   ]
 }
