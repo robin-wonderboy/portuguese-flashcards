@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-30",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🌧️",
+      "category": "METEOROLOGIA & ANO NOVO",
+      "stories": [
+        {
+          "headline": "2027 chega com um «cheirinho» a inverno",
+          "text": "O IPMA prevê para quinta e sexta-feira descida das temperaturas, chuva fraca e agitação marítima forte. A chegada do novo ano vai ser fria e molhada em quase todo o continente."
+        },
+        {
+          "headline": "Primeiro banho do ano cancelado em Espinho",
+          "text": "A Câmara de Espinho cancelou o banho de Ano Novo, previsto para sexta-feira, por falta de condições de segurança. A forte agitação marítima levou o município a não arriscar."
+        },
+        {
+          "headline": "Banho do Ano em Ílhavo muda para a Praia Velha",
+          "text": "A organização do tradicional banho na praia da Barra decidiu alterar o local devido ao agravamento da agitação marítima previsto para o primeiro dia do ano."
+        },
+        {
+          "headline": "Figueira da Foz deixa alerta para o Ano Novo",
+          "text": "A Proteção Civil Municipal avisa para a forte agitação marítima prevista para a costa durante o período de Ano Novo. O aviso surge depois dos alertas laranja e amarelo do IPMA."
+        },
+        {
+          "headline": "Rituais antes das 12 badaladas",
+          "text": "As passas, as malas à porta, as cores da roupa interior: as superstições de passagem de ano regressam. Muitas famílias fazem questão de cumprir as tradições à meia-noite."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "SINISTRALIDADE & ESTRADAS",
+      "stories": [
+        {
+          "headline": "15 mortos em dez dias: ministro fala em «guerra civil» nas estradas",
+          "text": "O ministro da Administração Interna admite que a sinistralidade rodoviária continua «dramaticamente elevada». Promete reforço da prevenção, da fiscalização e da repressão, com novidades nos próximos dias."
+        },
+        {
+          "headline": "Camões chocam de frente no IC2 e deixam dois homens encarcerados",
+          "text": "Dois homens ficaram gravemente feridos numa colisão frontal entre veículos pesados de mercadorias, em Vale de Óbidos, no concelho de Rio Maior. Foi chamado o helicóptero do INEM."
+        },
+        {
+          "headline": "Nova idade para tirar a carta de condução",
+          "text": "O Conselho Europeu propôs alterar a idade mínima para conduzir automóveis ligeiros. A partir dos 17 anos, os jovens poderão conduzir sob condições rigorosas."
+        },
+        {
+          "headline": "Nunca admita isto numa operação STOP",
+          "text": "«Sabe por que foi mandado parar?» é a pergunta clássica das autoridades. Responder mal pode tramar os condutores numa fiscalização."
+        }
+      ]
+    },
+    {
+      "emoji": "💰",
+      "category": "ECONOMIA & SOCIEDADE",
+      "stories": [
+        {
+          "headline": "Prestação Social Única começa a ser paga a 1 de janeiro",
+          "text": "A PSU agrega 13 apoios sociais não contributivos e arranca sem alterações aprovadas pelo Parlamento. A discussão das propostas de alteração foi adiada sem nova data."
+        },
+        {
+          "headline": "Suplemento extraordinário do abono de família pago na quarta-feira",
+          "text": "O suplemento de 100% do abono de família, equivalente ao pagamento em dobro de dezembro, chega a mais de um milhão de beneficiários. Foi anunciado pelo primeiro-ministro a 16 de dezembro."
+        },
+        {
+          "headline": "Socigene da Lousã compra duas empresas espanholas",
+          "text": "O grupo português de produtos de papel passa a faturar 170 milhões de euros por ano e duplica o número de trabalhadores. O objetivo é reforçar a presença em mercados estrangeiros."
+        },
+        {
+          "headline": "Montenegro não larga o leme do Governo",
+          "text": "Luís Montenegro vai continuar em funções entre o Natal e o Ano Novo, sem férias nem substituto. Mantém-se no cargo desde 3 de janeiro deste ano."
+        }
+      ]
+    },
+    {
+      "emoji": "🏥",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Hospital da Luz de Coimbra de luto pela morte de médica na véspera de Natal",
+          "text": "A médica Helena, diretora clínica do Hospital do Mar, morreu na véspera de Natal. A instituição lamentou a perda e recordou o seu percurso profissional."
+        },
+        {
+          "headline": "Presidente promulga alteração ao regime dos médicos tarefeiros",
+          "text": "A alteração legislativa ao regime dos médicos tarefeiros foi promulgada pelo Presidente da República. A medida pretende dar mais estabilidade aos serviços."
+        },
+        {
+          "headline": "Portugal registou 63.542 novos casos de cancro em 2023",
+          "text": "Os dados colocam o cancro entre as principais causas de mortalidade no país. O rastreio e o diagnóstico precoce continuam a ser as armas principais."
+        },
+        {
+          "headline": "Gripe das aves volta em força",
+          "text": "Mais de 100 mil animais foram infetados em dois novos focos. As autoridades sanitárias mantêm a vigilância sobre as explorações avícolas."
+        }
+      ]
+    },
+    {
+      "emoji": "💻",
+      "category": "TECNOLOGIA & CIBERCRIME",
+      "stories": [
+        {
+          "headline": "Pirata informático rouba código de modelos avançados de IA da Google",
+          "text": "A Google revelou que um intruso copiou o código dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon. O acesso terá sido obtido através das credenciais de um funcionário."
+        },
+        {
+          "headline": "Um em cada três inquéritos de cibercrime abertos em dezembro",
+          "text": "A Unidade Nacional de Combate ao Cibercrime registou 242 inquéritos este ano, 76 deles em dezembro. Os ataques informáticos estão a aumentar de forma clara."
+        },
+        {
+          "headline": "Diretor de IA da Meta pede desculpa por chamar «atrasados mentais» aos humanos",
+          "text": "Alexandr Wang veio a público pedir desculpa pelas declarações. O episódio reacendeu o debate sobre a linguagem dos responsáveis de IA."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "UNIVERSIDADE & CENTRO",
+      "stories": [
+        {
+          "headline": "Universidade de Coimbra desenvolve tecnologia para adultos com autismo",
+          "text": "A tecnologia da UC vai ser testada num ensaio clínico europeu. O objetivo é reduzir o sofrimento sensorial em adultos autistas."
+        },
+        {
+          "headline": "Politécnico de Coimbra lidera projeto que capacitou mulheres para negócios sociais",
+          "text": "O projeto internacional apoiou a criação de negócios com impacto social. A iniciativa envolveu parceiros de vários países."
+        },
+        {
+          "headline": "Guarda chora a morte de Maria Clara, de 8 anos",
+          "text": "O executivo municipal aprovou por unanimidade um voto de pesar pela morte da menina, que lutava contra a leucemia."
+        },
+        {
+          "headline": "Assembleia de Cinfães exige pagamento por danos das intempéries",
+          "text": "A Assembleia Municipal aprovou duas moções por unanimidade. Uma delas exige ao Governo o pagamento pelos «danos avultados» de fevereiro, ainda não ressarcidos."
+        },
+        {
+          "headline": "Gala distingue dez personalidades em Oliveira de Azeméis",
+          "text": "A primeira edição da Gala +OAZ realiza-se a 5 de janeiro no Teatro Municipal. Vai distinguir percursos de mérito em Cultura, Desporto, Diáspora, Educação e Empresário."
+        },
+        {
+          "headline": "Sertã volta a receber o Ecomercado em janeiro",
+          "text": "A primeira edição do ano é a 2 de janeiro, das 9h00 às 17h00, no Mercado Municipal. Ao longo de 2027 haverá 12 edições dedicadas a produtos locais e consumo sustentável."
+        }
+      ]
+    },
+    {
+      "emoji": "🍔",
+      "category": "SABORES & HISTÓRIA",
+      "stories": [
+        {
+          "headline": "Deixou tudo para abrir restaurante em Montemor-o-Velho — e hoje há fila à porta",
+          "text": "João Branco abriu o Medusa com um antigo colega de cozinha para ter liberdade de criar. Os hambúrgueres fazem sucesso e o restaurante tornou-se paragem obrigatória."
+        },
+        {
+          "headline": "Este casal de Arganil começou numa bicicleta",
+          "text": "O projeto Tio Albertini nasceu da experiência de Sandra Domingos e Alberto Lages na Alemanha. Hoje a gelataria tem segredos que só os dois conhecem."
+        },
+        {
+          "headline": "Já foi sanatório para tratar a tuberculose, hoje é hotel de luxo na Serra da Estrela",
+          "text": "O edifício recebeu trabalhadores dos caminhos de ferro que precisavam de tratamentos prolongados. Hoje é destino de quem quer descansar na montanha."
+        }
+      ]
+    },
+    {
+      "emoji": "💶",
+      "category": "PODER & POLÍTICA",
+      "stories": [
+        {
+          "headline": "Bloco de Esquerda exige «palavra clara» sobre ataque dos EUA a Cuba",
+          "text": "Os partidos portugueses reagiram ao ataque norte-americano. José Luís Carneiro manifestou «muita preocupação» com a escalada."
+        },
+        {
+          "headline": "Havana acusa EUA de pôr em causa segurança regional",
+          "text": "O representante cubano na ONU acusou Washington de «comprometer gravemente a segurança». Os EUA aconselharam os cidadãos em Havana a permanecer em casa."
+        },
+        {
+          "headline": "Caso «Prestige» encerrado 25 anos depois",
+          "text": "Um acordo extrajudicial confidencial entre Espanha, França e a seguradora fecha o processo. O desastre de 2002 atingiu a Galiza e as águas francesas."
+        }
+      ]
+    },
+    {
+      "emoji": "⚽",
+      "category": "DESPORTO",
+      "stories": [
+        {
+          "headline": "Leões caem na Luz: Benfica vence dérbi por 3-1",
+          "text": "O Benfica ganhou ao Sporting na 16.ª jornada da I Liga e fica a três pontos do FC Porto. O dérbi lisboeta ficou marcado por incidentes antes do apito inicial."
+        },
+        {
+          "headline": "Vitinha, Félix e Ronaldo entre os vencedores dos Globe Soccer Awards",
+          "text": "Os três portugueses foram distinguidos numa cerimónia em que o futebol português esteve em destaque."
+        },
+        {
+          "headline": "Mira recebe a primeira meia maratona",
+          "text": "Já há data e as inscrições estão abertas para a prova inédita em Mira. A organização espera forte adesão da região."
+        }
+      ]
+    },
+    {
+      "emoji": "🐾",
+      "category": "LOCAL",
+      "stories": [
+        {
+          "headline": "Mealhada dá 3 mil euros para esterilizar cães e gatos",
+          "text": "O programa apoia residentes com comparticipações entre 40 e 100 euros por animal. Vigorará até 30 de abril de 2027, com exigências de vacinação e registo no SIAC."
+        },
+        {
+          "headline": "Cantanhede e Praia da Tocha preparam a passagem de ano",
+          "text": "Há música, animação e fogo de artifício nos dois locais do concelho. No centro de Cantanhede a festa começa às 22h30 na Praça Marquês de Marialva."
+        },
+        {
+          "headline": "Jovem pagem escapou por um triz à morte por parar para ouvir missa",
+          "text": "A lenda coimbrã conta que a Rainha Santa Isabel tinha ao seu serviço um pagem trazido de Espanha. Uma ida à missa terá salvado o jovem de uma morte por ordem de D. Dinis."
+        }
+      ]
+    }
+  ]
+}
