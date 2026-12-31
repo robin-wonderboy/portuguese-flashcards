@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-31",
+  "source": "noticiasdecoimbra.pt",
+  "sections": [
+    {
+      "emoji": "🌊",
+      "category": "PASSAGEM DE ANO NA REGIÃO",
+      "stories": [
+        {
+          "headline": "Esqueça o primeiro mergulho do ano: mar perigoso cancela tradição na Figueira da Foz",
+          "text": "O tradicional primeiro banho do ano foi cancelado na Figueira da Foz devido ao agravamento da agitação marítima previsto para 31 de dezembro e 1 de janeiro. A decisão foi comunicada pelo Município, por indicação da Capitania do Porto. O IPMA aponta para ondas de noroeste superiores a quatro metros, e as autoridades pedem que ninguém se aproxime da linha de costa, dos molhes e dos esporões."
+        },
+        {
+          "headline": "Coimbra vai começar 2027 com Diogo Piçarra",
+          "text": "O cantor sobe ao palco às 00h15, já depois das doze badaladas, para um concerto que promete pôr milhares de vozes a cantar em conjunto. Há músicas que convém ter na ponta da língua: «Trevo (Tu)», «Paraíso» e outros êxitos do artista."
+        },
+        {
+          "headline": "Vieram de França para passar o Ano Novo em Coimbra e já não querem regressar",
+          "text": "Três portugueses residentes em França escolheram a cidade para celebrar a entrada em 2027 e assistir aos concertos das festas de fim de ano. Gladys, que nasceu em França mas tem raízes familiares em Coimbra, regressa sempre que pode para matar saudades."
+        },
+        {
+          "headline": "Mira já tem datas para o Carnaval de 2027",
+          "text": "A festa vai decorrer nos dias 5, 7 e 9 de fevereiro, com iniciativas em Mira e na Praia de Mira. O programa arranca com o desfile das escolas e das IPSS, e termina na terça-feira de Carnaval com mais um desfile."
+        },
+        {
+          "headline": "Fundão recebe 2027 com festa gratuita e fogo de artifício",
+          "text": "A celebração começa às 22h00 no Pavilhão Multiusos, com a atuação do DJ Mike Sebastian. À meia-noite, a chegada do novo ano será assinalada com um espetáculo de fogo-de-artifício na Praça Amália Rodrigues."
+        },
+        {
+          "headline": "Quer começar 2027 na natureza? Entrada na Mata do Bussaco é gratuita",
+          "text": "A entrada na Mata Nacional do Bussaco vai ser gratuita esta sexta-feira, 1 de janeiro. A iniciativa da Fundação assinala o Ano Novo e serve de agradecimento a quem visitou o espaço ao longo de 2026, um ano que a Fundação descreve como «o melhor de sempre», com crescimento de 17%."
+        }
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "category": "METEOROLOGIA",
+      "stories": [
+        {
+          "headline": "Chuva, frio e forte agitação marítima no primeiro dia do ano",
+          "text": "O IPMA prevê para quinta e sexta-feira descida das temperaturas, chuva fraca e agitação marítima forte. Sete distritos do litoral, entre Viana do Castelo e Lisboa, vão estar com aviso laranja durante determinadas horas. O estado do tempo será influenciado até domingo por um anticiclone nos Açores, com variações na sua posição."
+        },
+        {
+          "headline": "Uma nova depressão está a chegar a Portugal",
+          "text": "Os primeiros dias do ano podem ser piores do que estava à espera, com uma nova depressão a caminho do continente. Prepare o chapéu de chuva para a entrada em 2027."
+        }
+      ]
+    },
+    {
+      "emoji": "💶",
+      "category": "ECONOMIA & TRABALHO",
+      "stories": [
+        {
+          "headline": "Salário mínimo sobe para 970 euros em 2027",
+          "text": "O Presidente da República, António José Seguro, promulgou o diploma do Governo que aumenta o salário mínimo para 970 euros em 2027 e outro que sobe o salário mais baixo na Administração Pública. O Orçamento do Estado para 2027 prevê que os vencimentos até 970 euros fiquem isentos de IRS, com o «mínimo de existência» a subir para 13.580 euros."
+        },
+        {
+          "headline": "Pagamentos aos agricultores e pescadores atingem recorde de 2.200 milhões em 2026",
+          "text": "Os apoios pagos ao setor atingiram um valor sem precedentes este ano, num sinal do peso dos fundos europeus na região Centro."
+        },
+        {
+          "headline": "E-Redes propõe reforço de 106 milhões no investimento na rede elétrica",
+          "text": "A distribuidora quer investir mais na rede, numa altura em que a eletrificação de tudo, do carro à cozinha, pressiona a infraestrutura."
+        },
+        {
+          "headline": "Ainda vai a tempo de preparar a mesa de Ano Novo",
+          "text": "Estes são os produtos mais procurados em Coimbra nas vésperas da passagem de ano, do bacalhau ao espumante."
+        }
+      ]
+    },
+    {
+      "emoji": "🚗",
+      "category": "MOBILIDADE & ESTRADAS",
+      "stories": [
+        {
+          "headline": "15 mortos em dez dias: ministro fala em «guerra civil» nas estradas",
+          "text": "O ministro da Administração Interna afirmou que os números da sinistralidade rodoviária continuam a ser «dramaticamente elevados». «Temos uma guerra civil porque as pessoas não respeitam aquilo que são as regras mínimas», disse, garantindo que o Governo vai reforçar a prevenção, a fiscalização e a repressão."
+        },
+        {
+          "headline": "Português prefere pagar multa de 30 euros a gastar 200 no carro",
+          "text": "Durante uma operação STOP em direto na RTP1, um automobilista explicou, sem rodeios, que tinha feito as contas: substituir o farol em falta custaria cerca de 200 euros, enquanto a coima seria de apenas 30. Concluiu que a multa acabava por ser a opção mais económica."
+        },
+        {
+          "headline": "Foi apanhado a 170 km/h e explicou à polícia que estava a limpar o filtro de partículas",
+          "text": "A desculpa não convenceu os agentes. O condutor foi intercetado em excesso de velocidade e vai ter de explicar a história em tribunal."
+        },
+        {
+          "headline": "Nunca admita isto numa operação stop",
+          "text": "Há uma pergunta clássica das autoridades que pode «tramar» os condutores. Vale a pena saber como responder sem se comprometer."
+        },
+        {
+          "headline": "Afinal, qual é a nova idade para tirar a carta de condução?",
+          "text": "Veja o que muda e a condição rigorosa para conduzir depois de tirar a carta."
+        }
+      ]
+    },
+    {
+      "emoji": "🚨",
+      "category": "SEGURANÇA & CRIME",
+      "stories": [
+        {
+          "headline": "Bateu com o carro, discutiu, foi a casa buscar uma faca e voltou para o pior",
+          "text": "Um homem de 38 anos ficou ferido na cabeça na sequência de uma agressão ocorrida esta quarta-feira junto ao bairro de Aldoar, no Porto. Depois do embate, envolveu-se numa discussão com o condutor de uma das viaturas, voltou a casa para ir buscar uma faca para se defender e acabou novamente atacado, com ferimentos na cabeça."
+        },
+        {
+          "headline": "Polícia de folga entra em casa a arder e salva mulher caída no chão",
+          "text": "Um polícia da PSP que estava de folga salvou uma mulher de uma casa em chamas na Póvoa de Santa Iria. Apercebeu-se do incêndio quando passava no local e entrou na habitação, onde encontrou a moradora caída e sem forças para sair. Depois de a retirar, voltou a entrar para afastar o proprietário, que também tentava combater o fogo."
+        },
+        {
+          "headline": "PSP apanha homem com droga escondida nas sapatilhas e nas canadianas",
+          "text": "Um homem de 24 anos foi detido na Baixa de Coimbra, na Rua da Louça, por suspeitas de tráfico de estupefacientes. Chamou a atenção dos agentes depois de adotar um «comportamento suspeito» ao aperceber-se da presença policial."
+        },
+        {
+          "headline": "Casal apanhado com gazua e objetos furtados de caravana em Óbidos",
+          "text": "Um homem de 38 anos e uma mulher de 30 foram detidos por suspeita de furto no interior de uma caravana em A-da-Gorda. Os militares da GNR foram chamados na sequência de uma denúncia e intercetaram os suspeitos nas imediações de Óbidos. Durante uma revista de segurança, os objetos furtados foram apreendidos."
+        },
+        {
+          "headline": "2 detidos após tentarem sair de loja em Coimbra com 205 euros em artigos",
+          "text": "Os suspeitos foram intercetados à saída do estabelecimento e os artigos recuperados."
+        }
+      ]
+    },
+    {
+      "emoji": "🩺",
+      "category": "SAÚDE",
+      "stories": [
+        {
+          "headline": "Ministério abre 1.099 vagas para novos especialistas",
+          "text": "Das vagas, 541 são para médicos de família e 536 destinadas a médicos dos hospitais públicos, segundo um despacho publicado em Diário da República. O documento reconhece «assimetrias significativas» na distribuição de médicos pelo país e uma «particular carência» em determinadas áreas geográficas."
+        },
+        {
+          "headline": "Gripe das aves já infetou mais de 2,4 milhões de animais em Portugal",
+          "text": "Foram confirmados mais três focos, subindo para 28 o número de focos este ano. Os casos mais recentes foram detetados em explorações comerciais de perus de engorda e de galinhas poedeiras em Ferreira do Zêzere e Tomar, além de uma ave selvagem."
+        },
+        {
+          "headline": "Presidente promulga alteração ao regime dos médicos tarefeiros",
+          "text": "A mudança mexe com as regras de contratação de médicos prestadores de serviços no SNS."
+        },
+        {
+          "headline": "Miranda do Corvo quer garantia de cuidados de saúde ao fim de semana",
+          "text": "O concelho insiste na necessidade de cobertura médica nos fins de semana, uma queixa recorrente no interior."
+        }
+      ]
+    },
+    {
+      "emoji": "🎓",
+      "category": "EDUCAÇÃO & UNIVERSIDADE",
+      "stories": [
+        {
+          "headline": "Universidade de Coimbra desenvolve tecnologia para ajudar adultos com autismo",
+          "text": "A tecnologia vai ser testada num ensaio clínico europeu que pretende reduzir o sofrimento sensorial em adultos com autismo. O estudo envolve 240 participantes de Portugal, Espanha, Países Baixos e Reino Unido, no âmbito do projeto TOAST. A equipa da UC criou um jogo de realidade virtual com biofeedback que ajuda os utilizadores a treinar a reação a sons, luzes e outros estímulos."
+        },
+        {
+          "headline": "Novo modelo de governação das escolas faz do professor «mero funcionário»",
+          "text": "A Fenprof critica o novo modelo, dizendo que retira autonomia aos professores e os transforma em executores de decisões tomadas fora da escola."
+        },
+        {
+          "headline": "Diretores pedem processos disciplinares mais rápidos nas escolas",
+          "text": "Os diretores queixam-se de que os processos arrastam durante meses, deixando alunos e professores sem resposta."
+        }
+      ]
+    },
+    {
+      "emoji": "🎭",
+      "category": "CULTURA & TRADIÇÕES",
+      "stories": [
+        {
+          "headline": "Ovar celebra o Cantar os Reis com 25 troupes em janeiro",
+          "text": "As comemorações decorrem entre 3 e 6 de janeiro e juntam 25 troupes, entre grupos infantis e adultos. O Cantar os Reis é reconhecido como Património Cultural Imaterial de Portugal desde 2020, e o programa começa no Centro de Arte de Ovar com 12 troupes infantis."
+        },
+        {
+          "headline": "Fábio Porchat percorre Portugal de norte a sul à procura dos melhores sabores",
+          "text": "O programa «Guia Porchat» estreia a 5 de janeiro na RTP1 e será transmitido às terças-feiras às 22h30. Apaixonado pelas aldeias e pelas gentes do país, o humorista brasileiro vai de restaurantes com estrela Michelin às tascas mais típicas, em oito episódios."
+        },
+        {
+          "headline": "No IPO de Coimbra, há duas árvores de Natal que escondem muito mais do que enfeites",
+          "text": "As árvores contam histórias de quem passou pelo hospital e transformam a sala de espera num lugar menos frio."
+        },
+        {
+          "headline": "Fado de Coimbra no novo álbum de Nininho Vaz Maia?",
+          "text": "O artista deixa a possibilidade no ar e admite surpreender os fãs com uma incursão pelo fado conimbricense."
+        },
+        {
+          "headline": "Jennifer Lopez vai dar um concerto em Portugal",
+          "text": "Já há data para o regresso da artista ao país, num dos concertos mais aguardados do próximo ano."
+        }
+      ]
+    },
+    {
+      "emoji": "✨",
+      "category": "CURIOSIDADES & CIÊNCIA",
+      "stories": [
+        {
+          "headline": "O céu vai iluminar-se nos primeiros dias do ano com uma chuva de estrelas",
+          "text": "A chuva de meteoros das Quadrântidas já está ativa e atinge o ponto máximo na noite de 3 para 4 de janeiro. Segundo a NASA, pode proporcionar até 120 meteoros por hora em condições ideais de observação. O fenómeno começou a 28 de dezembro e prolonga-se até 12 de janeiro, mas o pico dura apenas algumas horas."
+        },
+        {
+          "headline": "Antes das 12 badaladas, há rituais a cumprir",
+          "text": "Saiba como atrair sorte em 2027. As uvas passas, a roupa interior azul e a malas à porta continuam a fazer parte da tradição portuguesa."
+        },
+        {
+          "headline": "Vilar de Besteiros inaugura balcão que reúne vários serviços num só espaço",
+          "text": "O novo Balcão de Serviços à Comunidade, em Tondela, concentra num único local o apoio à resolução de problemas do dia a dia, da gestão administrativa ao património."
+        },
+        {
+          "headline": "De Espanha às Filipinas: as superstições mais invulgares para começar 2027",
+          "text": "Cada país tem a sua receita para entrar com o pé direito no ano novo, e algumas são bastante inesperadas."
+        },
+        {
+          "headline": "Há uma razão que as lojas não lhe contam para os preços terminarem em 0,99",
+          "text": "O truque é antigo e continua a funcionar muito bem, mesmo quando sabemos que é um truque."
+        }
+      ]
+    },
+    {
+      "emoji": "🌍",
+      "category": "PORTUGAL & MUNDO",
+      "stories": [
+        {
+          "headline": "Primeira reação portuguesa: José Luís Carneiro manifesta «muita preocupação» com ataque dos EUA a Cuba",
+          "text": "O Bloco de Esquerda exige ao Governo uma «palavra clara» de condenação do ataque. O Papa Francisco já apelou ao diálogo para evitar uma «espiral de violência» na ilha."
+        },
+        {
+          "headline": "Sem férias de Natal, sem férias de verão e sem substitutos: Montenegro não larga o leme do Governo",
+          "text": "O primeiro-ministro continua a acumular funções e a governar sem dar tréguas, num ritmo que já levanta perguntas sobre a sustentabilidade da equipa."
+        },
+        {
+          "headline": "Supremo brasileiro rejeita redução da pena de Bolsonaro por tentativa de golpe de Estado",
+          "text": "O tribunal manteve a prisão do antigo presidente, rejeitando o pedido da defesa por falta de fundamento legal."
+        },
+        {
+          "headline": "Morte de Hélder envolta em mistério",
+          "text": "O telemóvel e a carteira do empresário continuam desaparecidos, semanas depois do caso ter vindo a público."
+        }
+      ]
+    }
+  ]
+}
