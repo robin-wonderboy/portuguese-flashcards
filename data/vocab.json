@@ -38708,5 +38708,143 @@
       "example_de": "Der Großvater war gerührt, als er das Trikot bekam.",
       "example_en": "The grandfather was moved to receive the shirt."
     }
+  ],
+  "2027-01-02": [
+    {
+      "pt": "o parto",
+      "de": "die Geburt, Entbindung",
+      "en": "childbirth",
+      "example": "Foi um parto maravilhoso, resume a mãe",
+      "example_de": "Es war eine wunderbare Geburt, fasst die Mutter zusammen",
+      "example_en": "It was a wonderful birth, the mother sums up"
+    },
+    {
+      "pt": "as dores",
+      "de": "die Schmerzen",
+      "en": "the pain",
+      "example": "Comecei a sentir outra vez umas dores imensas",
+      "example_de": "Ich begann wieder enorme Schmerzen zu spüren",
+      "example_en": "I started feeling huge pain again"
+    },
+    {
+      "pt": "a sobrelotação",
+      "de": "die Überbelegung",
+      "en": "overcrowding",
+      "example": "As duas maternidades estiveram sobrelotadas nos últimos dias",
+      "example_de": "Die beiden Entbindungsstationen waren in den letzten Tagen überbelegt",
+      "example_en": "The two maternity wards were overcrowded in recent days"
+    },
+    {
+      "pt": "a baderna",
+      "de": "die Unordnung, das Chaos",
+      "en": "the mess, chaos",
+      "example": "A festa acabou em baderna e com dois detidos",
+      "example_de": "Die Party endete im Chaos und mit zwei Festnahmen",
+      "example_en": "The party ended in chaos with two arrests"
+    },
+    {
+      "pt": "a palha",
+      "de": "das Stroh",
+      "en": "the straw",
+      "example": "Enquanto tentava dar palha a um burro, o animal tentou morder-lhe um dedo",
+      "example_de": "Während sie einem Esel Stroh geben wollte, versuchte das Tier, ihren Finger zu beißen",
+      "example_en": "While trying to give straw to a donkey, the animal tried to bite her finger"
+    },
+    {
+      "pt": "o saldo",
+      "de": "der Ausverkauf, Schlussverkauf",
+      "en": "the sale",
+      "example": "É uma estratégia comum nas lojas, sobretudo durante os saldos",
+      "example_de": "Es ist eine übliche Strategie in Läden, vor allem während des Ausverkaufs",
+      "example_en": "It is a common strategy in shops, especially during the sales"
+    },
+    {
+      "pt": "a caldeira",
+      "de": "der Heizkessel",
+      "en": "the boiler",
+      "example": "Os danos concentraram-se na zona da caldeira e dos depósitos",
+      "example_de": "Die Schäden konzentrierten sich auf den Bereich des Heizkessels und der Tanks",
+      "example_en": "The damage was concentrated in the boiler and tank area"
+    },
+    {
+      "pt": "ultimar",
+      "de": "letzte Hand anlegen, abschließen",
+      "en": "to finalise",
+      "example": "Os responsáveis já ultimavam os preparativos",
+      "example_de": "Die Verantwortlichen legten bereits letzte Hand an die Vorbereitungen",
+      "example_en": "Those responsible were already finalising the preparations"
+    },
+    {
+      "pt": "coartar",
+      "de": "beschneiden, einschränken",
+      "en": "to curtail",
+      "example": "A autonomia pedagógica está fortemente coartada",
+      "example_de": "Die pädagogische Autonomie ist stark beschnitten",
+      "example_en": "Pedagogical autonomy is heavily curtailed"
+    },
+    {
+      "pt": "refutar",
+      "de": "widerlegen",
+      "en": "to refute",
+      "example": "Os sociais-democratas refutam as acusações do PS",
+      "example_de": "Die Sozialdemokraten widerlegen die Vorwürfe der PS",
+      "example_en": "The social democrats refute the PS accusations"
+    },
+    {
+      "pt": "escoar",
+      "de": "absetzen, abfließen lassen",
+      "en": "to drain, to sell off",
+      "example": "Os produtores terão procurado escoar um excedente de produção",
+      "example_de": "Die Produzenten sollen versucht haben, einen Produktionsüberschuss abzusetzen",
+      "example_en": "Producers reportedly sought to sell off a production surplus"
+    },
+    {
+      "pt": "obsoleto",
+      "de": "veraltet",
+      "en": "obsolete",
+      "example": "Os diretores pedem a revisão do obsoleto Estatuto do Aluno",
+      "example_de": "Die Direktoren fordern die Überarbeitung des veralteten Schülerstatuts",
+      "example_en": "Headteachers ask for a review of the obsolete Student Statute"
+    },
+    {
+      "pt": "alterado",
+      "de": "aufgebracht, verändert",
+      "en": "agitated",
+      "example": "O indivíduo encontrava-se visivelmente alterado",
+      "example_de": "Die Person war sichtlich aufgebracht",
+      "example_en": "The individual was visibly agitated"
+    },
+    {
+      "pt": "assistido",
+      "de": "versorgt, behandelt",
+      "en": "treated, assisted",
+      "example": "Os três ocupantes foram assistidos no local",
+      "example_de": "Die drei Insassen wurden vor Ort versorgt",
+      "example_en": "The three occupants were treated on site"
+    },
+    {
+      "pt": "por conta própria",
+      "de": "auf eigene Faust",
+      "en": "on one's own",
+      "example": "Resolveu a situação por conta própria",
+      "example_de": "Er löste die Situation auf eigene Faust",
+      "example_en": "He solved the situation on his own"
+    },
+    {
+      "pt": "de ponta a ponta",
+      "de": "von Anfang bis Ende",
+      "en": "from start to finish",
+      "example": "Seguiu a festa de ponta a ponta",
+      "example_de": "Er verfolgte die Party von Anfang bis Ende",
+      "example_en": "He followed the party from start to finish"
+    },
+    {
+      "pt": "com o pé direito",
+      "de": "mit dem rechten Fuß (gut anfangen)",
+      "en": "to start on the right foot",
+      "example": "Quem salta à meia-noite começa 2027 com o pé direito",
+      "example_de": "Wer um Mitternacht springt, beginnt 2027 mit dem rechten Fuß",
+      "example_en": "Whoever jumps at midnight starts 2027 on the right foot"
+    }
   ]
 }
